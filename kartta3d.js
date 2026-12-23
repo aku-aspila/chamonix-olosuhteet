@@ -107,6 +107,7 @@ var ASTEIKOT={
   tuuli:{fi:"Keskituuli, km/h",en:"Mean wind, km/h",luokat:[{alle:10,vari:"#f5d0fe",fi:"alle 10",en:"under 10"},{alle:25,vari:"#e879f9",fi:"10–24"},{alle:40,vari:"#c026d3",fi:"25–39"},{alle:60,vari:"#86198f",fi:"40–59"},{alle:1e9,vari:"#4a044e",fi:"60 tai yli",en:"60 or more"}]},
   lampo:{fi:"Ilman lämpötila, °C",en:"Air temperature, °C",luokat:[{alle:-15,vari:"#1e40af",fi:"alle −15",en:"below −15"},{alle:-10,vari:"#3b82f6",fi:"−15…−10"},{alle:-5,vari:"#7fb2f5",fi:"−10…−5"},{alle:0,vari:"#c7dcf7",fi:"−5…0"},{alle:5,vari:"#f7c9b8",fi:"0…+5"},{alle:1e9,vari:"#e0603a",fi:"yli +5",en:"above +5"}]},
   lumi:{fi:"Lumensyvyys, cm",en:"Snow depth, cm",luokat:[{alle:25,vari:"#d9f2ee",fi:"alle 25",en:"under 25"},{alle:50,vari:"#a5dfd6",fi:"25–49"},{alle:100,vari:"#5cc0b3",fi:"50–99"},{alle:150,vari:"#1f9a8c",fi:"100–149"},{alle:1e9,vari:"#0b6b62",fi:"150 tai yli",en:"150 or more"}]},
+  havainnot:{fi:"Havainnot",en:"Observations",luokat:[{avain:"STRONG",vari:"#0aac23",fi:"lumiprofiili: hyvä vakaus",en:"snow profile: good stability",lyhyt_fi:"hyvä vakaus",lyhyt_en:"good stability"},{avain:"MEDIUM",vari:"#fbb315",fi:"kohtalainen",en:"fair",lyhyt_fi:"kohtalainen vakaus",lyhyt_en:"fair stability"},{avain:"WEAK",vari:"#dc3c3d",fi:"heikko",en:"poor",lyhyt_fi:"heikko vakaus",lyhyt_en:"poor stability"},{avain:"EI",vari:"#9aa7b3",fi:"ei vakaustestiä",en:"no stability test",lyhyt_fi:"ei vakaustestiä",lyhyt_en:"no stability test"},{avain:"VYORY",vari:"#ffffff",muoto:"kolmio",fi:"ilmoitettu lumivyöry",en:"reported avalanche"}]},
   webcam:{fi:"Kamerat",en:"Cameras",luokat:[{vari:"#9fd0ff",fi:"napauta lappua, niin kamera aukeaa",en:"tap a label to open the camera"}]}
 };
 function vari(taso,v){var l=ASTEIKOT[taso].luokat; for(var i=0;i<l.length;i++) if(v<l[i].alle) return l[i].vari; return l[l.length-1].vari}
@@ -184,6 +185,24 @@ function luo(kehys,o){
       if(w.upotus&&o.kamera) e.addEventListener("click",function(ev){ev.preventDefault(); o.kamera(w,e)});
       lisaa(e,[w.lon,w.lat],{anchor:"bottom",offset:[0,4]},100-i);
     });
+    if(taso==="havainnot"){
+      var hv=o.data.havainnot||{},valittu=paiva===null?null:new Date(Date.parse(o.historia.paivat.alku+"T12:00:00Z")+paiva*864e5).toISOString().slice(0,10);
+      var lyhyt=function(p){var q=p.split("-");return K((+q[2])+"."+(+q[1])+".",(+q[2])+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+q[1]-1])};
+      var linkki=function(e,osoite){e.href=osoite; e.target="_blank"; e.rel="noopener"; return e};
+      (hv.profiilit||[]).forEach(function(p,i){
+        if(!onLuku(p.lat)||(valittu&&p.paiva!==valittu)) return;
+        var l=ASTEIKOT.havainnot.luokat.filter(function(x){return x.avain===(p.vakaus||"EI")})[0]||ASTEIKOT.havainnot.luokat[3];
+        var e=linkki(el("a","k3-lappu k3-vari k3-hav",[el("div","k3-teksti",[el("span","k3-nimi",K("Profiili ","Profile ")+lyhyt(p.paiva)),el("strong","",K(l.lyhyt_fi,l.lyhyt_en))]),el("div","k3-piste")]),"https://whiterisk.ch/en/conditions/snow-profiles");
+        e.style.setProperty("--v",l.vari); lisaa(e,[p.lon,p.lat],{anchor:"bottom",offset:[0,4]},150-i);
+      });
+      (hv.vyoryt||[]).forEach(function(x,i){
+        if(!onLuku(x.lat)||(valittu&&x.paiva!==valittu)) return;
+        var m=el("div","k3-piste k3-kolmio"); m.style.cssText="background:none;border:0;border-radius:0";
+        m.innerHTML='<svg width="20" height="18" viewBox="0 0 20 18" aria-hidden="true"><path d="M10 1.5 18.5 16.5H1.5Z" fill="#fff" stroke="#0e1620" stroke-width="2" stroke-linejoin="round"/></svg>';
+        var e=linkki(el("a","k3-lappu k3-hav",[el("div","k3-teksti",[el("span","k3-nimi",K("Lumivyöry ","Avalanche ")+lyhyt(x.paiva)),el("strong","",x.suunta+" · "+x.lahto_m+" m")]),m]),x.linkki);
+        lisaa(e,[x.lon,x.lat],{anchor:"bottom",offset:[0,4]},160-i);
+      });
+    }
     kartta.setLayoutProperty("riski","visibility",taso==="riski"?"visible":"none");
     kartta.setLayoutProperty("rajat","visibility",taso==="riski"?"visible":"none");
     requestAnimationFrame(vaisto);

@@ -200,6 +200,51 @@ footer{color:var(--himmea);font-size:.88rem;margin-top:2.5em;border-top:1px soli
  .asemataulu td.tyhja{display:none}
  .saataulu th,.saataulu td{padding:8px 6px;font-size:.92rem}
 }
+
+.selite3 i.kolmio{border:0;border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.k3-hav .k3-teksti{padding:5px 9px}
+.k3-kolmio{width:20px;height:18px;margin-top:2px}
+.lp-ruudukko{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:10px 0}
+.lp-kortti{background:var(--pinta);border-radius:12px;padding:12px 14px}
+.lp-kortti h4 small{color:var(--himmea);font-weight:400}
+.lp-kortti svg{display:block;width:100%;height:auto;margin:6px 0 2px}
+.lp-kortti svg text{fill:var(--himmea);font-size:12px}
+.lp-kortti svg text.arvo{fill:var(--teksti);font-weight:600}
+.gr-otsikko{font-size:.86rem;font-weight:600;margin:10px 0 4px}
+.gr{display:grid;grid-template-columns:minmax(0,auto) minmax(56px,1fr) auto;gap:7px 10px;align-items:center;font-size:.84rem}
+.gr-palkki{position:relative;height:12px;border-radius:4px;background:#22364a}
+.gr-palkki i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:#00b0a2}
+.gr-palkki i.yli{background:#fbb315}
+.gr-palkki::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--teksti)}
+.gr b{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.hav{list-style:none;padding:0;margin:10px 0}
+.hav li{display:grid;grid-template-columns:5.2em 1fr;gap:2px 12px;padding:10px 0;border-top:1px solid var(--viiva)}
+.hav li>strong{grid-row:span 2}
+.hav-piste{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--v);margin-right:7px;vertical-align:-1px}
+.hav-kolmio{display:inline-block;width:13px;height:12px;background:#fff;clip-path:polygon(50% 0,100% 100%,0 100%);margin-right:7px;vertical-align:-1px}
+.pp{background:var(--pinta);border-radius:12px;padding:12px 12px 10px;margin:10px 0}
+.pp-otsikko{font-size:.95rem;font-weight:600;margin:0 0 8px}
+.pp-paivat{margin-bottom:8px}
+.pp-rivi{margin:0 0 9px}
+.pp-nimi{font-size:.84rem;margin:0 0 3px}
+.pp-nimi small{color:var(--himmea)}
+.pp-solut{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:2px}
+.pp-solut>span{position:relative;height:30px;border-radius:4px;background:#1c2c3d;font-size:.74rem;line-height:30px;text-align:center;font-variant-numeric:tabular-nums;overflow:hidden;color:var(--teksti)}
+.pp-solut>span.tyhja{background:repeating-linear-gradient(45deg,#1c2c3d 0 4px,#263a4e 4px 8px)}
+.pp-paivat>span{background:none;height:auto;line-height:1.3;color:var(--himmea);font-size:.72rem}
+.pp-paivat>span.tanaan{color:var(--teksti);font-weight:600}
+.pp-lumi>span{height:44px;line-height:16px}
+.pp-lumi>span b{display:block;font-weight:600}
+.pp-lumi>span.nolla b{font-weight:400;color:var(--himmea)}
+.pp-lumi>span i{position:absolute;left:2px;right:2px;bottom:0;background:#6cb6e8;border-radius:3px 3px 0 0}
+.pp-solut>span.y0{background:#232f45}.pp-solut>span.y1{background:#3f4f8c}.pp-solut>span.y2{background:#8ea2f0;color:#0e1620}.pp-solut>span.y3{background:#e3e9ff;color:#0e1620}
+.pp-solut>span.a0{background:#2f2c24}.pp-solut>span.a1{background:#7a6220}.pp-solut>span.a2{background:#d9a521;color:#0e1620}.pp-solut>span.a3{background:#ffe27a;color:#0e1620}
+.pp-selite{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.8rem;color:var(--himmea);margin-top:4px}
+.pp-selite span{display:inline-flex;align-items:center;gap:3px}
+.pp-selite i{width:14px;height:14px;border-radius:3px}
+.pp-vali{height:1px;background:var(--viiva);margin:12px 0}
+@media(max-width:700px){.lp-ruudukko{grid-template-columns:1fr}}
+@media(max-width:480px){.gr{grid-template-columns:1fr auto;gap:3px 10px}.gr>span:not(.gr-palkki){grid-column:1/-1;margin-top:5px}.pp{padding:10px 8px}.pp-solut{gap:1px}.pp-solut>span{font-size:.66rem;border-radius:3px}.pp-lumi>span i{left:1px;right:1px}}
 </style>
 </head>
 <body>
@@ -217,17 +262,19 @@ footer{color:var(--himmea);font-size:.88rem;margin-top:2.5em;border-top:1px soli
 <footer>
 <div lang="fi">
 <p><strong>Lähteet.</strong> Ranska: <a href="https://skitour.fr/neige/bera_03.pdf">Météo-Francen lumivyörybulletiini, Mont-Blanc (PDF, skitour.fr)</a>, <a href="https://www.chamonix.com/bulletin-avalanche">sama bulletiini Chamonix'n matkailutoimiston sivulla</a>, <a href="https://www.chamoniarde.com/montagne/fil-info?activity=toutes&amp;id=">La Chamoniarde, Fil info</a> ja <a href="https://www.meteo60.fr/stations-releves/station-jour">Météo60:n asemat</a> ja <a href="https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires">Météo-Francen avoin data</a> (Licence Ouverte 2.0). Italia: <a href="https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&amp;lang=it">Valle d'Aostan lumivyörybulletiini (AINEVA)</a>, © Regione Autonoma Valle d'Aosta, <a href="https://creativecommons.org/licenses/by/4.0/deed.fi">CC BY 4.0</a>, suomennettu ja lyhennetty, sekä <a href="https://presidi2.regione.vda.it/str_dataview">Centro Funzionalen sääasemat</a> ja Punta Helbronnerin asema: <a href="https://www.montebianco.com/it/webcam-e-meteo">Skyway Monte Bianco</a>. Sveitsi: <a href="https://www.slf.ch/en/services-and-products/slf-data-service">WSL Institute for Snow and Avalanche Research SLF</a>, lumivyörybulletiini ja IMIS-asemat, CC BY 4.0, suomennettu ja lyhennetty, sekä MeteoSwiss. Sääennusteet: <a href="https://chamonix-meteo.com/">chamonix-meteo.com</a> ja <a href="https://meteo-chamonix.org/">meteo-chamonix.org</a>.</p>
+<p>Havainnot: lumiprofiilit <a href="https://whiterisk.ch/en/conditions/snow-profiles">SLF, White Risk</a> ja ilmoitetut lumivyöryt <a href="https://www.data-avalanche.org/">Data-Avalanche</a> (yhdistyksen julkinen syöte, tiedot lyhennetty ja suomennettu). Auringonpaiste: MeteoSwiss.</p>
 <p>Kartta: © OpenTopoMap (CC-BY-SA), © OpenStreetMap contributors. Korkeusmalli: Terrain Tiles (AWS). Bulletiinialueet: EAWS.</p>
 <p>Tämä on käännetty yhteenveto kolmesta bulletiinista, ei virallinen bulletiini. Tarkista aina alkuperäinen.</p>
 </div>
 <div lang="en" hidden>
 <p><strong>Sources.</strong> France: <a href="https://skitour.fr/neige/bera_03.pdf">Météo-France avalanche bulletin, Mont Blanc (PDF, skitour.fr)</a>, <a href="https://www.chamonix.com/bulletin-avalanche">the same bulletin on the Chamonix tourist office site</a>, <a href="https://www.chamoniarde.com/montagne/fil-info?activity=toutes&amp;id=">La Chamoniarde, Fil info</a> and <a href="https://www.meteo60.fr/stations-releves/station-jour">Météo60 stations</a> and <a href="https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires">Météo-France open data</a> (Licence Ouverte 2.0). Italy: <a href="https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&amp;lang=en">Valle d'Aosta avalanche bulletin (AINEVA)</a>, © Regione Autonoma Valle d'Aosta, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, translated and shortened, <a href="https://presidi2.regione.vda.it/str_dataview">Centro Funzionale weather stations</a>, and the Punta Helbronner station: <a href="https://www.montebianco.com/it/webcam-e-meteo">Skyway Monte Bianco</a>. Switzerland: <a href="https://www.slf.ch/en/services-and-products/slf-data-service">WSL Institute for Snow and Avalanche Research SLF</a>, avalanche bulletin and IMIS stations, CC BY 4.0, shortened, and MeteoSwiss. Weather forecasts: <a href="https://chamonix-meteo.com/">chamonix-meteo.com</a> and <a href="https://meteo-chamonix.org/">meteo-chamonix.org</a>.</p>
+<p>Observations: snow profiles from <a href="https://whiterisk.ch/en/conditions/snow-profiles">SLF, White Risk</a> and reported avalanches from <a href="https://www.data-avalanche.org/">Data-Avalanche</a> (the association's public feed, shortened and translated). Sunshine: MeteoSwiss.</p>
 <p>Map: © OpenTopoMap (CC-BY-SA), © OpenStreetMap contributors. Elevation: Terrain Tiles (AWS). Bulletin regions: EAWS.</p>
 <p>This is a translated summary of three bulletins, not an official bulletin. Always check the original.</p>
 </div>
 </footer>
 </main>
-<script src="kartta3d.js?v=14"></script>
+<script src="kartta3d.js?v=15"></script>
 <script>
 (function(){
 "use strict";
@@ -446,7 +493,7 @@ function leikkaus(d){ /* palauttaa kuvan */
   });
   return k;
 }
-var PAIVA=null,TOISTO=null,TASOT=["riski","tuuli","lampo","lumi","webcam","leikkaus"],TASO=(function(){var t=new URLSearchParams(location.search).get("taso");return TASOT.indexOf(t)>=0?t:"riski"})(),K3=null,ALUEET=null,HISTORIA=null;
+var PAIVA=null,TOISTO=null,TASOT=["riski","tuuli","lampo","lumi","havainnot","webcam","leikkaus"],TASO=(function(){var t=new URLSearchParams(location.search).get("taso");return TASOT.indexOf(t)>=0?t:"riski"})(),K3=null,ALUEET=null,HISTORIA=null;
 function selite(d){
   var it=d.bulletiinit.filter(function(b){return b.tunnus==="IT"})[0];
   return {
@@ -455,6 +502,7 @@ function selite(d){
     tuuli:K("Nuoli osoittaa, minne tuuli puhaltaa, ja kääntyy kartan mukana. Kirjaimet kertovat, mistä tuulee. Luvut ovat km/h. Nuolen väri ja pituus kertovat nopeuden.","The arrow points to where the wind is blowing and turns with the map. The letters tell where the wind comes from. Speeds are in km/h. The arrow's colour and length show the speed."),
     lampo:K("Ilman lämpötila asemilla. Lapun väri kertoo lämpötilan: sininen on pakkasta ja punertava plussaa. Kellonajat ovat asemataulukossa.","Air temperature at the stations. The label colour shows the temperature: blue is below freezing and reddish above. Times are in the station table."),
     lumi:K("Lumensyvyys asemilla, joista tieto on saatu. Mitä tummempi väri, sitä enemmän lunta.","Snow depth at the stations that report it. The darker the colour, the more snow."),
+    havainnot:K("Ympyrä on SLF:n havaitsijan kaivama lumiprofiili, ja väri kertoo vakaustestin tuloksen. Kolmio on Data-Avalancheen ilmoitettu lumivyöry. Napauta lappua, niin lähde aukeaa uuteen välilehteen. Yksittäinen havainto kertoo vain siitä rinteestä, eikä havaintojen puute tarkoita, ettei vyöryjä olisi ollut.","A circle is a snow profile dug by an SLF observer, and the colour shows the result of the stability test. A triangle is an avalanche reported to Data-Avalanche. Tap a label to open the source in a new tab. A single observation describes only that slope, and a lack of observations does not mean there were no avalanches."),
     webcam:K("Napauta kameraa. Skywayn ja Sveitsin kamerat aukeavat tällä sivulla. Chamonix'n kamerat aukeavat uuteen välilehteen, koska chamonix.com ei salli kuviensa upottamista muille sivuille.","Tap a camera. The Skyway and Swiss cameras open on this page. The Chamonix cameras open in a new tab, because chamonix.com does not allow its images to be embedded on other sites."),
     leikkaus:K("Kaavamainen leikkaus Chamonix'sta Courmayeuriin. Väri on kunkin maan oma riskiluokka, ja katkoviiva on valtionraja. Tuulinuolessa ylöspäin on pohjoinen.","Schematic cross-section from Chamonix to Courmayeur. The colour is each country's own risk level, and the dashed line is the border. For the wind arrows, up is north.")
   };
@@ -467,14 +515,15 @@ function tilanne(d){
   function seliteRivi(){
     seliteEl.textContent=""; var a=window.Kartta3D&&Kartta3D.ASTEIKOT&&Kartta3D.ASTEIKOT[TASO==="leikkaus"?"riski":TASO]; seliteEl.hidden=!a; if(!a) return;
     seliteEl.append(el("b",{},K(a.fi,a.en)));
-    a.luokat.forEach(function(l){seliteEl.append(el("span",{},[el("i",{style:"--v:"+l.vari}),K(l.fi,l.en||l.fi)]))});
+    a.luokat.forEach(function(l){seliteEl.append(el("span",{},[el("i",{class:l.muoto||"",style:"--v:"+l.vari}),K(l.fi,l.en||l.fi)]))});
     if(a.ydin&&TASO==="riski"&&PAIVA===null) seliteEl.append(el("span",{},[el("i",{class:"ydin"}),K(a.ydin.fi,a.ydin.en)]));
     if(a.tyhja) seliteEl.append(el("span",{},[el("i",{class:"eitietoa"}),K(a.tyhja.fi,a.tyhja.en)]));
   }
   var S2={riski:K("Menneiltä päiviltä näkyy vain riskiluokka korkeuden mukaan. Riskihistoriaa on kolmelta päivältä, ja sitä vanhemmilla päivillä kartta on väritön.","For past days the map shows only the danger level by elevation. There are three days of risk history, and for older days the map has no colour."),
     tuuli:K("Valittuna päivänä luku on päivän keskituuli ja nuoli päivän vallitseva suunta.","For a selected day the number is the daily mean wind and the arrow the prevailing direction."),
     lampo:K("Valittuna päivänä näkyvät päivän alin ja ylin lämpötila.","For a selected day the labels show the daily low and high."),
-    lumi:K("Valittuna päivänä näkyy lumensyvyys päivän lopussa.","For a selected day the labels show the snow depth at the end of the day.")};
+    lumi:K("Valittuna päivänä näkyy lumensyvyys päivän lopussa.","For a selected day the labels show the snow depth at the end of the day."),
+    havainnot:K("Valittuna päivänä näkyvät vain sen päivän havainnot.","For a selected day the map shows only that day's observations.")};
   /* Aikajana: 14 päivää ja nykyhetki */
   var aika=null;
   if(HISTORIA&&HISTORIA.paivat&&window.Kartta3D&&ALUEET){
@@ -515,7 +564,7 @@ function tilanne(d){
         huomio.textContent=K("3D-kartta ei auennut tällä laitteella tai yhteydellä, joten tässä on leikkauskuva.","The 3D map did not open on this device or connection, so here is the cross-section."); nayta(); }});
   }
   var rivi=el("div",{class:"tasot",role:"group","aria-label":K("Mitä kuvassa näkyy","What the picture shows")},
-    [["riski",K("Riski","Risk")],["tuuli",K("Tuuli","Wind")],["lampo",K("Lämpötila","Temperature")],["lumi",K("Lumi","Snow")],["webcam",K("Webcamit","Webcams")],["leikkaus",K("Leikkaus","Cross-section")]].map(function(x){
+    [["riski",K("Riski","Risk")],["tuuli",K("Tuuli","Wind")],["lampo",K("Lämpötila","Temperature")],["lumi",K("Lumi","Snow")],["havainnot",K("Havainnot","Observations")],["webcam",K("Webcamit","Webcams")],["leikkaus",K("Leikkaus","Cross-section")]].map(function(x){
       var b=el("button",{type:"button"},x[1]); napit[x[0]]=b; b.addEventListener("click",function(){TASO=x[0]; try{var u=new URL(location.href); u.searchParams.set("taso",TASO); history.replaceState(null,"",u)}catch(e){} nayta()}); return b;
     }));
   if(!window.Kartta3D||!ALUEET){ TASO="leikkaus"; Object.keys(napit).forEach(function(k){if(k!=="leikkaus") napit[k].disabled=true}); }
@@ -558,13 +607,14 @@ function kaavio(o){
   var leveys=0,valittu=null;
   function piirraK(){
     var W=paikka.clientWidth; if(!W||W===leveys) return; leveys=W;
-    var L=36,R=10,Y0=8,H=150,nr=(o.nuolet||[]).length,A=Y0+H+22,KH=A+nr*24+(nr?4:0);
+    var py=(o.pylvaat||[]).filter(function(p){return p.y.some(onLuku)}),PB=py.length?64:0;
+    var L=36,R=o.loppu?52:10,Y0=8,H=150,nr=(o.nuolet||[]).length,A=Y0+H+22+PB,KH=A+nr*24+(nr?4:0);
     var X=function(t){return L+(t-x0)/(x1-x0)*(W-L-R)},Yy=function(v){return Y0+(yla-v)/(yla-ala)*H};
     var g=svgel("svg",{viewBox:"0 0 "+W+" "+KH,height:KH,role:"img",tabindex:"0","aria-label":o.kuvaus});
     for(var v=ala;v<=yla+1e-9;v+=askel){ g.append(svgel("line",{x1:L,x2:W-R,y1:Yy(v),y2:Yy(v),stroke:v===0?"#9fb3c4":"#2c3e50","stroke-width":1})); g.append(svgel("text",{x:L-6,y:Yy(v)+4,"text-anchor":"end"},luku(v))) }
     if(o.paivat) P.forEach(function(t,i){
       if(i) g.append(svgel("line",{x1:X(t-432e5),x2:X(t-432e5),y1:Y0,y2:Y0+H,stroke:"#2c3e50","stroke-width":.5}));
-      if(W<620&&(P.length-1-i)%2) return;
+      if((P.length-1-i)%Math.max(1,Math.ceil(40/((W-L-R)/P.length)))) return;
       g.append(svgel("text",{x:X(t),y:Y0+H+16,"text-anchor":"middle"},kello(t,"lyhyt")));
     });
     else for(var t=Math.ceil(x0/36e5)*36e5;t<=x1;t+=36e5){ var h=kello(t,"tunti"); if(h%6) continue;
@@ -580,7 +630,21 @@ function kaavio(o){
       var a={d:p,fill:"none",stroke:s.vari,"stroke-width":s.katko?1.5:2,"stroke-linejoin":"round","stroke-linecap":"round"}; if(s.katko) a["stroke-dasharray"]="1 5";
       if(p) g.append(svgel("path",a));
       if(s.pisteet) s.x.forEach(function(t,i){ if(onLuku(s.y[i])) g.append(svgel("circle",{cx:X(t).toFixed(1),cy:Yy(s.y[i]).toFixed(1),r:3.5,fill:s.vari,stroke:"#16222f","stroke-width":1.5})) });
+      if(s.loppunimi){ for(var j=s.y.length-1;j>=0&&!onLuku(s.y[j]);j--){} if(j>=0) g.append(svgel("text",{x:(X(s.x[j])+7).toFixed(1),y:(Yy(s.y[j])+4).toFixed(1)},s.loppunimi)) }
     });
+    /* Uusi lumi: oma kaista viivakuvaajan alla, sama aika-akseli */
+    if(PB){
+      var pb0=Y0+H+22,pohja=pb0+PB-10,pmax=Math.max.apply(null,[10].concat([].concat.apply([],py.map(function(p){return p.y.filter(onLuku)})))),dw=P.length>1?X(P[1])-X(P[0]):40,bw=Math.max(3,Math.min(10,(dw-6)/py.length-2));
+      g.append(svgel("text",{x:L,y:pb0+11},o.pylvasnimi||""));
+      g.append(svgel("line",{x1:L,x2:W-R,y1:pohja,y2:pohja,stroke:"#2c3e50","stroke-width":1}));
+      py.forEach(function(p,k){ p.x.forEach(function(t,i){
+        var v=p.y[i]; if(!onLuku(v)) return;
+        var cx=X(t)+(k-(py.length-1)/2)*(bw+2),hh=v>0?Math.max(3,v/pmax*30):0,r=Math.min(2,bw/2,hh);
+        if(!hh){ g.append(svgel("rect",{x:(cx-bw/2).toFixed(1),y:pohja-2,width:bw.toFixed(1),height:2,fill:p.vari,"fill-opacity":.55})); return }
+        g.append(svgel("path",{d:"M"+(cx-bw/2).toFixed(1)+" "+pohja+"v"+(r-hh).toFixed(1)+"q0 "+(-r)+" "+r+" "+(-r)+"h"+(bw-2*r).toFixed(1)+"q"+r+" 0 "+r+" "+r+"v"+(hh-r).toFixed(1)+"Z",fill:p.vari}));
+        if(v>=5&&(py.length===1||bw>=9)) g.append(svgel("text",{x:cx.toFixed(1),y:(pohja-hh-3).toFixed(1),"text-anchor":"middle",style:"font-size:10px"},String(v)));
+      }) });
+    }
     (o.nuolet||[]).forEach(function(n,k){
       var cy=A+k*24+12,vali=o.paivat?(W<500?2:1)*864e5-1:(W<500?3:2)*36e5,ed=-1e15;
       n.x.forEach(function(t,i){ if(t-ed<vali||!onLuku(n.y[i])||(n.y[i]>=1&&!onLuku(n.suunta[i]))) return; ed=t;
@@ -666,8 +730,9 @@ function historia(d){
         PINTA===HISTORIA.pinta_oletus?teksti(t.pinta):null);
     } else {
       var lu=V.filter(function(s){return s.d.hs}),la=V.filter(function(s){return s.d.tn}),tu=V.filter(function(s){return s.d.ff});
-      osat.push(otsikko(K("Lumensyvyys, cm","Snow depth, cm")),
-        kuva(lu.map(function(s){return {nimi:nimi(s),vari:vari(s),x:dx,y:s.d.hs,pisteet:true,lisa:function(i){return s.d.hn&&onLuku(s.d.hn[i])?K(", uutta lunta ",", new snow ")+s.d.hn[i]+" cm":""}}}),{paivat:true,yks:"cm",ala:0,kuvaus:K("Lumensyvyys päivittäin valituilla asemilla. Luvut ovat taulukossa kaavioiden alla.","Daily snow depth at the selected stations. The numbers are in the table below the charts.")}),
+      var un=lu.filter(function(s){return s.d.hn&&s.d.hn.some(onLuku)});
+      osat.push(otsikko(un.length?K("Lumensyvyys ja uusi lumi, cm","Snow depth and new snow, cm"):K("Lumensyvyys, cm","Snow depth, cm")),
+        kuva(lu.map(function(s){return {nimi:nimi(s),vari:vari(s),x:dx,y:s.d.hs,pisteet:true,lisa:function(i){return s.d.hn&&onLuku(s.d.hn[i])?K(", uutta lunta ",", new snow ")+s.d.hn[i]+" cm":""}}}),{paivat:true,yks:"cm",ala:0,pylvasnimi:K("Uusi lumi, cm vuorokaudessa","New snow, cm per day"),pylvaat:un.map(function(s){return {vari:vari(s),x:dx,y:s.d.hn}}),kuvaus:K("Lumensyvyys päivittäin valituilla asemilla. Luvut ovat taulukossa kaavioiden alla.","Daily snow depth at the selected stations. The numbers are in the table below the charts.")}),
         teksti(tp.lumi),
         otsikko(K("Ilman lämpötila, päivän alin ja ylin, °C","Air temperature, daily low and high, °C")),
         kuva(la.map(function(s){return {nimi:nimi(s),vari:vari(s),x:dx,y:s.d.tx,y2:s.d.tn}}),{paivat:true,yks:"°C",yla:0,kuvaus:K("Päivän alin ja ylin ilman lämpötila valituilla asemilla. Luvut ovat taulukossa kaavioiden alla.","Daily low and high air temperature at the selected stations. The numbers are in the table below the charts.")}),
@@ -686,6 +751,7 @@ function historia(d){
       el("p",{},JAKSO==="h"?K("Viivat ovat tunnin keskituulta. Nuolet näyttävät, minne tuuli puhaltaa (ylöspäin on pohjoinen), ja piste tarkoittaa tyyntä.","The lines show the hourly mean wind. The arrows show where the wind is blowing to (up is north), and a dot means calm.")
         :K("Lämpötilan nauhan alareuna on päivän alin ja yläreuna päivän ylin lukema. Tuulessa yhtenäinen viiva on päivän keskituuli, pisteviiva kovin puuska ja nuoli vallitseva suunta eli se, minne tuuli puhalsi.","In the temperature bands the lower edge is the daily low and the upper edge the daily high. For wind, the solid line is the daily mean, the dotted line the strongest gust and the arrow the prevailing direction, that is, where the wind was blowing to.")),
       el("p",{},[el("strong",{},K("Lumen pinta ja ilma: ","Snow surface and air: ")),K("Pinta selvästi ilmaa kylmempi tarkoittaa selkeää taivasta: lumi säteilee lämpöä avaruuteen. Kostea tai päivällä pehmennyt lumi jäätyy silloin ja kantaa paremmin. Kuivassa lumessa sama jäähtyminen voi kasvattaa pintahuurretta tai särmikästä lunta, josta tulee heikko kerros, jos se hautautuu uuden lumen alle. Ero kertoo siis olosuhteista, ei suoraan vakaudesta.","A surface clearly colder than the air means a clear sky: the snow is radiating heat to space. Moist snow, or snow softened during the day, then refreezes and carries better. In dry snow the same cooling can grow surface hoar or faceted snow, which becomes a weak layer if new snow buries it. So the difference describes the conditions, not stability directly.")]),
+      el("p",{},K("Uuden lumen pylväät näkyvät asemilta, jotka mittaavat sen: Lognan ja La Flégère Ranskassa sekä Sveitsin lumiasemat, joilta tieto on seitsemältä päivältä. Kaikki uuden lumen mittaukset ovat alempana kohdassa Päivä päivältä.","The new-snow bars appear for the stations that measure it: Lognan and La Flégère in France and the Swiss snow stations, which give seven days of data. All new-snow measurements are further down under Day by day.")),
       el("p",{},K("Italian asemilta ei saada puuskia. Kolmen italialaisen harjanneaseman tuulimittari näytti 19.–22.12. nollaa, joten ne luvut on jätetty pois.","The Italian stations do not report gusts. The anemometers at three Italian ridge stations read zero on 19–22 December, so those values are left out.")),
       t.lahteet?lahteet(t.lahteet):null]),taulu(V));
     sisalto.textContent=""; osat.forEach(function(x){if(x) sisalto.append(x)});
@@ -715,6 +781,152 @@ function historia(d){
   return osio(K("Historia: 24 tuntia ja 14 päivää","History: 24 hours and 14 days"),[jakso,
     el("p",{class:"himmea"},K("Valitse asemat, enintään neljä. Aseman väri on sama kaikissa kuvaajissa.","Choose up to four stations. A station keeps the same colour in every chart.")),
     valinta,huom,sisalto]);
+}
+
+
+/* ---- Lumipeitteen lämpötila: profiili antureista ja muutos metriä kohti ---- */
+var LP_ASEMA=null,SYVYYSVARIT=["#23786f","#00b0a2","#53ecdc","#f3fcfb"],LP_ID=0;
+function lumipeite(d){
+  var L=d.lumipeite; if(!L||!L.asemat) return null;
+  var A={},Hm={}; d.asemat.forEach(function(a){A[a.id]=a}); if(HISTORIA&&HISTORIA.asemat) HISTORIA.asemat.forEach(function(s){Hm[s.id]=s});
+  var as=L.asemat.filter(function(s){return A[s.id]}); if(!as.length) return null;
+  var RAJA=L.raja||10;
+  function l1(n){return luku(n.toFixed(1))}
+  function profiili(s){
+    var W=320,KH=250,Lm=50,Rm=40,T=20,B=30,pw=W-Lm-Rm,ph=KH-T-B,id="lp"+(++LP_ID);
+    var sisalla=s.anturit.filter(function(a){return a.lumessa}).sort(function(a,b){return a.cm-b.cm}),ulkona=s.anturit.filter(function(a){return !a.lumessa});
+    var ylin=sisalla[sisalla.length-1].cm,katto=ulkona.length?Math.min.apply(null,ulkona.map(function(a){return a.cm})):ylin+50;
+    var ymax=s.hs_luotettava?Math.max(s.hs,100)*1.1:katto*1.22,pintaCm=s.hs_luotettava?s.hs:(ylin+katto)/2;
+    var kaikki=s.anturit.map(function(a){return a.t}).concat([s.pinta.t,s.pinta.min24,s.pinta.max24]);
+    var tmin=Math.floor(Math.min.apply(null,kaikki)/5)*5,tmax=Math.max(2,Math.ceil((Math.max.apply(null,kaikki)-0.5)/5)*5);
+    var X=function(t){return Lm+(t-tmin)/(tmax-tmin)*pw},Y=function(cm){return T+(ymax-cm)/ymax*ph};
+    var g=svgel("svg",{viewBox:"0 0 "+W+" "+KH,role:"img","aria-label":K("Lämpötila lumen sisällä: ","Temperature inside the snow: ")+sisalla.map(function(a){return a.cm+" cm "+l1(a.t)+" °C"}).join(", ")+K("; lumen pinta ","; snow surface ")+l1(s.pinta.t)+" °C."});
+    g.append(svgel("defs",{},svgel("pattern",{id:id,width:8,height:8,patternUnits:"userSpaceOnUse",patternTransform:"rotate(45)"},[svgel("rect",{width:8,height:8,fill:"#1a2b3c"}),svgel("rect",{width:4,height:8,fill:"#22374b"})])));
+    var huippu=s.hs_luotettava?s.hs:ylin;
+    g.append(svgel("rect",{x:Lm,y:Y(huippu),width:pw,height:Y(0)-Y(huippu),fill:"#1f3347"}));
+    if(!s.hs_luotettava){
+      g.append(svgel("rect",{x:Lm,y:Y(katto),width:pw,height:Y(ylin)-Y(katto),fill:"url(#"+id+")"}));
+      g.append(svgel("text",{x:Lm+6,y:Y(ylin)-7},K("pinta on tällä välillä","surface is in this range")));
+      g.append(svgel("line",{x1:Lm,x2:Lm+pw,y1:Y(s.hs),y2:Y(s.hs),stroke:"#9fb3c4","stroke-width":1,"stroke-dasharray":"4 4"}));
+      g.append(svgel("text",{x:Lm+6,y:Y(s.hs)+15},K("syvyysmittari ","depth gauge ")+s.hs+" cm"));
+    }
+    for(var v=tmin;v<=tmax;v+=5){ g.append(svgel("line",{x1:X(v),x2:X(v),y1:T,y2:Y(0),stroke:v===0?"#9fb3c4":"#2c3e50","stroke-width":1})); g.append(svgel("text",{x:X(v),y:Y(0)+17,"text-anchor":"middle"},luku(v)+(v===0?" °C":""))) }
+    g.append(svgel("line",{x1:Lm,x2:Lm+pw,y1:Y(0),y2:Y(0),stroke:"#9fb3c4","stroke-width":2}));
+    s.anturit.forEach(function(a){ g.append(svgel("text",{x:Lm-7,y:Y(a.cm)+4,"text-anchor":"end"},a.cm+" cm")) });
+    if(s.hs_luotettava) g.append(svgel("text",{x:Lm-7,y:Y(s.hs)+4,"text-anchor":"end"},s.hs+" cm"));
+    var ys=Y(pintaCm),p=sisalla.map(function(a){return X(a.t).toFixed(1)+" "+Y(a.cm).toFixed(1)});
+    if(s.hs_luotettava) p.push(X(s.pinta.t).toFixed(1)+" "+ys.toFixed(1));
+    g.append(svgel("path",{d:"M"+p.join("L"),fill:"none",stroke:"#00b0a2","stroke-width":2,"stroke-linejoin":"round","stroke-linecap":"round"}));
+    g.append(svgel("line",{x1:X(s.pinta.min24),x2:X(s.pinta.max24),y1:ys,y2:ys,stroke:"#8f7ae6","stroke-width":7,"stroke-opacity":.4,"stroke-linecap":"round"}));
+    g.append(svgel("text",{x:X(s.pinta.min24)-2,y:ys-9},"24 h: "+l1(s.pinta.min24)+"…"+l1(s.pinta.max24)));
+    sisalla.forEach(function(a){ g.append(svgel("circle",{cx:X(a.t),cy:Y(a.cm),r:4.5,fill:"#00b0a2",stroke:"#16222f","stroke-width":2})); g.append(svgel("text",{x:X(a.t)+9,y:Y(a.cm)+(a.cm===0?-7:4),class:"arvo"},l1(a.t))) });
+    ulkona.forEach(function(a){ g.append(svgel("circle",{cx:X(a.t),cy:Y(a.cm),r:4,fill:"none",stroke:"#9fb3c4","stroke-width":2})); g.append(svgel("text",{x:X(a.t)+9,y:Y(a.cm)+4},l1(a.t)+K(" ilmassa"," in the air"))) });
+    g.append(svgel("circle",{cx:X(s.pinta.t),cy:ys,r:5,fill:"#8f7ae6",stroke:"#16222f","stroke-width":2}));
+    g.append(svgel("text",{x:X(s.pinta.t)-8,y:ys+18,"text-anchor":"end",class:"arvo"},K("pinta ","surface ")+l1(s.pinta.t)));
+    g.append(svgel("text",{x:W-4,y:12,"text-anchor":"end"},K("ilma ","air ")+l1(s.ilma.t)+" °C"));
+    return g;
+  }
+  function kerrokset(s){
+    var r=[];
+    s.kerrokset.forEach(function(k){
+      var nimi=(k.ala===0?K("maa","ground"):k.ala+" cm")+"–"+(k.yla==="pinta"?K("pinta","surface"):k.yla+" cm");
+      r.push([nimi+(onLuku(k.g_yo)?K(", nyt",", now"):""),k.g]); if(onLuku(k.g_yo)) r.push([nimi+K(", yön kylmin hetki",", coldest point of the night"),k.g_yo]);
+    });
+    return el("div",{class:"gr"},[].concat.apply([],r.map(function(x){ var yli=x[1]>=RAJA;
+      return [el("span",{},x[0]),el("span",{class:"gr-palkki"},el("i",{class:yli?"yli":"",style:"width:"+Math.min(100,x[1]/(2*RAJA)*100).toFixed(1)+"%"})),el("b",{},l1(x[1])+(yli?K(" · yli rajan"," · above the limit"):""))] })));
+  }
+  var kortit=as.map(function(s){ var a=A[s.id];
+    return el("div",{class:"lp-kortti"},[el("h4",{},[a.nimi," ",el("small",{},a.korkeus+" m")]),profiili(s),
+      el("p",{class:"gr-otsikko"},K("Lämpötilan muutos, °C metriä kohti","Temperature change, °C per metre")),kerrokset(s),s.huom?el("p",{class:"himmea",style:"margin-top:10px"},s.huom):null]);
+  });
+  /* 14 päivän sarja antureittain */
+  var sarjaA=as.filter(function(s){return Hm[s.id]&&Hm[s.id].d&&Hm[s.id].d.l0}),sarja=null;
+  if(sarjaA.length&&HISTORIA.paivat){
+    if(!LP_ASEMA||!sarjaA.some(function(s){return s.id===LP_ASEMA})) LP_ASEMA=sarjaA[0].id;
+    var dx=[],d0=Date.parse(HISTORIA.paivat.alku+"T11:00:00Z"),i; for(i=0;i<HISTORIA.paivat.n;i++) dx.push(d0+i*864e5);
+    var paikka=el("div"),napit=el("div",{class:"tasot jakso",role:"group","aria-label":K("Asema","Station")});
+    var piirraS=function(){
+      var q=Hm[LP_ASEMA].d,sar=[["l0",K("maanpinta, 0 cm","ground, 0 cm"),"0 cm"],["l25","25 cm","25 cm"],["l50","50 cm","50 cm"],["l100","100 cm","100 cm"]].filter(function(x){return q[x[0]]}).map(function(x,k){return {nimi:x[1],vari:SYVYYSVARIT[k],x:dx,y:q[x[0]],loppunimi:x[2]}});
+      paikka.textContent=""; paikka.append(kaavio({sarjat:sar,paivat:true,loppu:true,yks:"°C",yla:0,kuvaus:K("Lumen sisäinen lämpötila päivittäin eri korkeuksilla maasta, "+A[LP_ASEMA].nimi+".","Daily temperature inside the snow at different heights above the ground, "+A[LP_ASEMA].nimi+".")}));
+      [].forEach.call(napit.children,function(c){c.setAttribute("aria-pressed",String(c.dataset.id===LP_ASEMA))});
+    };
+    sarjaA.forEach(function(s){ var b=el("button",{type:"button","data-id":s.id},A[s.id].nimi); b.addEventListener("click",function(){LP_ASEMA=s.id; piirraS()}); napit.append(b) });
+    piirraS();
+    sarja=el("div",{},[el("h4",{style:"margin-top:1.4em"},K("Lämpötila lumen sisällä, 14 päivää, °C","Temperature inside the snow, 14 days, °C")),sarjaA.length>1?napit:null,paikka]);
+  }
+  return osio(K("Lumipeitteen lämpötila ","Snowpack temperature, ")+pvm(L.paivitetty)+" "+klo(L.paivitetty),[
+    el("p",{class:"himmea"},K("Mitä jyrkemmin lämpötila muuttuu lumen sisällä, sitä nopeammin kiteet muuttuvat särmikkäiksi ja kerros heikkenee. Nyrkkisääntönä raja on "+RAJA+" °C metriä kohti, ja palkeissa se on pystyviiva.","The more steeply the temperature changes inside the snow, the faster the crystals turn faceted and the layer weakens. As a rule of thumb the limit is "+RAJA+" °C per metre, shown as the vertical line in the bars.")),
+    el("div",{class:"lp-ruudukko"},kortit),sarja,
+    el("details",{class:"lue"},[el("summary",{},K("Selitykset ja lähteet","Notes and sources")),
+      el("p",{},K("Anturit ovat kiinteillä korkeuksilla maasta. Viiva yhdistää lumen sisällä olevat anturit ja lumen pinnan. Violetti palkki on pinnan lämpötilan vaihtelu 24 tunnissa.","The sensors sit at fixed heights above the ground. The line joins the sensors inside the snow and the snow surface. The violet bar is the range of the surface temperature over 24 hours.")),
+      el("p",{},K("Muutos metriä kohti on laskettu kahden peräkkäisen anturin väliltä. Ylin kerros on keskiarvo ylimmästä anturista pintaan asti, ja aivan pinnassa muutos on tätä jyrkempi. Anturi on tulkittu lumen sisällä olevaksi, kun sen lukema on vaihdellut viikossa alle 1,5 astetta.","The change per metre is calculated between two neighbouring sensors. The top layer is the average from the highest sensor up to the surface, and right at the surface the change is steeper than that. A sensor is taken to be inside the snow when its reading has varied by less than 1.5 degrees in a week.")),
+      el("p",{},K("Mittaus kertoo yhdestä tasaisesta mittauskentästä, ei rinteistä. Glacier de l'Evolen asemalla ei ole lumen sisäisiä antureita, eikä Ranskan ja Italian asemilta saada näitä tietoja.","The measurement describes one flat measuring field, not the slopes. The Glacier de l'Evole station has no sensors inside the snow, and the French and Italian stations do not provide this data.")),
+      lahteet(L.lahteet)])]);
+}
+/* ---- Havainnot: lumiprofiilit ja ilmoitetut lumivyöryt ---- */
+var HAV={STRONG:{vari:"#0aac23",fi:"hyvä vakaus",en:"good stability"},MEDIUM:{vari:"#fbb315",fi:"kohtalainen vakaus",en:"fair stability"},WEAK:{vari:"#dc3c3d",fi:"heikko vakaus",en:"poor stability"},EI:{vari:"#9aa7b3",fi:"ei vakaustestiä",en:"no stability test"}};
+function havainnot(d){
+  var h=d.havainnot; if(!h) return null;
+  var rivit=[];
+  (h.profiilit||[]).forEach(function(p){ var v=HAV[p.vakaus]||HAV.EI,t={RB:"Rutschblock",ECT:"ECT"}[p.testi];
+    rivit.push({paiva:p.paiva,mita:[el("i",{class:"hav-piste",style:"--v:"+v.vari}),K("Lumiprofiili","Snow profile")+(t?", "+t:"")+": ",el("b",{},K(v.fi,v.en))],missa:p.missa,lahde:"White Risk",linkki:"https://whiterisk.ch/en/conditions/snow-profiles"}) });
+  (h.vyoryt||[]).forEach(function(x){
+    rivit.push({paiva:x.paiva,mita:[el("i",{class:"hav-kolmio"}),el("b",{},K("Lumivyöry","Avalanche")),": "+x.kuvaus+" "+K("Rinteen suunta ","Aspect ")+x.suunta+K(", lähtö ",", start at ")+x.lahto_m+" m"+(x.pysahdys_m?K(", pysähtyi ",", stopped at ")+x.pysahdys_m+" m":"")+"."],missa:x.missa,lahde:"Data-Avalanche",linkki:x.linkki}) });
+  rivit.sort(function(a,b){return a.paiva<b.paiva?1:a.paiva>b.paiva?-1:0});
+  var lahi=h.lahialue||[],km=lahi.map(function(x){return x.km});
+  var jakso=h.jakso?kello(Date.parse(h.jakso[0]+"T11:00:00Z"),"lyhyt")+"–"+kello(Date.parse(h.jakso[1]+"T11:00:00Z"),"lyhyt"):"";
+  return osio(K("Lumiprofiilit ja havaitut vyöryt ","Snow profiles and observed avalanches, ")+jakso,[
+    rivit.length?el("ul",{class:"hav"},rivit.map(function(r){return el("li",{},[el("strong",{},kello(Date.parse(r.paiva+"T11:00:00Z"),"lyhyt")),el("span",{},r.mita),el("span",{class:"himmea"},[r.missa+" · ",el("a",{href:r.linkki,target:"_blank",rel:"noopener"},r.lahde)])])}))
+      :el("p",{},K("Alueelta ei ole havaintoja tältä jaksolta.","There are no observations from the area for this period.")),
+    el("p",{class:"himmea"},K("Samat havainnot ovat kartan Havainnot-tasolla. Yksittäinen havainto kertoo vain siitä rinteestä.","The same observations are on the Observations layer of the map. A single observation describes only that slope.")),
+    lahi.length?el("details",{class:"lue"},[el("summary",{},K("Lähialueen vyöryilmoitukset: "+lahi.length+" kpl "+Math.min.apply(null,km)+"–"+Math.max.apply(null,km)+" km päässä","Avalanche reports nearby: "+lahi.length+" at "+Math.min.apply(null,km)+"–"+Math.max.apply(null,km)+" km")),
+      el("ul",{class:"lista"},lahi.map(function(x){return el("li",{},[kello(Date.parse(x.paiva+"T11:00:00Z"),"lyhyt")+" ",el("a",{href:x.linkki,target:"_blank",rel:"noopener"},x.alue),", "+x.km+" km: "+x.kuvaus+K(", rinteen suunta ",", aspect ")+x.suunta+K(", lähtö ",", start at ")+x.lahto_m+" m."])})),
+      el("p",{class:"himmea"},K("Etäisyys on laskettu Chamonix'sta. Nämä ovat Mont-Blancin alueen ulkopuolelta, joten ne kertovat vain, mitä lähivuorilla on samoina päivinä tapahtunut.","The distance is measured from Chamonix. These are from outside the Mont Blanc area, so they only tell what happened in the nearby ranges on the same days."))]):null,
+    el("details",{class:"lue"},[el("summary",{},K("Selitykset ja lähteet","Notes and sources")),
+      el("p",{},K("Lumiprofiilit ovat SLF:n kartalta, jolla on tältä jaksolta "+h.profiileja_sveitsissa+" profiilia koko Sveitsistä. Niistä "+(h.profiilit||[]).length+" on tämän kartan alueella. Ranskan ja Italian puolelta ei löytynyt julkista profiililähdettä.","The snow profiles come from the SLF map, which has "+h.profiileja_sveitsissa+" profiles from all of Switzerland for this period. "+(h.profiilit||[]).length+" of them are inside this map's area. No public source of profiles was found for the French and Italian sides.")),
+      el("p",{},K("Lumivyöryt ovat Data-Avalanche-yhdistyksen julkisesta syötteestä, jossa on "+h.ilmoituksia_syotteessa+" uusinta ilmoitusta ("+kello(Date.parse(h.syotteen_paivat[0]+"T11:00:00Z"),"lyhyt")+"–"+kello(Date.parse(h.syotteen_paivat[1]+"T11:00:00Z"),"lyhyt")+"). Ilmoitukset ovat vapaaehtoisten tekemiä, joten suurin osa vyöryistä jää ilmoittamatta.","The avalanches come from the public feed of the Data-Avalanche association, which holds the "+h.ilmoituksia_syotteessa+" latest reports ("+kello(Date.parse(h.syotteen_paivat[0]+"T11:00:00Z"),"lyhyt")+"–"+kello(Date.parse(h.syotteen_paivat[1]+"T11:00:00Z"),"lyhyt")+"). The reports are made by volunteers, so most avalanches go unreported.")),
+      lahteet(h.lahteet)])]);
+}
+/* ---- Päivä päivältä: uusi lumi ja taivas samalla päiväakselilla ---- */
+function paivittain(d){
+  var P=HISTORIA&&HISTORIA.paivittain; if(!P) return null;
+  var A={}; d.asemat.forEach(function(a){A[a.id]=a});
+  var t0=Date.parse(P.alku+"T11:00:00Z"),pv=[],i; for(i=0;i<P.n;i++) pv.push(t0+i*864e5);
+  function paivarivi(){return el("div",{class:"pp-solut pp-paivat",role:"row"},[el("span",{role:"columnheader",style:"position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"},K("Mittaus","Measurement"))].concat(pv.map(function(t,k){return el("span",{role:"columnheader",class:k===P.n-1?"tanaan":"","aria-label":kello(t,"pvm")},String(new Date(t).getUTCDate()))})))}
+  function rivi(nimi,lisa,luokka,arvot,solu){
+    return el("div",{class:"pp-rivi",role:"row"},[el("div",{class:"pp-nimi",role:"rowheader"},[nimi,lisa?el("small",{}," "+lisa):null]),
+      el("div",{class:"pp-solut "+luokka,role:"presentation"},arvot.map(function(v,k){
+        if(!onLuku(v)) return el("span",{role:"cell",class:"tyhja",title:kello(pv[k],"pvm")+K(": ei mittausta",": no measurement"),"aria-label":K("ei mittausta","no measurement")});
+        var o=solu(v); return el("span",{role:"cell",class:o.luokka||"",title:kello(pv[k],"pvm")+": "+o.vihje},o.lapset); }))]);
+  }
+  var lumi=(P.lumi||[]).filter(function(r){return A[r.id]}).sort(function(a,b){return A[b.id].korkeus-A[a.id].korkeus});
+  var lmax=Math.max.apply(null,[10].concat([].concat.apply([],lumi.map(function(r){return r.v.filter(onLuku)}))));
+  var osat=[];
+  if(lumi.length){
+    osat.push(el("p",{class:"pp-otsikko"},K("Uusi lumi, cm vuorokaudessa","New snow, cm per day")),
+      el("div",{role:"table","aria-label":K("Uusi lumi päivittäin","New snow by day")},[paivarivi()].concat(lumi.map(function(r){ var a=A[r.id];
+        return rivi(a.nimi+" "+a.korkeus+" m",a.maa,"pp-lumi",r.v,function(v){return {luokka:v>0?"":"nolla",vihje:v+" cm",lapset:[el("b",{},String(v)),v>0?el("i",{style:"height:"+Math.max(3,Math.round(v/lmax*26))+"px"}):null]}}) }))));
+  }
+  var taivas=[];
+  if(P.yo) taivas.push(rivi(K("Yö: lumen pinta ilmaa kylmempi, °C","Night: snow surface colder than the air, °C"),K("kolme sveitsiläisasemaa, 2250–2800 m","three Swiss stations, 2250–2800 m"),"",P.yo,function(v){return {luokka:"y"+(v<=-9?3:v<=-6?2:v<=-3?1:0),vihje:luku(v)+" °C",lapset:luku(Math.round(v))}}));
+  if(P.pilvet) taivas.push(rivi(K("Aamu: pilvisyys Ranskan puolella, 0–8","Morning: cloud cover on the French side, 0–8"),K("hiihtokeskusten havaitsijat klo 7","ski-patrol observers at 7:00"),"",P.pilvet,function(v){return {luokka:"a"+(v<=1?3:v<=3?2:v<=6?1:0),vihje:v+"/8",lapset:String(v)}}));
+  (P.aurinko||[]).forEach(function(s){ taivas.push(rivi(K("Päivä: aurinkoa, % mahdollisesta","Day: sunshine, % of possible"),s.nimi+" "+s.korkeus+" m","",s.v,function(v){return {luokka:"a"+(v>=75?3:v>=50?2:v>=25?1:0),vihje:v+" %",lapset:String(v)}})) });
+  if(taivas.length){
+    if(osat.length) osat.push(el("div",{class:"pp-vali"}));
+    osat.push(el("p",{class:"pp-otsikko"},K("Taivas","Sky")),el("div",{role:"table","aria-label":K("Taivas päivittäin","Sky by day")},[paivarivi()].concat(taivas)));
+    osat.push(el("div",{class:"pp-selite"},[el("span",{},[K("Yö: pilvinen","Night: cloudy")," ",el("i",{style:"background:#232f45"}),el("i",{style:"background:#3f4f8c"}),el("i",{style:"background:#8ea2f0"}),el("i",{style:"background:#e3e9ff"})," ",K("selkeä","clear")]),
+      el("span",{},[K("Aamu ja päivä: pilvinen","Morning and day: cloudy")," ",el("i",{style:"background:#2f2c24"}),el("i",{style:"background:#7a6220"}),el("i",{style:"background:#d9a521"}),el("i",{style:"background:#ffe27a"})," ",K("selkeä","clear")])]));
+  }
+  if(!osat.length) return null;
+  var pl=d.paivittain||{};
+  return osio(K("Päivä päivältä: uusi lumi ja taivas, ","Day by day: new snow and sky, ")+kello(pv[0],"lyhyt")+"–"+kello(pv[P.n-1],"lyhyt"),[
+    el("div",{class:"pp"},osat),
+    el("p",{class:"himmea"},K("Viimeisen sarakkeen päivä ("+kello(pv[P.n-1],"lyhyt")+") oli kesken, kun tiedot haettiin. Vinoviivoitus tarkoittaa, ettei mittausta ole.","The day in the last column ("+kello(pv[P.n-1],"lyhyt")+") was still in progress when the data was read. Hatching means there is no measurement.")),
+    el("details",{class:"lue"},[el("summary",{},K("Selitykset ja lähteet","Notes and sources")),
+      el("p",{},[el("strong",{},K("Uusi lumi: ","New snow: ")),K("Luku on kunkin päivän aamuun mennessä vuorokaudessa satanut lumi. La Creusaz ja Bourg-St-Pierre ovat käsin mitattuja lumikenttiä, muut Sveitsin luvut ovat automaattiasemien laskemia. Automaattiasemilla vuorokausi päättyy klo 1 ja käsin mitatuilla kentillä klo 7. Sveitsistä tieto saadaan seitsemältä päivältä.","The number is the snow that fell in the 24 hours up to the morning of each day. La Creusaz and Bourg-St-Pierre are manually measured snow fields, and the other Swiss numbers are calculated by automatic stations. At the automatic stations the 24 hours end at 1:00 and at the manual fields at 7:00. Switzerland provides seven days of data.")]),
+      el("p",{},[el("strong",{},K("Yö: ","Night: ")),K("Luku kertoo, kuinka monta astetta lumen pinta oli keskimäärin ilmaa kylmempi klo 18–7 päivää edeltävänä yönä. Selkeänä yönä lumi säteilee lämpöä avaruuteen ja pinta jäähtyy selvästi ilmaa kylmemmäksi. Pilvisenä yönä ero on pieni. Värien rajat (3, 6 ja 9 astetta) ovat tämän sivun oma jako.","The number tells how many degrees colder than the air the snow surface was on average between 18:00 and 7:00 on the night before the day. On a clear night the snow radiates heat to space and the surface cools well below the air. On a cloudy night the difference is small. The colour limits (3, 6 and 9 degrees) are this page's own division.")]),
+      el("p",{},[el("strong",{},K("Aamu ja päivä: ","Morning and day: ")),K("Ranskan puolelta saadaan vain havaitsijoiden arvio taivaan pilvisyydestä aamulla (Lognan, La Flégère, Le Tour ja Chamonix; 0 on pilvetön ja 8 täysin pilvinen). Auringonpaisteen mittaa kaksi MeteoSwissin asemaa alueen itälaidalla. Sää voi olla eri puolilla massiivia hyvin erilainen, kuten 13.12. ja 22.12. näkyy.","From the French side there is only the observers' estimate of morning cloud cover (Lognan, La Flégère, Le Tour and Chamonix; 0 is cloudless and 8 fully overcast). Sunshine is measured by two MeteoSwiss stations on the eastern edge of the area. The weather can differ greatly across the massif, as 13 and 22 December show.")]),
+      lahteet(pl.lahteet)])]);
 }
 
 /* Kamera aukeaa sivun päälle ylläpitäjän omassa katselimessa. Kuvaa ei kopioida tälle sivulle. */
@@ -760,7 +972,7 @@ function asemat(d){
         var ryhma=!i||d.asemat[i-1].maa!==a.maa?el("tr",{class:"ryhma"},el("th",{colspan:"6",scope:"colgroup"},a.maa)):null;
         var n=a.nyt,v=a.vrk,l=a.lumi;
         return [ryhma,el("tr",a.paa?{}:{class:"lisa",hidden:""},[el("th",{scope:"row"},[a.nimi,el("small",{},a.korkeus+" m"),a.lahde?el("small",{},[K("Lähde: ","Source: "),el("a",{href:a.linkki},a.lahde)]):null]),
-          n?td(o[0],[aste(n.lampo)+" ",el("small",{},kloAsema(n.klo))]):td(o[0],K("ei tuoretta mittausta","no recent reading")),
+          n?td(o[0],[aste(n.lampo)+" ",el("small",{},kloAsema(n.klo))]):td(o[0],a.vain_lumi?null:K("ei tuoretta mittausta","no recent reading")),
           td(o[1],n&&onLuku(n.tuuli)?[tuuli(n,"nyt")," ",onLuku(n.puuska)?el("small",{},K("puuska ","gusts ")+n.puuska):null]:null),
           td(o[2],v?luku(v.min)+"…"+(v.max>0?"+":"")+aste(v.max):null),
           td(o[3],v&&onLuku(v.tuuli)?[tuuli(v,"vrk")," ",onLuku(v.puuska)?el("small",{},K("puuska ","gusts ")+v.puuska):null]:null),
@@ -812,9 +1024,10 @@ function saakortti(d){
 /* Jokaisen pääosan lopussa: tekoälyn kirjoittama tulkinta osan datasta */
 function aiTulkinta(d,avain){
   var t=d.tulkinnat&&d.tulkinnat[avain]; if(!t||!t.length) return null;
+  t.aika=(d.tulkinnat.laadittu_osat&&d.tulkinnat.laadittu_osat[avain])||d.tulkinnat.laadittu;
   return el("aside",{class:"ai"},[el("h3",{},[el("span",{class:"ai-merkki"},"AI")," ",K("Tulkinta","Interpretation")]),
     el("div",{},t.map(function(x){return el("p",{},x)})),
-    el("p",{class:"himmea"},K("Tekoälyn (Claude) kirjoittama tulkinta yllä olevasta datasta, ","Written by AI (Claude) from the data above, ")+pvm(d.tulkinnat.laadittu)+" "+klo(d.tulkinnat.laadittu)+K(". Se ei korvaa bulletiineja eikä arvioi yksittäisen rinteen turvallisuutta.",". It does not replace the bulletins or assess the safety of any single slope."))]);
+    el("p",{class:"himmea"},K("Tekoälyn (Claude) kirjoittama tulkinta yllä olevasta datasta, ","Written by AI (Claude) from the data above, ")+pvm(t.aika)+" "+klo(t.aika)+K(". Se ei korvaa bulletiineja eikä arvioi yksittäisen rinteen turvallisuutta.",". It does not replace the bulletins or assess the safety of any single slope."))]);
 }
 function saa(d){
   var s=d.saa,j=s.jaksot;
@@ -889,7 +1102,7 @@ function piirra(){
   }
   lisaa(s,tarkeaa);
   /* Kolme pääosaa: ensin data, lopuksi AI-tulkinta */
-  var osat=[["yhteenveto",K("Yhteenveto","Summary"),[lyhyesti,tilanne]],["lumivyoryt",K("Lumivyöryt","Avalanches"),[riski,lumi,kentalta]],["saa",K("Sää","Weather"),[saakortti,saa,windy,historia,asemat,webcamit]]];
+  var osat=[["yhteenveto",K("Yhteenveto","Summary"),[lyhyesti,tilanne]],["lumivyoryt",K("Lumivyöryt","Avalanches"),[riski,lumi,lumipeite,havainnot,kentalta]],["saa",K("Sää","Weather"),[saakortti,saa,windy,historia,paivittain,asemat,webcamit]]];
   s.append(el("nav",{class:"osanav","aria-label":K("Sivun osat","Page sections")},osat.map(function(x){return el("a",{href:"#"+x[0]},x[1])})));
   osat.forEach(function(x){
     var o=el("section",{class:"paaosa",id:x[0]},el("h"+2,{class:"paa"},x[1]));

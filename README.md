@@ -13,9 +13,9 @@ Englanniksi: https://aku-aspila.github.io/chamonix-olosuhteet/?lang=en
 | Tiedosto | Sisältö |
 |---|---|
 | `olosuhteet.json` | Riski, asemat, sää, lumi, webcamit ja tekstit. Yleensä muutat vain tätä. |
-| `historia.json` | Tuuli, lämpötila, lumi ja lumen pinta: 24 tuntia tunneittain ja 14 päivää päiväarvoina. |
+| `historia.json` | Tuuli, lämpötila, lumi ja lumen pinta: 24 tuntia tunneittain ja 14 päivää päiväarvoina. Lisäksi lumen sisäiset lämpötilat ja kohta `paivittain` (uusi lumi ja taivas päivä päivältä). |
 | `index.html` | Sivun ulkoasu ja toiminta. |
-| `kartta3d.js` | 3D-tilannekuva ja sen tasot. Kun muutat tätä, kasvata numeroa `index.html`-tiedoston kohdassa `kartta3d.js?v=14`, muuten selaimet käyttävät hetken vanhaa versiota. |
+| `kartta3d.js` | 3D-tilannekuva ja sen tasot. Kun muutat tätä, kasvata numeroa `index.html`-tiedoston kohdassa `kartta3d.js?v=15`, muuten selaimet käyttävät hetken vanhaa versiota. |
 | `alueet.json` | Bulletiinialueiden rajat 3D-kuvaa varten. Ei muutu päivittäin. |
 | `asemakartta.jpg` | Vanha asemakartta. Sivu ei enää käytä sitä. |
 
@@ -76,9 +76,42 @@ Tarkista ennen tallennusta:
 - **Aikajana:** kartan alla oleva liuku vaihtaa päivää. Tuuli, lämpötila ja lumi tulevat tiedoston `historia.json` päiväarvoista ja riski bulletiinien kohdasta `historia`. Menneiltä päiviltä riski näkyy vain korkeuden mukaan.
 - Tuulinuolet makaavat maaston pinnalla ja näyttävät, minne tuuli puhaltaa.
 - Jokaisella tasolla on oma väriasteikko ja selite. Asteikot ovat tiedoston `kartta3d.js` kohdassa `ASTEIKOT`. Pohjakartta on harmaa, jotta värit tarkoittavat vain mittauksia.
-- Tason voi valita osoitteessa: `?taso=tuuli` (riski, tuuli, lampo, lumi, webcam, leikkaus).
+- Tason voi valita osoitteessa: `?taso=tuuli` (riski, tuuli, lampo, lumi, havainnot, webcam, leikkaus).
+- **Havainnot-taso** näyttää kohdan `havainnot` lumiprofiilit (ympyrä, väri vakausluokan mukaan) ja ilmoitetut lumivyöryt (kolmio). Aikajanalla valittuna päivänä näkyvät vain sen päivän havainnot.
 - Jos 3D ei aukea, sivu näyttää leikkauskuvan.
 - Italian metsänraja on arvioitu välille 1900–2200 m (`METSA` tiedostossa `kartta3d.js`).
+
+## Lumipeite, havainnot ja päivä päivältä
+
+Nämä kolme osiota lisättiin 23.12.2026. Kaikki luvut luetaan lähteistä käsin, kuten muukin data.
+
+### Lumipeitteen lämpötila (`lumipeite` tiedostossa `olosuhteet.json`)
+
+- Asemat: L'Ecreuleuse (FNH2) ja Pointe de Toules (BOV2). Glacier de l'Evolella (FOU2) ei ole lumen sisäisiä antureita.
+- Lähde: `https://measurement-api.slf.ch/public/api/imis/station/FNH2/measurements?period_in_days=7`. Kentät: `TS0_30MIN_MEAN`, `TS25_30MIN_MEAN`, `TS50_30MIN_MEAN`, `TS100_30MIN_MEAN` (anturit 0, 25, 50 ja 100 cm maasta), `TSS_30MIN_MEAN` (lumen pinta), `TA_30MIN_MEAN` (ilma) ja `HS` (lumensyvyys).
+- **`anturit`**: `cm`, `t` ja `lumessa`. Merkitse `lumessa: false`, jos anturin lukema on vaihdellut viikossa yli 1,5 astetta. Silloin se on ilmassa.
+- **`pinta`** ja **`ilma`**: `t` on viimeisin lukema, `min24` ja `max24` viimeisen 24 tunnin alin ja ylin.
+- **`kerrokset`**: `g` on lämpötilaero jaettuna kerroksen paksuudella metreinä (°C/m). Ylimmälle kerrokselle `g_yo` on sama laskettuna pinnan yön alimmalla lukemalla.
+- **`hs_luotettava`**: `false`, jos jokin anturi on lumen sisällä, vaikka se on mitatun lumensyvyyden yläpuolella. Näin on Pointe de Toulesilla: lunta on anturien kohdalla enemmän kuin syvyysmittarin alla. Silloin ylintä kerrosta ei lasketa.
+- **`raja`** on nyrkkisääntö 10 °C/m, jonka yläpuolella särmikkäät kiteet kasvavat nopeasti.
+- 14 päivän sarjat ovat tiedostossa `historia.json` aseman kohdassa `d`: `l0`, `l25`, `l50` ja `l100` (päivän keskiarvot). Vanhemmat päivät saa arkistosta `https://measurement-data.slf.ch/imis/data/by_station/FNH2.csv`.
+
+### Havainnot (`havainnot` tiedostossa `olosuhteet.json`)
+
+- **Lumiprofiilit:** `https://snow-maps-sds.slf.ch/public/sds/map/SDS7D/v2/current/geojson` (koko Sveitsi, 7 päivää). Poimi kartan alueen profiilit (leveys 45,6–46,2, pituus 6,45–7,45). `vakaus` on `STRONG`, `MEDIUM`, `WEAK` tai `null`, ja `testi` on `RB`, `ECT`, `NOSTABTEST` tai `FLAT`. Yksittäiseen profiiliin ei ole suoraa linkkiä, joten linkki vie White Riskin profiilikartalle.
+- **Lumivyöryt:** Data-Avalanchen julkinen syöte `https://www.data-avalanche.org/feed` (20 uusinta ilmoitusta koko Ranskasta ja lähialueilta). Kentät: `geo:lat`, `geo:long`, `avalanche:date_event` (UTC, muunna Chamonix'n ajaksi), `avalanche:orientation`, `avalanche:altitude_start` ja `avalanche:altitude_stop`. Kirjoita kuvaus omin sanoin, älä kopioi ilmoittajan tekstiä tai kuvia. `lahialue` on alle 50 km:n päässä Chamonix'sta olevat ilmoitukset kartan ulkopuolelta.
+- Data-Avalanche ei kerro sivuillaan käyttöehtoja. Usein kysytyissä kysymyksissä yhdistys sanoo, ettei varsinaista rajapintaa ole, ja pyytää ottamaan yhteyttä (data.avalanche.org@gmail.com), jos haluaa käyttää tietokantaa laajemmin. Sivu käyttää vain julkista syötettä ja linkittää jokaisen ilmoituksen alkuperäiseen.
+- **`missa`** on lähin asema tai kylä ja suunta siitä. Se lasketaan koordinaateista.
+
+### Päivä päivältä (`paivittain` tiedostossa `historia.json`)
+
+Viisitoista arvoa: 14 päivää ja tämä päivä. Ensimmäinen päivä on `alku`.
+
+- **`lumi`**: uusi lumi asemittain, cm vuorokaudessa kunkin päivän aamuun mennessä. Sveitsi: `https://measurement-api.slf.ch/public/api/imis/daily-snow?period_in_days=7` (kenttä `HN_1D`; asemat FOU2, BOV2, FNH2) ja käsin mitatut lumikentät `https://measurement-api.slf.ch/public/api/study-plot/station/4CR0/measurements?period_in_days=7` (4CR0 La Creusaz, 4BP0 Bourg-St-Pierre). Ranska: Lognan ja La Flégère Météo-Francen tuntidatasta. Sveitsistä saa vain 7 päivää, joten vanhemmat päivät ovat `null`.
+- **`yo`**: lumen pinnan ja ilman lämpötilaero (`TSS` − `TA`) keskiarvona klo 18–7 päivää edeltävänä yönä, kolmen aseman keskiarvo (FOU2, BOV2, FNH2). Mitä suurempi negatiivinen luku, sitä selkeämpi yö.
+- **`pilvet`**: Ranskan havaitsijoiden aamupilvisyys kahdeksasosina (Météo-Francen tuntidatan sarake `N`, asemat 74056416 Lognan, 74056417 La Flégère, 74056418 Le Tour Balme ja 74056400 Chamonix-OBS). Mukaan otetaan vain aamun havainto (06 UTC eli klo 7). Keskiarvo pyöristettynä, ja 9 (taivas ei näy) lasketaan kahdeksaksi.
+- **`aurinko`**: auringonpaiste prosentteina mahdollisesta (MeteoSwiss, päivätiedoston sarake `sremaxdv`): `https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/att/ogd-smn_att_d_recent.csv` (Les Attelas) ja sama osoite tunnuksella `gsb` (Col du Grand St-Bernard). Tämän päivän arvo on `null`, koska päivä on kesken.
+- Chamonix'n asemilla ei ole auringonpaisteen tai säteilyn mittausta avoimessa datassa.
 
 ## Kaksi kieltä
 
@@ -97,7 +130,7 @@ Lukija vaihtaa kielen sivun yläreunasta. Tekstit kirjoitetaan `olosuhteet.json`
 
 Sivu on jaettu osiin Yhteenveto, Lumivyöryt ja Sää. Jokaisessa osassa on ensin data ja lopuksi AI-tulkinta.
 
-- **`tulkinnat`** sisältää AI-tulkinnat: `yhteenveto`, `lumivyoryt` ja `saa` ovat kappalelistoja, ja `laadittu` on kirjoitushetki. Päivitä ne aina, kun data muuttuu. Jos jokin lista puuttuu, sen osan AI-tulkintaa ei näytetä.
+- **`tulkinnat`** sisältää AI-tulkinnat: `yhteenveto`, `lumivyoryt` ja `saa` ovat kappalelistoja, ja `laadittu` on kirjoitushetki. Jos vain yhden osan tekstiä on muutettu myöhemmin, kirjoita sen aika kohtaan `laadittu_osat`, esimerkiksi `{"lumivyoryt": "2026-12-23T12:15"}`. Päivitä ne aina, kun data muuttuu. Jos jokin lista puuttuu, sen osan AI-tulkintaa ei näytetä.
 - **`saa.maat`** on sääkortti maittain: `teksti`, `arvot` (neljä kohtaa aina samassa järjestyksessä: tuuli ylhäällä, nollaraja, lämpötila ylhäällä, uusi lumi; kussakin `arvo` ja tarkenne `lisa`, puuttuva on `null`), `huomenna`, `lahde`, `linkki` ja `laadittu`. Lähteet: Ranska Météo-Francen bulletiini, Italia [Centro Funzionalen sääbulletiini](https://cf.regione.vda.it/it/bollettino-meteo), Sveitsi SLF:n bulletiinin kohdat `weatherForecast` ja `weatherReview` (koneluettava tiedosto alla).
 
 ## Windyn ennustekartta
@@ -137,5 +170,8 @@ Samat tiedot JSON-muodossa. Vaihda päivä osoitteeseen.
 - Sveitsin bulletiini ja IMIS-asemat: [WSL Institute for Snow and Avalanche Research SLF](https://whiterisk.ch/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fi)
 - Col du Grand St-Bernard: [MeteoSwiss](https://data.geo.admin.ch/ch.meteoschweiz.messwerte-aktuell/VQHA80.csv)
 - Seuraavat päivät: [Chamonix-Meteo](https://chamonix-meteo.com) ja [meteo-chamonix.org](https://meteo-chamonix.org)
+- Lumiprofiilit: [SLF, White Risk](https://whiterisk.ch/en/conditions/snow-profiles)
+- Havaitut lumivyöryt: [Data-Avalanche](https://www.data-avalanche.org/now), yhdistyksen julkinen syöte
+- Auringonpaiste: [MeteoSwiss, avoin data](https://www.meteoswiss.admin.ch/services-and-publications/service/open-data.html)
 - Riskihistoria ja aluerajat: [avalanche.report](https://avalanche.report/), tiedostot kohdassa Koneluettavat bulletiinit
 - 3D-kartta: [MapLibre GL JS](https://maplibre.org), korkeusmalli [Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md), pohjakartta © OpenTopoMap (CC-BY-SA), © OpenStreetMap contributors
