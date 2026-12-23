@@ -1,0 +1,119 @@
+{
+  "asemat_paivitetty": "2026-12-23T08:00",
+
+  "tarkeaa_tanaan": [
+    {
+      "paiva": "2026-12-23",
+      "otsikko": "Val Ferretin tie suljettu (Courmayeur)",
+      "teksti": "La Palud–Planpincieux on kiinni autoilta ja jalankulkijoilta klo 8.15 alkaen, kunnes lumivyöryjen ennaltaehkäisevä laukaisu (PIDAV) on ohi. Laukaisualueet ovat Marbrée, Rochefort ja Praz de Moulin.",
+      "lahde": "AostaSera",
+      "linkki": "https://aostasera.it/notizie/montagna/domani-mattina-chiude-la-val-ferret-per-il-piano-di-distacco-artificiale-delle-valanghe/"
+    }
+  ],
+
+  "bulletiini": {
+    "laadittu": "2026-12-22T16:00",
+    "koskee": "2026-12-23",
+    "raja_m": 2200,
+    "riski_ylla": 3,
+    "riski_alla": 2,
+    "ongelmat": [
+      {
+        "nimi": "Tuulilaatat tuoreessa lumessa",
+        "missa": "Kaikki ilmansuunnat, erityisesti harjanteiden lähellä ja rinteen taitteissa.",
+        "koko": "1–2, alle 2200 m harvinaisempia ja koko 1.",
+        "teksti": "Hauraita ja helposti laukeavia. Syntyneet edellispäivien lounaistuulesta (SW) ja keskiviikon koillistuulesta (NE)."
+      },
+      {
+        "nimi": "Vanha heikko kerros",
+        "missa": "Yli 2500 m pohjoisrinteillä, yli 2800 m etelärinteillä.",
+        "koko": "3.",
+        "teksti": "Voi tehdä tuulilaatoista paksumpia ja leveämpiä."
+      },
+      {
+        "nimi": "Liukulumivyöryt (pohjalaatat)",
+        "missa": "Noin 1600–2200 m, sileä alusta kuten ruoho ja kalliolaatat.",
+        "koko": "2.",
+        "teksti": "Voivat lähteä itsestään mihin aikaan vuorokaudesta tahansa."
+      }
+    ],
+    "merkit": "Halkeamat suksien alla, tuulen kuljettama lumi, kertymäalueet ja liukuhalkeamat.",
+    "seuraava_paiva": {
+      "paiva": "2026-12-24",
+      "riski": 3,
+      "teksti": "Kuivaa ja aurinkoista. Sää alkaa lauhtua ja koillinen Bise-tuuli voimistuu. Uusia tuulilaattoja korkealle ja harjanteiden lähelle."
+    }
+  },
+
+  "saa": {
+    "paiva": "2026-12-23",
+    "teksti": "Aamulla jäätävää sumua, keskivuoristossa mahdollisesti hiutaleita. Iltapäivällä selkenee. Tuuli koillisesta (NE).",
+    "jaksot": ["yö", "aamu", "iltapäivä", "ilta"],
+    "nollaraja_m": [1400, 1400, 1500, 1700],
+    "tuuli_2000_kmh": [5, 20, 20, 25],
+    "tuuli_4000_kmh": [30, 40, 60, 80]
+  },
+
+  "lumi": {
+    "tuore": [
+      "1300–1600 m: 15–30 cm tuoretta, märkää lunta.",
+      "Yli 1600 m: 30–50 cm kevyttä tuoretta lunta kovan pohjan päällä. Harjanteilla tuulen kovettamaa tai paljasta.",
+      "Alle 1300 m lunta on vielä vähän hiihtämiseen, ja kivet ovat lähellä pintaa."
+    ],
+    "syvyys_cm": [
+      { "korkeus": 2500, "pohjoinen": 210, "etela": 190 },
+      { "korkeus": 2000, "pohjoinen": 125, "etela": 115 },
+      { "korkeus": 1500, "pohjoinen": 90, "etela": 65 }
+    ],
+    "syvyys_paiva": "2026-12-22"
+  },
+
+  "asemat": [
+    {
+      "id": "midi", "nimi": "Aiguille du Midi", "korkeus": 3845, "maa": "Ranska",
+      "nyt": { "klo": "08", "lampo": -13.2, "suunta": "NW", "tuuli": 32, "puuska": 42 },
+      "vrk": { "min": -13.9, "max": -11.2, "suunta": "W", "tuuli": 8, "puuska": 42, "sade": 0 }
+    },
+    {
+      "id": "helbronner", "nimi": "Punta Helbronner", "korkeus": 3460, "maa": "Italia",
+      "nyt": null, "vrk": null
+    },
+    {
+      "id": "rouges", "nimi": "Aiguilles Rouges", "korkeus": 2365, "maa": "Ranska",
+      "nyt": { "klo": "07", "lampo": -7.6, "suunta": "N", "tuuli": 4, "puuska": 13 },
+      "vrk": { "min": -7.9, "max": -4.5, "suunta": "NNW", "tuuli": 2, "puuska": 23, "sade": 0 }
+    },
+    {
+      "id": "saxe", "nimi": "Mont de la Saxe", "korkeus": 2076, "maa": "Italia",
+      "nyt": { "klo": "08", "lampo": -4.9 },
+      "vrk": { "min": -6.6, "max": -4.4 },
+      "lumi": { "ennen": 85, "nyt": 82 }
+    },
+    {
+      "id": "dolonne", "nimi": "Dolonne", "korkeus": 1200, "maa": "Italia",
+      "nyt": { "klo": "08", "lampo": -0.3 },
+      "vrk": { "min": -2.6, "max": 2.6 },
+      "lumi": { "ennen": 11, "nyt": 9 }
+    },
+    {
+      "id": "lespraz", "nimi": "Les Praz", "korkeus": 1042, "maa": "Ranska",
+      "nyt": { "klo": "08", "lampo": -2.7, "suunta": null, "tuuli": 0, "puuska": 9 },
+      "vrk": { "min": -2.8, "max": 2.2, "suunta": null, "tuuli": 0, "puuska": 13, "sade": 0 }
+    }
+  ],
+
+  "tulkinta": "Tuuli on 2365 metrissä vielä heikkoa, joten koillistuulen kuormitus on vasta alkamassa keskikorkeuksilla. Midillä luoteistuuli on jo voimakas ja kuormittaa itä- ja kaakkoisrinteitä. Ennusteen mukaan tuuli yltyy 4000 metrissä illaksi 80 km/h:iin. Sadetta mittaavilla asemilla ei ole satanut 24 tuntiin. Italian puoli on lauhempi kuin Ranskan.",
+
+  "kentalta": {
+    "paiva": "2026-12-22",
+    "havainnot": [
+      { "paikka": "Argentière", "teksti": "Lunta on hyvin, mutta se on tuulen työstämää. Jyrkissä rinteissä spontaaneja lumivyöryjä. Col du Chardonnet'lla käännyttiin puolivälistä." },
+      { "paikka": "Cascade de Bérard", "teksti": "Suljettu huollon vuoksi." },
+      { "paikka": "Refuge de Loriaz", "teksti": "Talviavaus on lykätty." }
+    ]
+  },
+
+  "kuvat": {
+    "kartta": { "tiedosto": "asemakartta.jpg", "paiva": "2026-12-23" }
+  }
+}
