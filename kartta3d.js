@@ -10,7 +10,9 @@ var TUNNUKSET=["FR","IT","CH"];
 var lataus=null,tila={alueet:null,bulletiinit:null},rekisteroity=false;
 
 function kirjasto(){
-  if(window.maplibregl) return Promise.resolve();
+  /* Tyylitiedosto varmistetaan aina, koska ilman sitä merkit ja napit eivät asetu paikoilleen */
+  if(window.maplibregl&&document.querySelector('link[href="'+KANTA+'maplibre-gl.css"]')) return Promise.resolve();
+  if(window.maplibregl){ var l0=document.createElement("link"); l0.rel="stylesheet"; l0.href=KANTA+"maplibre-gl.css"; l0.crossOrigin="anonymous"; l0.integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK"; document.head.append(l0); return Promise.resolve() }
   if(!lataus) lataus=new Promise(function(ok,ei){
     var l=document.createElement("link"); l.rel="stylesheet"; l.href=KANTA+"maplibre-gl.css"; l.crossOrigin="anonymous";
     l.integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK"; document.head.append(l);
@@ -152,7 +154,8 @@ function luo(kehys,o){
     function t(a){var i=JARJESTYS.indexOf(a.id);return i<0?a.korkeus/100:100-i}
     if(taso==="riski") [["FR",[6.845,45.955]],["IT",[7.03,45.835]],["CH",[7.10,45.985]]].forEach(function(x){
       var b=tila.bulletiinit[x[0]]; if(!b) return;
-      var e=el("div","k3-lappu k3-maa",[el("div","k3-teksti",[o.vuori(b.riski_ylla,b.riski_alla),el("strong","",b.maa),el("span","",b.raja)])]);
+      var kuvat=[o.vuori(b.riski_ylla,b.riski_alla)]; if(b.suunnat&&o.ruusu) kuvat.push(o.ruusu(KAHDEKSAN.filter(function(_,i){return b.suunnat[i]})));
+      var e=el("div","k3-lappu k3-maa",[el("div","k3-teksti",[el("div","k3-kuvat",kuvat),el("strong","",b.maa),el("span","",b.raja)])]);
       lisaa(e,x[1],{anchor:"center"},200);
     });
     function hd(a){return Hm[a.id]&&Hm[a.id].d}

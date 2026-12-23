@@ -69,6 +69,14 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--otsikko);outline-o
 .ongelmat h5{font-size:1rem;margin:0}
 .ongelmat p{margin:.25em 0}
 .ruusu{float:right;width:58px;height:58px;margin:0 0 6px 8px}
+.ong-paa{display:flex;align-items:center;gap:10px}
+.ong-kuva{width:40px;height:40px;flex:none;border-radius:6px;background:#fff}
+.ong-missa{display:flex;gap:16px;margin:10px 0 6px}
+.ong-missa figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:2px}
+.ong-missa figcaption{font-size:.75rem;color:var(--himmea);text-align:center;max-width:10em}
+.ong-missa .ruusu{float:none;margin:0;width:52px;height:52px}
+.korkeus{width:60px;height:48px}
+.k3-kuvat{display:flex;align-items:center;justify-content:center;gap:6px}.k3-kuvat .ruusu{float:none;margin:0;width:36px;height:36px}.k3-kuvat .vuori{margin:0}
 .tilannekuva{margin:10px 0 8px;border-radius:12px;overflow:hidden;background:var(--pinta)}
 .leikkaus{position:relative;height:500px;overflow:hidden;background:linear-gradient(#12202f,#1b2f42)}
 .leikkaus>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -219,7 +227,7 @@ footer{color:var(--himmea);font-size:.88rem;margin-top:2.5em;border-top:1px soli
 </div>
 </footer>
 </main>
-<script src="kartta3d.js?v=12"></script>
+<script src="kartta3d.js?v=14"></script>
 <script>
 (function(){
 "use strict";
@@ -329,6 +337,17 @@ function ruusu(suunnat){
     '<text y="-40" text-anchor="middle" font-size="11" fill="#e8eef4">N</text></svg>';
   return t.content.firstChild;
 }
+/* Lumivyöryongelmien vakiokuvakkeet ladataan EAWS:n sivulta. Jos kuva ei lataudu, se jätetään pois. */
+var EAWS_KUVAT="https://www.avalanches.org/wp-content/uploads/2022/04/",ONGELMAKUVAT={new_snow:"Icon-Avalanche-Problems-New-Snow-c-EAWS-1-150x150.webp",wind_slab:"Icon-Avalanche-Problems-Wind-drifted-Snow-c-EAWS-1-150x150.webp",persistent_weak_layers:"Icon-Avalanche-Problems-Persistent-weak-Layer-c-EAWS-1-150x150.webp",wet_snow:"Icon-Avalanche-Problems-Wet-snow-c-EAWS-1-150x150.webp",gliding_snow:"Icon-Avalanche-Problems-Gliding-Snow-c-EAWS-1-150x150.webp"};
+/* Vuorikuvake: oranssi alue on korkeus, jota ongelma koskee. Asteikko 1000–4000 m, metsänraja arviolta 2050 m. */
+var KK_ID=0;
+function korkeuskuva(k){
+  function y(m){return 46-(Math.max(1000,Math.min(4000,m))-1000)/3000*44}
+  function m(v){return typeof v==="number"?v:2050}
+  var y1=k.ala!==undefined&&k.ala!==null?y(m(k.ala)):46,y0=k.yla!==undefined&&k.yla!==null?y(m(k.yla)):0,id="kk"+(++KK_ID),p="M30 2 38 13 43 9 58 46H2Z",t=document.createElement("template");
+  t.innerHTML='<svg class="korkeus" viewBox="0 0 60 48" aria-hidden="true"><clipPath id="'+id+'"><path d="'+p+'"/></clipPath><path d="'+p+'" fill="#33475a"/><rect x="0" y="'+y0.toFixed(1)+'" width="60" height="'+Math.max(0,y1-y0).toFixed(1)+'" fill="#ff9900" clip-path="url(#'+id+')"/><path d="'+p+'" fill="none" stroke="#e8eef4" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+  return el("figure",{},[t.content.firstChild,el("figcaption",{},k.teksti)]);
+}
 function maa(b){
   function luku5(n,t){return el("div",{class:"riskiluku r"+n,style:"--v:var(--r"+n+")"},[el("b",{},n+"/5"),t])}
   var metri=onLuku(b.raja_m);
@@ -338,7 +357,10 @@ function maa(b){
     onLuku(b.riski_alla)?luku5(b.riski_alla,metri?K("alle ","below ")+b.raja:K(b.raja+"n alapuolella","below the "+b.raja))
       :el("p",{class:"himmea"},K("Bulletiini ei anna lukua alle "+b.raja+".","The bulletin gives no level below "+b.raja+".")),
     el("ul",{class:"ongelmat"},b.ongelmat.map(function(o){
-      return el("li",{},[o.ilmansuunnat?ruusu(o.ilmansuunnat):null,el("h5",{},o.nimi),el("p",{},o.teksti),
+      var kuva=ONGELMAKUVAT[o.tyyppi]?el("img",{class:"ong-kuva",src:EAWS_KUVAT+ONGELMAKUVAT[o.tyyppi],alt:"",width:"40",height:"40",loading:"lazy"}):null;
+      if(kuva) kuva.addEventListener("error",function(){kuva.remove()});
+      var missa=[o.ilmansuunnat?el("figure",{},[ruusu(o.ilmansuunnat),el("figcaption",{},K("ilmansuunnat","aspects"))]):null,o.korkeus?korkeuskuva(o.korkeus):null].filter(Boolean);
+      return el("li",{},[el("div",{class:"ong-paa"},[kuva,el("h5",{},o.nimi)]),missa.length?el("div",{class:"ong-missa"},missa):null,el("p",{},o.teksti),
         el("p",{},[el("strong",{},K("Missä: ","Where: ")),o.missa]),o.koko?el("p",{},[el("strong",{},K("Koko: ","Size: ")),o.koko]):null]);
     })),
     b.merkit?el("p",{},[el("strong",{},K("Varoitusmerkit: ","Warning signs: ")),b.merkit]):null,
@@ -352,7 +374,8 @@ function riski(d){
     el("h3",{style:"margin-top:0;color:inherit"},K("Lumivyöryriski","Avalanche risk")+(samat?" "+pvm(l[0].koskee):"")),
     el("div",{class:"maat",style:"margin-top:16px"},l.map(function(b){
       var m=maa(b); if(!samat) m.firstChild.append(" "+pvm(b.koskee)); return m;
-    }))
+    })),
+    el("p",{class:"himmea",style:"margin-top:12px"},[K("Ongelmien kuvakkeet: ","Problem icons: "),el("a",{href:"https://www.avalanches.org/downloads/"},"EAWS"),K(". Vuorikuvakkeen oranssi alue näyttää korkeuden, jota ongelma koskee.",". The orange area in the mountain icon shows the elevation the problem applies to.")])
   ]);
 }
 function y(m){return (YLIN-m)/(YLIN-ALIN)*100}
@@ -486,7 +509,7 @@ function tilanne(d){
   function kaynnista(){
     if(kaynnissa||!nakyvissa||!ALUEET) return; kaynnissa=true;
     var pinta=el("div",{style:"position:absolute;inset:0"}); kuva3.append(pinta);
-    K3=Kartta3D.luo(pinta,{data:d,alueet:ALUEET,historia:HISTORIA,paiva:PAIVA,kamera:avaaKamera,K:K,luku:luku,vuori:function(a,b){return vuori(a,b,true)},taso:TASO,
+    K3=Kartta3D.luo(pinta,{data:d,alueet:ALUEET,historia:HISTORIA,paiva:PAIVA,kamera:avaaKamera,ruusu:ruusu,K:K,luku:luku,vuori:function(a,b){return vuori(a,b,true)},taso:TASO,
       valmis:function(){var o=kuva3.querySelector(".k3-odota"); if(o) o.remove()},
       virhe:function(){ K3=null; Object.keys(napit).forEach(function(k){if(k!=="leikkaus") napit[k].disabled=true}); TASO="leikkaus";
         huomio.textContent=K("3D-kartta ei auennut tällä laitteella tai yhteydellä, joten tässä on leikkauskuva.","The 3D map did not open on this device or connection, so here is the cross-section."); nayta(); }});

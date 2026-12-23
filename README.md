@@ -15,7 +15,7 @@ Englanniksi: https://aku-aspila.github.io/chamonix-olosuhteet/?lang=en
 | `olosuhteet.json` | Riski, asemat, sää, lumi, webcamit ja tekstit. Yleensä muutat vain tätä. |
 | `historia.json` | Tuuli, lämpötila, lumi ja lumen pinta: 24 tuntia tunneittain ja 14 päivää päiväarvoina. |
 | `index.html` | Sivun ulkoasu ja toiminta. |
-| `kartta3d.js` | 3D-tilannekuva ja sen tasot. Kun muutat tätä, kasvata numeroa `index.html`-tiedoston kohdassa `kartta3d.js?v=12`, muuten selaimet käyttävät hetken vanhaa versiota. |
+| `kartta3d.js` | 3D-tilannekuva ja sen tasot. Kun muutat tätä, kasvata numeroa `index.html`-tiedoston kohdassa `kartta3d.js?v=14`, muuten selaimet käyttävät hetken vanhaa versiota. |
 | `alueet.json` | Bulletiinialueiden rajat 3D-kuvaa varten. Ei muutu päivittäin. |
 | `asemakartta.jpg` | Vanha asemakartta. Sivu ei enää käytä sitä. |
 
@@ -40,6 +40,7 @@ Muista nämä:
 - **Webcamit:** kamera näkyy 3D-kuvassa, kun sillä on `lat` ja `lon`. `lyhyt` on kartalla näkyvä nimi. Jos kameralla on `upotus`, se aukeaa sivun päälle ylläpitäjän omassa katselimessa. Käytä sitä vain, kun ylläpitäjä sallii upotuksen (Panomax, Roundshot). chamonix.comin kamerat pidetään linkkeinä, koska sen käyttöehdot kieltävät sivujen kehystämisen ja kuvien käytön ilman lupaa.
 - **`saa.tulevat`** on seuraavien päivien nollaraja ja sää. Jos nollarajaa ei ole annettu, kirjoita `null`.
 - **`bulletiinit`** sisältää järjestyksessä Ranskan, Italian ja Sveitsin. Päivitä jokaisen `laadittu` ja `koskee` erikseen. Italian `raja_m` on `null`, kun bulletiini rajaa riskin metsänrajaan. Jos raja on metreinä, kirjoita se molempiin: `"raja": "2300 m"`, `"raja_m": 2300`.
+- **`tyyppi`** (ongelmassa) valitsee EAWS:n vakiokuvakkeen: `new_snow`, `wind_slab`, `persistent_weak_layers`, `wet_snow` tai `gliding_snow`. Kuvake ladataan osoitteesta avalanches.org. **`korkeus`** piirtää vuorikuvakkeen: `ala` ja `yla` metreinä (tai `"metsänraja"`) ja `teksti` kuvan alle.
 - **`ilmansuunnat`** piirtää ruusukkeen. Jätä kohta pois, jos bulletiini ei anna ilmansuuntia.
 - **AINEVAn sivu näyttää julkaisuajan selaimesi aikavyöhykkeessä.** Muunna se Chamonix'n ajaksi.
 - **`historia`** on kunkin bulletiinin kolme edellistä päivää. Kun vaihdat päivän, siirrä eilinen `historia`-listan loppuun ja poista vanhin.

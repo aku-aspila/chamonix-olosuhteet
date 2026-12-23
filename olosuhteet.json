@@ -93,6 +93,14 @@
      "teksti": {
       "fi": "Hauraita ja helposti laukeavia. Syntyneet edellispäivien lounaistuulesta (SW) ja keskiviikon koillistuulesta (NE).",
       "en": "Fragile and easy to trigger. Formed by south-westerly wind over the past days and north-easterly wind on Wednesday."
+     },
+     "tyyppi": "wind_slab",
+     "korkeus": {
+      "ala": 2200,
+      "teksti": {
+       "fi": "eniten yli 2200 m",
+       "en": "mostly above 2200 m"
+      }
      }
     },
     {
@@ -108,6 +116,14 @@
      "teksti": {
       "fi": "Voi tehdä tuulilaatoista paksumpia ja leveämpiä.",
       "en": "Can make the wind slabs thicker and wider."
+     },
+     "tyyppi": "persistent_weak_layers",
+     "korkeus": {
+      "ala": 2500,
+      "teksti": {
+       "fi": "yli 2500 m (N), yli 2800 m (S)",
+       "en": "above 2500 m (N), above 2800 m (S)"
+      }
      }
     },
     {
@@ -123,6 +139,12 @@
      "teksti": {
       "fi": "Voivat lähteä itsestään mihin aikaan vuorokaudesta tahansa.",
       "en": "Can release on their own at any time of day or night."
+     },
+     "tyyppi": "gliding_snow",
+     "korkeus": {
+      "ala": 1600,
+      "yla": 2200,
+      "teksti": "1600–2200 m"
      }
     }
    ],
@@ -208,6 +230,14 @@
      "teksti": {
       "fi": "Maanantain tuuli teki pehmeitä tuulilaattoja, ja päivän aikana voimistuva tuuli tekee niitä lisää. Vaarapaikat ja laukeamisherkkyys lisääntyvät päivän mittaan. Yksikin laskija voi laukaista laatan, etenkin hyvin jyrkässä rinteessä.",
       "en": "Monday's wind formed soft wind slabs, and the strengthening wind will form more during the day. Danger spots and the likelihood of triggering increase through the day. A single skier can trigger a slab, especially on a very steep slope."
+     },
+     "tyyppi": "wind_slab",
+     "korkeus": {
+      "ala": "metsänraja",
+      "teksti": {
+       "fi": "metsänrajan yläpuolella",
+       "en": "above the treeline"
+      }
      }
     }
    ],
@@ -295,6 +325,14 @@
      "teksti": {
       "fi": "Hieman vanhemmat tuulilaatat ovat suurin vaara. Ne ovat paikoin uuden lumen alla ja siksi vaikeita tunnistaa. Yksikin laskija voi paikoin laukaista lumivyöryn.",
       "en": "The somewhat older wind slabs are the main danger. In places they are under new snow and so hard to recognise. A single skier can trigger an avalanche in isolated places."
+     },
+     "tyyppi": "wind_slab",
+     "korkeus": {
+      "ala": 2000,
+      "teksti": {
+       "fi": "yli 2000 m",
+       "en": "above 2000 m"
+      }
      }
     },
     {
@@ -310,7 +348,8 @@
      "teksti": {
       "fi": "Laskija voi vielä yksittäisissä paikoissa häiritä niitä. Muuten lumipeite on enimmäkseen suotuisa.",
       "en": "A skier can still disturb them in isolated places. Otherwise the snowpack is mostly favourable."
-     }
+     },
+     "tyyppi": "persistent_weak_layers"
     }
    ],
    "merkit": null,
