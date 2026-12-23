@@ -4,6 +4,8 @@ Suomenkielinen yhteenveto Chamonix'n ja Courmayeurin lumivyöryriskistä, sääs
 
 Sivu: https://aku-aspila.github.io/chamonix-olosuhteet/
 
+Englanniksi: https://aku-aspila.github.io/chamonix-olosuhteet/?lang=en
+
 **Tämä on projekti, ei virallinen bulletiini.** Tarkista aina alkuperäiset bulletiinit ja olosuhteet paikan päällä.
 
 ## Tiedostot
@@ -39,6 +41,19 @@ Muista nämä:
 - **`seuraava_paiva`:** jos ennusteen luku tai raja puuttuu, kirjoita `null`. Sivulla lukee silloin (puuttuu). Kun uusi bulletiini tulee, täytä `ylla`, `alla` ja `raja`.
 - **`riskin_kehitys`** ja **`yhteista`** ovat omia tiivistelmiäsi. Päivitä ne aina, kun riski muuttuu.
 - **`tarkeaa_tanaan`** on suluille ja varoituksille. Tyhjä lista on `[]`.
+
+## Kaksi kieltä
+
+Lukija vaihtaa kielen sivun yläreunasta. Tekstit kirjoitetaan `olosuhteet.json`-tiedostoon molemmilla kielillä:
+
+```json
+"tulkinta": { "fi": "Tuuli voimistuu.", "en": "The wind is picking up." }
+```
+
+- Luvut, päivät ja ilmansuunnat ovat tiedostossa vain kerran, joten ne ovat aina samat molemmilla kielillä.
+- Päivitä molemmat tekstit yhtä aikaa. Muuten englanninkieliseen versioon jää vanha teksti.
+- Jos `en` puuttuu, englanninkielinen sivu näyttää suomenkielisen tekstin ja kertoo siitä lukijalle.
+- Otsikot ja muut kiinteät tekstit ovat `index.html`-tiedostossa muodossa `K("suomi","englanti")`.
 
 ## Vanhentuneet tiedot
 
