@@ -1,266 +1,1392 @@
 {
-  "asemat_paivitetty": "2026-12-23T08:00",
-
-  "tarkeaa_tanaan": [
-    {
-      "paiva": "2026-12-23",
-      "otsikko": { "fi": "Val Ferretin tie suljettu (Courmayeur)", "en": "Val Ferret road closed (Courmayeur)" },
-      "teksti": {
-        "fi": "La Palud–Planpincieux on kiinni autoilta ja jalankulkijoilta klo 8.15 alkaen, kunnes lumivyöryjen ennaltaehkäisevä laukaisu (PIDAV) on ohi. Laukaisualueet ovat Marbrée, Rochefort ja Praz de Moulin.",
-        "en": "The road between La Palud and Planpincieux is closed to cars and pedestrians from 08:15 until the preventive avalanche release (PIDAV) is finished. The release zones are Marbrée, Rochefort and Praz de Moulin."
-      },
-      "lahde": "AostaSera",
-      "linkki": "https://aostasera.it/notizie/montagna/domani-mattina-chiude-la-val-ferret-per-il-piano-di-distacco-artificiale-delle-valanghe/"
-    }
-  ],
-
-  "yhteista": {
-
-    "fi": "Tuulilaatat ovat pääongelma rajan molemmin puolin, ja riski on ylhäällä 3/5. Tuuli voimistuu iltaa kohti, ja Italian bulletiinin mukaan vaara kasvaa päivän mittaan.",
-
-    "en": "Wind slabs are the main problem on both sides of the border, and the risk is 3/5 higher up. The wind picks up towards the evening, and the Italian bulletin says the danger will increase during the day."
-
-  },
-
-  "riskin_kehitys": {
-
-    "fi": "Riski on ollut ylhäällä 3/5 joka päivä sunnuntaista lähtien. Ranskassa raja on noussut 1800 metristä 2200 metriin, ja Italiassa alarinteiden riski on laskenut kahdesta yhteen.",
-
-    "en": "The risk higher up has been 3/5 every day since Sunday. In France the limit has risen from 1800 to 2200 m, and in Italy the risk on the lower slopes has dropped from two to one."
-
-  },
-
-  "bulletiinit": [
-    {
-      "maa": { "fi": "Ranska", "en": "France" },
-      "alue": { "fi": "Mont-Blancin massiivi", "en": "Mont Blanc massif" },
-      "lahde": "Météo-France",
-      "linkki": "https://skitour.fr/neige/bera_03.pdf",
-      "laadittu": "2026-12-22T16:00",
-      "koskee": "2026-12-23",
-      "uusi_yleensa_klo": "16:30",
-      "historia": [
-        { "paiva": "2026-12-20", "ylla": 3, "alla": 2, "raja": "1800 m" },
-        { "paiva": "2026-12-21", "ylla": 3, "alla": 2, "raja": "1800 m" },
-        { "paiva": "2026-12-22", "ylla": 3, "alla": 2, "raja": "1800 m" }
-      ],
-      "raja": "2200 m",
-      "raja_m": 2200,
-      "riski_ylla": 3,
-      "riski_alla": 2,
-      "ongelmat": [
-        {
-          "nimi": { "fi": "Tuulilaatat tuoreessa lumessa", "en": "Wind slabs in fresh snow" },
-          "ilmansuunnat": ["N", "NE", "E", "SE", "S", "SW", "W", "NW"],
-          "missa": {
-            "fi": "Kaikki ilmansuunnat, erityisesti harjanteiden lähellä ja rinteen taitteissa.",
-            "en": "All aspects, especially near ridges and at breaks in the slope."
-          },
-          "koko": { "fi": "1–2, alle 2200 m harvinaisempia ja koko 1.", "en": "1–2. Rarer and size 1 below 2200 m." },
-          "teksti": {
-            "fi": "Hauraita ja helposti laukeavia. Syntyneet edellispäivien lounaistuulesta (SW) ja keskiviikon koillistuulesta (NE).",
-            "en": "Fragile and easy to trigger. Formed by south-westerly wind over the past days and north-easterly wind on Wednesday."
-          }
-        },
-        {
-          "nimi": { "fi": "Vanha heikko kerros", "en": "Old weak layer" },
-          "missa": {
-            "fi": "Yli 2500 m pohjoisrinteillä, yli 2800 m etelärinteillä.",
-            "en": "Above 2500 m on north-facing slopes, above 2800 m on south-facing slopes."
-          },
-          "koko": "3.",
-          "teksti": {
-            "fi": "Voi tehdä tuulilaatoista paksumpia ja leveämpiä.",
-            "en": "Can make the wind slabs thicker and wider."
-          }
-        },
-        {
-          "nimi": { "fi": "Liukulumivyöryt (pohjalaatat)", "en": "Glide avalanches" },
-          "missa": {
-            "fi": "Noin 1600–2200 m, sileä alusta kuten ruoho ja kalliolaatat.",
-            "en": "Around 1600–2200 m, on smooth ground such as grass and rock slabs."
-          },
-          "koko": "2.",
-          "teksti": {
-            "fi": "Voivat lähteä itsestään mihin aikaan vuorokaudesta tahansa.",
-            "en": "Can release on their own at any time of day or night."
-          }
-        }
-      ],
-      "merkit": {
-        "fi": "Halkeamat suksien alla, tuulen kuljettama lumi, kertymäalueet ja liukuhalkeamat.",
-        "en": "Cracks under your skis, snow blown by the wind, areas where snow has built up, and glide cracks."
-      },
-      "seuraava_paiva": {
-        "paiva": "2026-12-24",
-        "riski": "3/5",
-        "ylla": 3, "alla": null, "raja": null,
-        "teksti": {
-          "fi": "Kuivaa ja aurinkoista. Sää alkaa lauhtua ja koillinen Bise-tuuli voimistuu. Uusia tuulilaattoja korkealle ja harjanteiden lähelle.",
-          "en": "Dry and sunny. It starts to warm up, and the north-easterly Bise wind strengthens. New wind slabs high up and near ridges."
-        }
-      }
-    },
-    {
-      "maa": { "fi": "Italia", "en": "Italy" },
-      "alue": {
-        "fi": "Val Veny, Val Ferret, La Thuile ja Gran San Bernardo–Ollomont",
-        "en": "Val Veny, Val Ferret, La Thuile and Gran San Bernardo–Ollomont"
-      },
-      "lahde": "Regione Autonoma Valle d'Aosta / AINEVA",
-      "linkki": "https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&lang=it",
-      "laadittu": "2026-12-22T17:00",
-      "koskee": "2026-12-23",
-      "uusi_yleensa_klo": "17:30",
-      "historia": [
-        { "paiva": "2026-12-20", "ylla": 3, "alla": 2, "raja": "2300 m" },
-        { "paiva": "2026-12-21", "ylla": 3, "alla": 2, "raja": "2300 m" },
-        { "paiva": "2026-12-22", "ylla": 3, "alla": 1, "raja": { "fi": "metsänraja", "en": "treeline" } }
-      ],
-      "raja": { "fi": "metsänraja", "en": "treeline" },
-      "raja_m": null,
-      "riski_ylla": 3,
-      "riski_alla": 1,
-      "ongelmat": [
-        {
-          "nimi": { "fi": "Tuulilaatat", "en": "Wind slabs" },
-          "ilmansuunnat": ["E", "SE", "S", "SW", "W"],
-          "missa": {
-            "fi": "Metsänrajan yläpuolella idästä etelän kautta länteen. Erityisesti harjanteiden lähellä, painanteissa ja kuluaareissa.",
-            "en": "Above the treeline, from east through south to west. Especially near ridges, in bowls and in gullies."
-          },
-          "koko": "2.",
-          "teksti": {
-            "fi": "Maanantain tuuli teki pehmeitä tuulilaattoja, ja päivän aikana voimistuva tuuli tekee niitä lisää. Vaarapaikat ja laukeamisherkkyys lisääntyvät päivän mittaan. Yksikin laskija voi laukaista laatan, etenkin hyvin jyrkässä rinteessä.",
-            "en": "Monday's wind formed soft wind slabs, and the strengthening wind will form more during the day. Danger spots and the likelihood of triggering increase through the day. A single skier can trigger a slab, especially on a very steep slope."
-          }
-        }
-      ],
-      "merkit": { "fi": "Halkeamat, joita syntyy, kun lumelle astuu.", "en": "Cracks that form when you step on the snow." },
-      "seuraava_paiva": {
-        "paiva": "2026-12-24",
-        "riski": { "fi": "ennallaan", "en": "unchanged" },
-        "ylla": null, "alla": null, "raja": null,
-        "teksti": { "fi": "Tuuli on monin paikoin voimakasta.", "en": "Strong wind in many areas." }
-      }
-    }
-  ],
-
-  "saa": {
-    "paiva": "2026-12-23",
-    "teksti": {
-      "fi": "Aamulla jäätävää sumua, keskivuoristossa mahdollisesti hiutaleita. Iltapäivällä selkenee. Tuuli koillisesta (NE).",
-      "en": "Freezing fog in the morning, possibly a few flakes at mid-mountain level. Clearing in the afternoon. North-easterly wind (NE)."
-    },
-    "lahteet": [
-      { "nimi": { "fi": "Météo-France, Mont-Blancin bulletiini (PDF)", "en": "Météo-France, Mont Blanc bulletin (PDF, in French)" }, "linkki": "https://skitour.fr/neige/bera_03.pdf" }
-    ],
-    "jaksot": [{ "fi": "yö", "en": "night" }, { "fi": "aamu", "en": "morning" }, { "fi": "iltapäivä", "en": "afternoon" }, { "fi": "ilta", "en": "evening" }],
-    "nollaraja_m": [1400, 1400, 1500, 1700],
-    "tuuli_2000_kmh": [5, 20, 20, 25],
-    "tuuli_4000_kmh": [30, 40, 60, 80]
-  },
-
-  "lumi": {
-    "lahteet": [
-      { "nimi": { "fi": "Ranska: Météo-France, Mont-Blancin bulletiini (PDF)", "en": "France: Météo-France, Mont Blanc bulletin (PDF, in French)" }, "linkki": "https://skitour.fr/neige/bera_03.pdf" },
-      { "nimi": { "fi": "Italia: AINEVA / Valle d'Aosta", "en": "Italy: AINEVA / Valle d'Aosta" }, "linkki": "https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&lang=it" }
-    ],
-    "tuore": [
-      { "fi": "1300–1600 m: 15–30 cm tuoretta, märkää lunta.", "en": "1300–1600 m: 15–30 cm of fresh, wet snow." },
-      {
-        "fi": "Yli 1600 m: 30–50 cm kevyttä tuoretta lunta kovan pohjan päällä. Harjanteilla tuulen kovettamaa tai paljasta.",
-        "en": "Above 1600 m: 30–50 cm of light fresh snow on a hard base. Wind-packed or bare on ridges."
-      },
-      {
-        "fi": "Alle 1300 m lunta on vielä vähän hiihtämiseen, ja kivet ovat lähellä pintaa.",
-        "en": "Below 1300 m there is still too little snow for good skiing, and rocks are close to the surface."
-      }
-    ],
-    "italia": [
-      {
-        "fi": "Perjantaista alkaen 30–40 cm uutta lunta, paikoin 60 cm.",
-        "en": "30–40 cm of new snow since Friday, up to 60 cm in places."
-      },
-      {
-        "fi": "Metsänrajan yläpuolella lunta on hyvin vaihtelevasti, ja tuore lumi peittää kiviä. Alhaalla lunta on vähän.",
-        "en": "Above the treeline the snow depth varies a lot, and the fresh snow hides rocks. There is little snow lower down."
-      },
-      {
-        "fi": "Keskikorkeuksilla ja ylhäällä on yksittäisiä heikkoja kerroksia. Sunnuntaina havaittiin keskikokoisia lumivyöryjä hyvin jyrkissä rinteissä.",
-        "en": "Isolated weak layers at mid and high elevations. Medium-sized avalanches were seen on very steep slopes on Sunday."
-      }
-    ],
-    "syvyys_cm": [
-      { "korkeus": 2500, "pohjoinen": 210, "etela": 190 },
-      { "korkeus": 2000, "pohjoinen": 125, "etela": 115 },
-      { "korkeus": 1500, "pohjoinen": 90, "etela": 65 }
-    ],
-    "syvyys_paiva": "2026-12-22"
-  },
-
-  "asemat": [
-    {
-      "id": "midi", "nimi": "Aiguille du Midi", "korkeus": 3845, "maa": { "fi": "Ranska", "en": "France" },
-      "lahde": "Météo60", "linkki": "https://www.meteo60.fr/stations-releves/station-jour",
-      "nyt": { "klo": "08", "lampo": -13.2, "suunta": "NW", "tuuli": 32, "puuska": 42 },
-      "vrk": { "min": -13.9, "max": -11.2, "suunta": "W", "tuuli": 8, "puuska": 42, "sade": 0 }
-    },
-    {
-      "id": "helbronner", "nimi": "Punta Helbronner", "korkeus": 3460, "maa": { "fi": "Italia", "en": "Italy" },
-      "lahde": "Skyway Monte Bianco", "linkki": "https://www.montebianco.com/it/webcam-e-meteo",
-      "nyt": { "klo": "9.50", "lampo": -10.4, "suunta": "NW", "tuuli": 6 },
-      "vrk": null
-    },
-    {
-      "id": "rouges", "nimi": "Aiguilles Rouges", "korkeus": 2365, "maa": { "fi": "Ranska", "en": "France" },
-      "lahde": "Météo60", "linkki": "https://www.meteo60.fr/stations-releves/station-jour",
-      "nyt": { "klo": "07", "lampo": -7.6, "suunta": "N", "tuuli": 4, "puuska": 13 },
-      "vrk": { "min": -7.9, "max": -4.5, "suunta": "NNW", "tuuli": 2, "puuska": 23, "sade": 0 }
-    },
-    {
-      "id": "saxe", "nimi": "Mont de la Saxe", "korkeus": 2076, "maa": { "fi": "Italia", "en": "Italy" },
-      "lahde": "Centro Funzionale", "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1200",
-      "nyt": { "klo": "9.50", "lampo": -4.6, "suunta": "ENE", "tuuli": 12 },
-      "vrk": { "min": -6.6, "max": -4.4 },
-      "lumi": { "ennen": 85, "nyt": 81 }
-    },
-    {
-      "id": "dolonne", "nimi": "Dolonne", "korkeus": 1200, "maa": { "fi": "Italia", "en": "Italy" },
-      "lahde": "Centro Funzionale", "linkki": "https://presidi2.regione.vda.it/str_dataview_station/3110",
-      "nyt": { "klo": "9.50", "lampo": 0.9, "suunta": null, "tuuli": 0 },
-      "vrk": { "min": -2.6, "max": 2.6 },
-      "lumi": { "ennen": 11, "nyt": 7 }
-    },
-    {
-      "id": "lespraz", "nimi": "Les Praz", "korkeus": 1042, "maa": { "fi": "Ranska", "en": "France" },
-      "lahde": "Météo60", "linkki": "https://www.meteo60.fr/stations-releves/station-jour",
-      "nyt": { "klo": "08", "lampo": -2.7, "suunta": null, "tuuli": 0, "puuska": 9 },
-      "vrk": { "min": -2.8, "max": 2.2, "suunta": null, "tuuli": 0, "puuska": 13, "sade": 0 }
-    }
-  ],
-
-  "tulkinta": {
-
-    "fi": "Tuuli on 2365 metrissä vielä heikkoa, joten koillistuulen kuormitus on vasta alkamassa keskikorkeuksilla. Midillä luoteistuuli on jo voimakas ja kuormittaa itä- ja kaakkoisrinteitä. Punta Helbronnerissa luoteistuuli oli klo 9.50 vielä heikkoa. Ennusteen mukaan tuuli yltyy 4000 metrissä illaksi 80 km/h:iin. Sadetta mittaavilla asemilla ei ole satanut 24 tuntiin. Italian puoli on lauhempi kuin Ranskan.",
-
-    "en": "The wind is still light at 2365 m, so loading from the north-easterly wind is only just starting at mid elevations. On the Midi the north-westerly wind is already strong and is loading east and south-east slopes. At Punta Helbronner the north-westerly wind was still light at 9:50. The forecast has the wind at 4000 m rising to 80 km/h by the evening. The stations that measure precipitation have recorded none in 24 hours. The Italian side is milder than the French side."
-
-  },
-
-  "kentalta": {
-    "paiva": "2026-12-22",
-    "lahteet": [
-      { "nimi": "La Chamoniarde, Fil info", "linkki": "https://www.chamoniarde.com/montagne/fil-info?activity=toutes&id=" }
-    ],
-    "havainnot": [
-      { "paikka": "Argentière", "teksti": { "fi": "Lunta on hyvin, mutta se on tuulen työstämää. Jyrkissä rinteissä spontaaneja lumivyöryjä. Col du Chardonnet'lla käännyttiin puolivälistä.", "en": "Plenty of snow, but worked by the wind. Natural avalanches on steep slopes. A party turned around halfway on Col du Chardonnet." } },
-      { "paikka": "Cascade de Bérard", "teksti": { "fi": "Suljettu huollon vuoksi.", "en": "Closed for maintenance." } },
-      { "paikka": "Refuge de Loriaz", "teksti": { "fi": "Talviavaus on lykätty.", "en": "The winter opening has been postponed." } }
-    ]
-  },
-
-  "kuvat": {
-    "kartta": { "tiedosto": "asemakartta.jpg", "paiva": "2026-12-23", "klo": "8" }
+ "asemat_paivitetty": "2026-12-23T08:00",
+ "tarkeaa_tanaan": [
+  {
+   "paiva": "2026-12-23",
+   "otsikko": {
+    "fi": "Val Ferretin tie suljettu (Courmayeur)",
+    "en": "Val Ferret road closed (Courmayeur)"
+   },
+   "teksti": {
+    "fi": "La Palud–Planpincieux on kiinni autoilta ja jalankulkijoilta klo 8.15 alkaen, kunnes lumivyöryjen ennaltaehkäisevä laukaisu (PIDAV) on ohi. Laukaisualueet ovat Marbrée, Rochefort ja Praz de Moulin.",
+    "en": "The road between La Palud and Planpincieux is closed to cars and pedestrians from 08:15 until the preventive avalanche release (PIDAV) is finished. The release zones are Marbrée, Rochefort and Praz de Moulin."
+   },
+   "lahde": "AostaSera",
+   "linkki": "https://aostasera.it/notizie/montagna/domani-mattina-chiude-la-val-ferret-per-il-piano-di-distacco-artificiale-delle-valanghe/"
   }
+ ],
+ "yhteista": {
+  "fi": "Tuulilaatat ovat pääongelma kaikissa kolmessa maassa. Riski on ylhäällä 3/5 Ranskassa ja Italiassa ja 2/5 Sveitsissä. Tuuli voimistuu iltaa kohti, ja Italian bulletiinin mukaan vaara kasvaa päivän mittaan.",
+  "en": "Wind slabs are the main problem in all three countries. The risk higher up is 3/5 in France and Italy and 2/5 in Switzerland. The wind picks up towards the evening, and the Italian bulletin says the danger will increase during the day."
+ },
+ "riskin_kehitys": {
+  "fi": "Riski on ollut ylhäällä 3/5 Ranskassa ja Italiassa joka päivä sunnuntaista lähtien. Sveitsissä se laski tiistaina kahteen. Ranskassa raja on noussut 1800 metristä 2200 metriin, ja Italiassa alarinteiden riski on laskenut kahdesta yhteen.",
+  "en": "The risk higher up has been 3/5 in France and Italy every day since Sunday. In Switzerland it dropped to two on Tuesday. In France the limit has risen from 1800 to 2200 m, and in Italy the risk on the lower slopes has dropped from two to one."
+ },
+ "tulkinta": {
+  "fi": "Tuuli oli aamulla Aiguilles Rougesin asemalla 2365 metrissä vielä heikkoa, joten koillistuulen kuormitus oli vasta alkamassa keskikorkeuksilla. Midillä luoteistuuli oli jo voimakas ja kuormitti itä- ja kaakkoisrinteitä. Punta Helbronnerissa tuuli voimistui aamun aikana, ja Grand St-Bernardin solassa puhalsi idästä 29 km/h. Ennusteen mukaan tuuli yltyy 4000 metrissä illaksi 80 km/h:iin. Italian puoli on lauhempi kuin Ranskan.",
+  "en": "In the morning the wind was still light at the Aiguilles Rouges station at 2365 m, so loading from the north-easterly wind was only just starting at mid elevations. On the Midi the north-westerly wind was already strong and was loading east and south-east slopes. At Punta Helbronner the wind picked up during the morning, and at the Grand St-Bernard pass it blew from the east at 29 km/h. The forecast has the wind at 4000 m rising to 80 km/h by the evening. The Italian side is milder than the French side."
+ },
+ "bulletiinit": [
+  {
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "alue": {
+    "fi": "Mont-Blancin massiivi",
+    "en": "Mont Blanc massif"
+   },
+   "lahde": "Météo-France",
+   "linkki": "https://skitour.fr/neige/bera_03.pdf",
+   "laadittu": "2026-12-22T16:00",
+   "koskee": "2026-12-23",
+   "uusi_yleensa_klo": "16:30",
+   "historia": [
+    {
+     "paiva": "2026-12-20",
+     "ylla": 3,
+     "alla": 2,
+     "raja": "1800 m"
+    },
+    {
+     "paiva": "2026-12-21",
+     "ylla": 3,
+     "alla": 2,
+     "raja": "1800 m"
+    },
+    {
+     "paiva": "2026-12-22",
+     "ylla": 3,
+     "alla": 2,
+     "raja": "1800 m"
+    }
+   ],
+   "raja": "2200 m",
+   "raja_m": 2200,
+   "riski_ylla": 3,
+   "riski_alla": 2,
+   "ongelmat": [
+    {
+     "nimi": {
+      "fi": "Tuulilaatat tuoreessa lumessa",
+      "en": "Wind slabs in fresh snow"
+     },
+     "ilmansuunnat": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "missa": {
+      "fi": "Kaikki ilmansuunnat, erityisesti harjanteiden lähellä ja rinteen taitteissa.",
+      "en": "All aspects, especially near ridges and at breaks in the slope."
+     },
+     "koko": {
+      "fi": "1–2, alle 2200 m harvinaisempia ja koko 1.",
+      "en": "1–2. Rarer and size 1 below 2200 m."
+     },
+     "teksti": {
+      "fi": "Hauraita ja helposti laukeavia. Syntyneet edellispäivien lounaistuulesta (SW) ja keskiviikon koillistuulesta (NE).",
+      "en": "Fragile and easy to trigger. Formed by south-westerly wind over the past days and north-easterly wind on Wednesday."
+     }
+    },
+    {
+     "nimi": {
+      "fi": "Vanha heikko kerros",
+      "en": "Old weak layer"
+     },
+     "missa": {
+      "fi": "Yli 2500 m pohjoisrinteillä, yli 2800 m etelärinteillä.",
+      "en": "Above 2500 m on north-facing slopes, above 2800 m on south-facing slopes."
+     },
+     "koko": "3.",
+     "teksti": {
+      "fi": "Voi tehdä tuulilaatoista paksumpia ja leveämpiä.",
+      "en": "Can make the wind slabs thicker and wider."
+     }
+    },
+    {
+     "nimi": {
+      "fi": "Liukulumivyöryt (pohjalaatat)",
+      "en": "Glide avalanches"
+     },
+     "missa": {
+      "fi": "Noin 1600–2200 m, sileä alusta kuten ruoho ja kalliolaatat.",
+      "en": "Around 1600–2200 m, on smooth ground such as grass and rock slabs."
+     },
+     "koko": "2.",
+     "teksti": {
+      "fi": "Voivat lähteä itsestään mihin aikaan vuorokaudesta tahansa.",
+      "en": "Can release on their own at any time of day or night."
+     }
+    }
+   ],
+   "merkit": {
+    "fi": "Halkeamat suksien alla, tuulen kuljettama lumi, kertymäalueet ja liukuhalkeamat.",
+    "en": "Cracks under your skis, snow blown by the wind, areas where snow has built up, and glide cracks."
+   },
+   "seuraava_paiva": {
+    "paiva": "2026-12-24",
+    "riski": "3/5",
+    "ylla": 3,
+    "alla": null,
+    "raja": null,
+    "teksti": {
+     "fi": "Kuivaa ja aurinkoista. Sää alkaa lauhtua ja koillinen Bise-tuuli voimistuu. Uusia tuulilaattoja korkealle ja harjanteiden lähelle.",
+     "en": "Dry and sunny. It starts to warm up, and the north-easterly Bise wind strengthens. New wind slabs high up and near ridges."
+    }
+   },
+   "tunnus": "FR"
+  },
+  {
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "alue": {
+    "fi": "Val Veny, Val Ferret, La Thuile ja Gran San Bernardo–Ollomont",
+    "en": "Val Veny, Val Ferret, La Thuile and Gran San Bernardo–Ollomont"
+   },
+   "lahde": "Regione Autonoma Valle d'Aosta / AINEVA",
+   "linkki": "https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&lang=it",
+   "laadittu": "2026-12-22T17:00",
+   "koskee": "2026-12-23",
+   "uusi_yleensa_klo": "17:30",
+   "historia": [
+    {
+     "paiva": "2026-12-20",
+     "ylla": 3,
+     "alla": 2,
+     "raja": "2300 m"
+    },
+    {
+     "paiva": "2026-12-21",
+     "ylla": 3,
+     "alla": 2,
+     "raja": "2300 m"
+    },
+    {
+     "paiva": "2026-12-22",
+     "ylla": 3,
+     "alla": 1,
+     "raja": {
+      "fi": "metsänraja",
+      "en": "treeline"
+     }
+    }
+   ],
+   "raja": {
+    "fi": "metsänraja",
+    "en": "treeline"
+   },
+   "raja_m": null,
+   "riski_ylla": 3,
+   "riski_alla": 1,
+   "ongelmat": [
+    {
+     "nimi": {
+      "fi": "Tuulilaatat",
+      "en": "Wind slabs"
+     },
+     "ilmansuunnat": [
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W"
+     ],
+     "missa": {
+      "fi": "Metsänrajan yläpuolella idästä etelän kautta länteen. Erityisesti harjanteiden lähellä, painanteissa ja kuluaareissa.",
+      "en": "Above the treeline, from east through south to west. Especially near ridges, in bowls and in gullies."
+     },
+     "koko": "2.",
+     "teksti": {
+      "fi": "Maanantain tuuli teki pehmeitä tuulilaattoja, ja päivän aikana voimistuva tuuli tekee niitä lisää. Vaarapaikat ja laukeamisherkkyys lisääntyvät päivän mittaan. Yksikin laskija voi laukaista laatan, etenkin hyvin jyrkässä rinteessä.",
+      "en": "Monday's wind formed soft wind slabs, and the strengthening wind will form more during the day. Danger spots and the likelihood of triggering increase through the day. A single skier can trigger a slab, especially on a very steep slope."
+     }
+    }
+   ],
+   "merkit": {
+    "fi": "Halkeamat, joita syntyy, kun lumelle astuu.",
+    "en": "Cracks that form when you step on the snow."
+   },
+   "seuraava_paiva": {
+    "paiva": "2026-12-24",
+    "riski": {
+     "fi": "ennallaan",
+     "en": "unchanged"
+    },
+    "ylla": null,
+    "alla": null,
+    "raja": null,
+    "teksti": {
+     "fi": "Tuuli on monin paikoin voimakasta.",
+     "en": "Strong wind in many areas."
+    }
+   },
+   "tunnus": "IT"
+  },
+  {
+   "tunnus": "CH",
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "alue": {
+    "fi": "Val d'Entremont ja Val Ferret, Emosson ja Génépi",
+    "en": "Val d'Entremont and Val Ferret, Emosson and Génépi"
+   },
+   "lahde": "WSL Institute for Snow and Avalanche Research SLF",
+   "linkki": "https://whiterisk.ch/en/conditions",
+   "laadittu": "2026-12-23T08:00",
+   "koskee": "2026-12-23",
+   "uusi_yleensa_klo": "17:15",
+   "historia": [
+    {
+     "paiva": "2026-12-20",
+     "ylla": 3,
+     "alla": null,
+     "raja": "2200 m"
+    },
+    {
+     "paiva": "2026-12-21",
+     "ylla": 3,
+     "alla": null,
+     "raja": "2200 m"
+    },
+    {
+     "paiva": "2026-12-22",
+     "ylla": 2,
+     "alla": null,
+     "raja": "2000 m"
+    }
+   ],
+   "raja": "2000 m",
+   "raja_m": 2000,
+   "riski_ylla": 2,
+   "riski_alla": null,
+   "ongelmat": [
+    {
+     "nimi": {
+      "fi": "Tuulilaatat",
+      "en": "Wind slabs"
+     },
+     "ilmansuunnat": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "W",
+      "NW"
+     ],
+     "missa": {
+      "fi": "Yli 2000 m, lännestä pohjoisen kautta kaakkoon.",
+      "en": "Above 2000 m, from west through north to south-east."
+     },
+     "koko": {
+      "fi": "Myös keskikokoisia (2).",
+      "en": "Also medium-sized (2)."
+     },
+     "teksti": {
+      "fi": "Hieman vanhemmat tuulilaatat ovat suurin vaara. Ne ovat paikoin uuden lumen alla ja siksi vaikeita tunnistaa. Yksikin laskija voi paikoin laukaista lumivyöryn.",
+      "en": "The somewhat older wind slabs are the main danger. In places they are under new snow and so hard to recognise. A single skier can trigger an avalanche in isolated places."
+     }
+    },
+    {
+     "nimi": {
+      "fi": "Särmikkäät kerrokset syvemmällä",
+      "en": "Faceted layers deeper down"
+     },
+     "missa": {
+      "fi": "Paikoin siellä, missä lunta on vähän tai sen määrä vaihtuu nopeasti.",
+      "en": "In isolated places where the snow is shallow or its depth changes quickly."
+     },
+     "koko": null,
+     "teksti": {
+      "fi": "Laskija voi vielä yksittäisissä paikoissa häiritä niitä. Muuten lumipeite on enimmäkseen suotuisa.",
+      "en": "A skier can still disturb them in isolated places. Otherwise the snowpack is mostly favourable."
+     }
+    }
+   ],
+   "merkit": null,
+   "seuraava_paiva": {
+    "paiva": "2026-12-24",
+    "riski": {
+     "fi": "nousee hieman",
+     "en": "rising slightly"
+    },
+    "ylla": null,
+    "alla": null,
+    "raja": null,
+    "teksti": {
+     "fi": "Kuivien lumivyöryjen vaara kasvaa hieman.",
+     "en": "The danger of dry avalanches will increase slightly."
+    }
+   }
+  }
+ ],
+ "asemat": [
+  {
+   "id": "midi",
+   "nimi": "Aiguille du Midi",
+   "korkeus": 3845,
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "lahde": "Météo60",
+   "linkki": "https://www.meteo60.fr/stations-releves/station-jour",
+   "nyt": {
+    "klo": "08",
+    "lampo": -13.2,
+    "suunta": "NW",
+    "tuuli": 32,
+    "puuska": 42
+   },
+   "vrk": {
+    "min": -13.9,
+    "max": -11.2,
+    "suunta": "W",
+    "tuuli": 8,
+    "puuska": 42,
+    "sade": 0
+   },
+   "lat": 45.8785,
+   "lon": 6.8875,
+   "paa": true
+  },
+  {
+   "id": "couvercle",
+   "nimi": "Couvercle",
+   "korkeus": 2758,
+   "lat": 45.9097,
+   "lon": 6.9588,
+   "lahde": "Météo-France",
+   "linkki": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires",
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "nyt": {
+    "klo": "05",
+    "lampo": -9.6,
+    "tuuli": 4,
+    "suunta": "NE",
+    "asteet": 50,
+    "puuska": 10
+   },
+   "vrk": {
+    "min": -9.6,
+    "max": -6.1,
+    "tuuli": 2,
+    "suunta": "ENE",
+    "puuska": 12
+   },
+   "lumi": {
+    "ennen": 186,
+    "nyt": 178
+   },
+   "paa": true
+  },
+  {
+   "id": "rouges",
+   "nimi": "Aiguilles Rouges",
+   "korkeus": 2365,
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "lahde": "Météo60",
+   "linkki": "https://www.meteo60.fr/stations-releves/station-jour",
+   "nyt": {
+    "klo": "07",
+    "lampo": -7.6,
+    "suunta": "N",
+    "tuuli": 4,
+    "puuska": 13
+   },
+   "vrk": {
+    "min": -7.9,
+    "max": -4.5,
+    "suunta": "NNW",
+    "tuuli": 2,
+    "puuska": 23,
+    "sade": 0
+   },
+   "lat": 45.9803,
+   "lon": 6.8916,
+   "lumi": {
+    "ennen": 49,
+    "nyt": 47
+   },
+   "paa": true
+  },
+  {
+   "id": "lognan",
+   "nimi": "Lognan",
+   "korkeus": 1970,
+   "lat": 45.9683,
+   "lon": 6.9428,
+   "lahde": "Météo-France",
+   "linkki": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires",
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "lumi": {
+    "ennen": 134,
+    "nyt": 130
+   }
+  },
+  {
+   "id": "flegere",
+   "nimi": "La Flégère",
+   "korkeus": 1850,
+   "lat": 45.9625,
+   "lon": 6.8892,
+   "lahde": "Météo-France",
+   "linkki": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires",
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "lumi": {
+    "ennen": 130,
+    "nyt": 128
+   }
+  },
+  {
+   "id": "letour",
+   "nimi": "Le Tour",
+   "korkeus": 1500,
+   "lat": 46.0038,
+   "lon": 6.9485,
+   "lahde": "Météo-France",
+   "linkki": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires",
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "nyt": {
+    "klo": "06",
+    "lampo": -4,
+    "tuuli": 6,
+    "suunta": "NNE",
+    "asteet": 30,
+    "puuska": 18
+   },
+   "vrk": {
+    "min": -5.6,
+    "max": 0.7,
+    "tuuli": 8,
+    "suunta": "N",
+    "puuska": 38
+   },
+   "lumi": {
+    "ennen": 91,
+    "nyt": 88
+   },
+   "paa": true
+  },
+  {
+   "id": "vallorcine",
+   "nimi": "Vallorcine",
+   "korkeus": 1326,
+   "lat": 46.0203,
+   "lon": 6.9192,
+   "lahde": "Météo-France",
+   "linkki": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires",
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "nyt": {
+    "klo": "06",
+    "lampo": -6.1
+   },
+   "vrk": {
+    "min": -6.4,
+    "max": 1.7
+   },
+   "lumi": {
+    "ennen": 53,
+    "nyt": 55
+   }
+  },
+  {
+   "id": "lespraz",
+   "nimi": "Les Praz",
+   "korkeus": 1042,
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "lahde": "Météo60",
+   "linkki": "https://www.meteo60.fr/stations-releves/station-jour",
+   "nyt": {
+    "klo": "08",
+    "lampo": -2.7,
+    "suunta": null,
+    "tuuli": 0,
+    "puuska": 9
+   },
+   "vrk": {
+    "min": -2.8,
+    "max": 2.2,
+    "suunta": null,
+    "tuuli": 0,
+    "puuska": 13,
+    "sade": 0
+   },
+   "lat": 45.9235,
+   "lon": 6.8676,
+   "lumi": {
+    "ennen": 8,
+    "nyt": 8
+   },
+   "paa": true
+  },
+  {
+   "id": "helbronner",
+   "nimi": "Punta Helbronner",
+   "korkeus": 3460,
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "lahde": "Skyway Monte Bianco",
+   "linkki": "https://www.montebianco.com/it/webcam-e-meteo",
+   "nyt": {
+    "klo": "10.05",
+    "lampo": -10.4,
+    "suunta": "NNW",
+    "asteet": 327,
+    "tuuli": 18
+   },
+   "vrk": null,
+   "lat": 45.8457,
+   "lon": 6.9319,
+   "paa": true
+  },
+  {
+   "id": "lavancher",
+   "nimi": "Lavancher",
+   "korkeus": 2842,
+   "lat": 45.7952,
+   "lon": 7.0201,
+   "lahde": "Centro Funzionale",
+   "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1390",
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -7.4
+   },
+   "vrk": {
+    "min": -10.5,
+    "max": -7.2
+   },
+   "lumi": {
+    "ennen": 160,
+    "nyt": 156
+   }
+  },
+  {
+   "id": "botsalet",
+   "nimi": "Mont-Botsalet",
+   "korkeus": 2500,
+   "lat": 45.8414,
+   "lon": 7.1491,
+   "lahde": "Centro Funzionale",
+   "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1610",
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -6.7,
+    "tuuli": 35,
+    "suunta": "NNW",
+    "asteet": 343
+   },
+   "vrk": {
+    "min": -9.3,
+    "max": -6.7
+   }
+  },
+  {
+   "id": "grandetete",
+   "nimi": "La Grande Tête",
+   "korkeus": 2430,
+   "lat": 45.6837,
+   "lon": 6.9159,
+   "lahde": "Centro Funzionale",
+   "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1340",
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -7.3,
+    "tuuli": 12,
+    "suunta": "SW",
+    "asteet": 219
+   },
+   "vrk": {
+    "min": -7.7,
+    "max": -6
+   },
+   "lumi": {
+    "ennen": 98,
+    "nyt": 83
+   }
+  },
+  {
+   "id": "gsbit",
+   "nimi": "Gran San Bernardo",
+   "korkeus": 2360,
+   "lat": 45.8695,
+   "lon": 7.1536,
+   "lahde": "Centro Funzionale",
+   "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1600",
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -6.4,
+    "tuuli": 15,
+    "suunta": "N",
+    "asteet": 352
+   },
+   "vrk": {
+    "min": -7.6,
+    "max": -4.6,
+    "tuuli": 8,
+    "suunta": "NNW"
+   },
+   "lumi": {
+    "ennen": 122,
+    "nyt": 113
+   },
+   "paa": true
+  },
+  {
+   "id": "ferrachet",
+   "nimi": "Ferrachet",
+   "korkeus": 2290,
+   "lat": 45.8668,
+   "lon": 7.0275,
+   "lahde": "Centro Funzionale",
+   "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1170",
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -6
+   },
+   "vrk": {
+    "min": -7.4,
+    "max": -5.1
+   },
+   "lumi": {
+    "ennen": 108,
+    "nyt": 106
+   }
+  },
+  {
+   "id": "lexblanche",
+   "nimi": "Lex Blanche",
+   "korkeus": 2162,
+   "lat": 45.7664,
+   "lon": 6.8383,
+   "lahde": "Centro Funzionale",
+   "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1190",
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -6
+   },
+   "vrk": {
+    "min": -6.3,
+    "max": -4.4
+   }
+  },
+  {
+   "id": "saxe",
+   "nimi": "Mont de la Saxe",
+   "korkeus": 2076,
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "lahde": "Centro Funzionale",
+   "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1200",
+   "nyt": {
+    "klo": "10.07",
+    "lampo": -4.7,
+    "suunta": "ENE",
+    "asteet": 59,
+    "tuuli": 16
+   },
+   "vrk": {
+    "min": -6.3,
+    "max": -4.4,
+    "suunta": "NE",
+    "tuuli": 11
+   },
+   "lumi": {
+    "ennen": 86,
+    "nyt": 81
+   },
+   "lat": 45.817,
+   "lon": 6.982,
+   "paa": true
+  },
+  {
+   "id": "predebard",
+   "nimi": "Pré-de-Bard",
+   "korkeus": 2040,
+   "lat": 45.8843,
+   "lon": 7.0652,
+   "lahde": "Centro Funzionale",
+   "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1220",
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -4.2
+   },
+   "vrk": {
+    "min": -6.1,
+    "max": -3.5
+   }
+  },
+  {
+   "id": "dolonne",
+   "nimi": "Dolonne",
+   "korkeus": 1200,
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "lahde": "Centro Funzionale",
+   "linkki": "https://presidi2.regione.vda.it/str_dataview_station/3110",
+   "nyt": {
+    "klo": "10.07",
+    "lampo": 1.3,
+    "suunta": "NNW",
+    "asteet": 348,
+    "tuuli": 2
+   },
+   "vrk": {
+    "min": -2.6,
+    "max": 2.6
+   },
+   "lumi": {
+    "ennen": 11,
+    "nyt": 7
+   },
+   "lat": 45.7945,
+   "lon": 6.9664,
+   "paa": true
+  },
+  {
+   "id": "portalet",
+   "nimi": "Le Portalet",
+   "korkeus": 3344,
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "lahde": "SLF",
+   "linkki": "https://whiterisk.ch/en/conditions/measurements/station/IMIS/FOU1",
+   "lat": 45.9915,
+   "lon": 7.056,
+   "nyt": {
+    "klo": "10.00",
+    "lampo": -11.2,
+    "suunta": "NW",
+    "asteet": 312,
+    "tuuli": 16,
+    "puuska": 19
+   },
+   "vrk": {
+    "min": -12.4,
+    "max": -9.9,
+    "suunta": "WNW",
+    "tuuli": 11,
+    "puuska": 34
+   },
+   "paa": true
+  },
+  {
+   "id": "bov1",
+   "nimi": "Pointe de Boveire",
+   "korkeus": 3211,
+   "lat": 45.9945,
+   "lon": 7.2399,
+   "lahde": "SLF",
+   "linkki": "https://whiterisk.ch/en/conditions/measurements/station/IMIS/BOV1",
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -9.4,
+    "tuuli": 20,
+    "suunta": "ENE",
+    "asteet": 61,
+    "puuska": 25
+   },
+   "vrk": {
+    "min": -11.2,
+    "max": -9.2,
+    "tuuli": 18,
+    "suunta": "ENE",
+    "puuska": 38
+   }
+  },
+  {
+   "id": "evole",
+   "nimi": "Glacier de l'Evole",
+   "korkeus": 2800,
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "lahde": "SLF",
+   "linkki": "https://whiterisk.ch/en/conditions/measurements/station/IMIS/FOU2",
+   "lat": 45.9718,
+   "lon": 7.0672,
+   "nyt": {
+    "klo": "9.30",
+    "lampo": -7.4,
+    "suunta": "ESE",
+    "asteet": 102,
+    "tuuli": 8,
+    "puuska": 15
+   },
+   "vrk": {
+    "min": -10.0,
+    "max": -6.5,
+    "suunta": "SE",
+    "tuuli": 2,
+    "puuska": 17
+   },
+   "lumi": {
+    "ennen": 168,
+    "nyt": 164
+   },
+   "paa": true
+  },
+  {
+   "id": "fnh1",
+   "nimi": "Le Luisin",
+   "korkeus": 2785,
+   "lat": 46.1207,
+   "lon": 6.97,
+   "lahde": "SLF",
+   "linkki": "https://whiterisk.ch/en/conditions/measurements/station/IMIS/FNH1",
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -7.3,
+    "tuuli": 2,
+    "suunta": "ENE",
+    "asteet": 61,
+    "puuska": 5
+   },
+   "vrk": {
+    "min": -9.9,
+    "max": -7.3,
+    "tuuli": 7,
+    "suunta": "SSE",
+    "puuska": 32
+   }
+  },
+  {
+   "id": "bov2",
+   "nimi": "Pointe de Toules",
+   "korkeus": 2687,
+   "lat": 45.9848,
+   "lon": 7.2372,
+   "lahde": "SLF",
+   "linkki": "https://whiterisk.ch/en/conditions/measurements/station/IMIS/BOV2",
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -7.9,
+    "tuuli": 2,
+    "suunta": "NE",
+    "asteet": 53,
+    "puuska": 18
+   },
+   "vrk": {
+    "min": -10.7,
+    "max": -5.9,
+    "tuuli": 3,
+    "suunta": "NE",
+    "puuska": 22
+   },
+   "lumi": {
+    "ennen": 45,
+    "nyt": 44
+   }
+  },
+  {
+   "id": "gsb",
+   "nimi": "Col du Grand St-Bernard",
+   "korkeus": 2472,
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "lahde": "MeteoSwiss",
+   "linkki": "https://data.geo.admin.ch/ch.meteoschweiz.messwerte-aktuell/VQHA80.csv",
+   "lat": 45.869,
+   "lon": 7.1707,
+   "nyt": {
+    "klo": "9.50",
+    "lampo": -7.9,
+    "suunta": "E",
+    "asteet": 91,
+    "tuuli": 29,
+    "puuska": 36
+   },
+   "vrk": null,
+   "paa": true
+  },
+  {
+   "id": "fnh2",
+   "nimi": "L'Ecreuleuse",
+   "korkeus": 2252,
+   "lat": 46.1008,
+   "lon": 6.9641,
+   "lahde": "SLF",
+   "linkki": "https://whiterisk.ch/en/conditions/measurements/station/IMIS/FNH2",
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "nyt": {
+    "klo": "10",
+    "lampo": -6.7,
+    "tuuli": 1,
+    "suunta": "SW",
+    "asteet": 215,
+    "puuska": 5
+   },
+   "vrk": {
+    "min": -7.8,
+    "max": -5.6,
+    "tuuli": 2,
+    "suunta": "SW",
+    "puuska": 16
+   },
+   "lumi": {
+    "ennen": 197,
+    "nyt": 190
+   }
+  }
+ ],
+ "historia": {
+  "tuuli": {
+   "fi": "Le Portalet'n harjanteella tuuli kääntyi tiistai-iltapäivänä etelästä luoteeseen. Kovimmat puuskat, 34 km/h, mitattiin aamuyöllä. Mont de la Saxella koillistuuli voimistui tiistai-iltana.",
+   "en": "On the ridge at Le Portalet the wind turned from south to north-west on Tuesday afternoon. The strongest gusts, 34 km/h, came in the early hours. At Mont de la Saxe the north-easterly wind picked up on Tuesday evening."
+  },
+  "lampo": {
+   "fi": "Lämpötila on pysynyt pakkasella koko vuorokauden kaikilla asemilla 2000 metristä ylöspäin, eikä suuria muutoksia ole ollut.",
+   "en": "The air has stayed below freezing for the whole 24 hours at every station from 2000 m upwards, without large changes."
+  },
+  "pinta": {
+   "fi": "Lumen pinta oli koko vuorokauden ilmaa kylmempi, keskimäärin 8 astetta ja enimmillään 12,5 astetta (klo 2). Pinta ei ole siis sulanut eikä jäätynyt uudelleen.",
+   "en": "The snow surface was colder than the air for the whole 24 hours, by 8 degrees on average and 12.5 degrees at most (at 2:00). So the surface has not melted and refrozen."
+  },
+  "lahteet": [
+   {
+    "ennen": {
+     "fi": "Ranska:",
+     "en": "France:"
+    },
+    "nimi": "Météo-France, data.gouv.fr",
+    "linkki": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires"
+   },
+   {
+    "ennen": {
+     "fi": "Italia:",
+     "en": "Italy:"
+    },
+    "nimi": "Centro Funzionale Valle d'Aosta",
+    "linkki": "https://presidi2.regione.vda.it/str_dataview"
+   },
+   {
+    "ennen": {
+     "fi": "Sveitsi:",
+     "en": "Switzerland:"
+    },
+    "nimi": "SLF (IMIS)",
+    "linkki": "https://measurement-data.slf.ch/"
+   },
+   {
+    "ennen": {
+     "fi": "Col du Grand St-Bernard:",
+     "en": "Col du Grand St-Bernard:"
+    },
+    "nimi": "MeteoSwiss",
+    "linkki": "https://www.meteoswiss.admin.ch/services-and-publications/service/open-data.html"
+   }
+  ],
+  "paivat": {
+   "lumi": {
+    "fi": "Lunta tuli eniten 19.–20.12. Couverclessa (2758 m) lumensyvyys kasvoi 146 sentistä 182 senttiin ja L'Ecreuleusessa (2252 m) 160 sentistä 191 senttiin. Lognanissa (1970 m) kirjattiin 20.12. aamulla 62 cm uutta lunta. Italian puolella Mont de la Saxen lumensyvyys kasvoi 57 sentistä 89 senttiin. Aiguilles Rouges'n asemalla syvyys ei juuri muuttunut.",
+    "en": "Most of the snow fell on 19–20 December. At Couvercle (2758 m) the snow depth grew from 146 cm to 182 cm and at L'Ecreuleuse (2252 m) from 160 cm to 191 cm. Lognan (1970 m) recorded 62 cm of new snow on the morning of 20 December. On the Italian side the depth at Mont de la Saxe grew from 57 cm to 89 cm. At the Aiguilles Rouges station the depth hardly changed."
+   },
+   "lampo": {
+    "fi": "Jakson lämpimimmät päivät olivat 15.–16.12. Aiguilles Rouges'ssa (2365 m) mitattiin silloin +7,5 astetta. Sen jälkeen on kylmennyt päivä päivältä. Aiguille du Midillä alin lukema oli −19,5 astetta 12.12.",
+    "en": "The warmest days of the period were 15–16 December, when Aiguilles Rouges (2365 m) measured +7.5 degrees. It has cooled day by day since then. The lowest reading at Aiguille du Midi was −19.5 degrees on 12 December."
+   },
+   "tuuli": {
+    "fi": "Kovimmat puuskat olivat Aiguille du Midillä 139 km/h 16.12. ja Couverclessa 108 km/h 18.12. Col du Grand St-Bernardissa mitattiin 102 km/h 10.12. Viime päivinä tuuli on ollut heikompaa: Midin kovin puuska 22.12. oli 57 km/h. Italian asemien Mont-Botsalet, La Grande Tête ja Ferrachet tuulimittarit näyttivät 19.–22.12. nollaa, joten ne luvut on jätetty pois.",
+    "en": "The strongest gusts were 139 km/h at Aiguille du Midi on 16 December and 108 km/h at Couvercle on 18 December. Col du Grand St-Bernard measured 102 km/h on 10 December. The wind has been weaker in recent days: the strongest gust at the Midi on 22 December was 57 km/h. The anemometers at the Italian stations Mont-Botsalet, La Grande Tête and Ferrachet read zero on 19–22 December, so those values are left out."
+   },
+   "pinta": {
+    "fi": "Lumen pinta nousi nollaan 14.–15.12. asemilla Pointe de Toules (2687 m) ja L'Ecreuleuse (2252 m). Sen jälkeen pinta on pysynyt pakkasella. Öinä 21.–22.12. se jäähtyi asemasta riippuen −20…−25 asteeseen.",
+    "en": "The snow surface reached zero on 14–15 December at Pointe de Toules (2687 m) and L'Ecreuleuse (2252 m). Since then the surface has stayed below freezing. On the nights of 21–22 December it cooled to between −20 and −25 degrees, depending on the station."
+   }
+  }
+ },
+ "saa": {
+  "paiva": "2026-12-23",
+  "teksti": {
+   "fi": "Aamulla jäätävää sumua, keskivuoristossa mahdollisesti hiutaleita. Iltapäivällä selkenee. Tuuli koillisesta (NE).",
+   "en": "Freezing fog in the morning, possibly a few flakes at mid-mountain level. Clearing in the afternoon. North-easterly wind (NE)."
+  },
+  "tulevat": [
+   {
+    "paiva": "2026-12-24",
+    "nollaraja_m": 2500,
+    "teksti": {
+     "fi": "Enimmäkseen aurinkoista, yläpilviä. Aamu on kylmä. Pohjoinen Bise on ylhäällä yhä kovaa, ja rajut puuskat ovat mahdollisia.",
+     "en": "Mostly sunny with high clouds. Cold morning. The northerly Bise is still strong high up, and severe gusts are possible."
+    }
+   },
+   {
+    "paiva": "2026-12-25",
+    "nollaraja_m": 3500,
+    "teksti": {
+     "fi": "Aurinkoista. Bise alkaa heikentyä.",
+     "en": "Sunny. The Bise starts to ease."
+    }
+   },
+   {
+    "paiva": "2026-12-26",
+    "nollaraja_m": 3200,
+    "teksti": {
+     "fi": "Aurinkoista, mutta ennuste on epävarma. Iltapäivällä mahdollisesti yläpilviä.",
+     "en": "Sunny, but the forecast is uncertain. High clouds possible in the afternoon."
+    }
+   },
+   {
+    "paiva": "2026-12-27",
+    "nollaraja_m": null,
+    "teksti": {
+     "fi": "Ennusteet eroavat: toisen mukaan aurinkoista, toisen mukaan iltapäivällä voi tulla kuuroja.",
+     "en": "The forecasts differ: one says sunny, the other says showers are possible in the afternoon."
+    }
+   }
+  ],
+  "tulevat_teksti": {
+   "fi": "Nollaraja nousee torstaina noin 2500 metriin ja perjantaina noin 3500 metriin. Aurinkoiset rinteet lämpenevät selvästi.",
+   "en": "The freezing level rises to about 2500 m on Thursday and about 3500 m on Friday. Sunny slopes warm up clearly."
+  },
+  "tulevat_lahteet": [
+   {
+    "nimi": {
+     "fi": "chamonix-meteo.com (tuuli ja pilvisyys)",
+     "en": "chamonix-meteo.com (wind and cloud)"
+    },
+    "linkki": "https://chamonix-meteo.com/"
+   },
+   {
+    "nimi": {
+     "fi": "meteo-chamonix.org, Allan Crouvizier (nollaraja)",
+     "en": "meteo-chamonix.org, Allan Crouvizier (freezing level)"
+    },
+    "linkki": "https://meteo-chamonix.org/"
+   }
+  ],
+  "lahteet": [
+   {
+    "nimi": {
+     "fi": "Météo-France, Mont-Blancin bulletiini (PDF)",
+     "en": "Météo-France, Mont Blanc bulletin (PDF, in French)"
+    },
+    "linkki": "https://skitour.fr/neige/bera_03.pdf"
+   }
+  ],
+  "jaksot": [
+   {
+    "fi": "yö",
+    "en": "night"
+   },
+   {
+    "fi": "aamu",
+    "en": "morning"
+   },
+   {
+    "fi": "iltapäivä",
+    "en": "afternoon"
+   },
+   {
+    "fi": "ilta",
+    "en": "evening"
+   }
+  ],
+  "nollaraja_m": [
+   1400,
+   1400,
+   1500,
+   1700
+  ],
+  "tuuli_2000_kmh": [
+   5,
+   20,
+   20,
+   25
+  ],
+  "tuuli_4000_kmh": [
+   30,
+   40,
+   60,
+   80
+  ]
+ },
+ "lumi": {
+  "lahteet": [
+   {
+    "nimi": {
+     "fi": "Ranska: Météo-France, Mont-Blancin bulletiini (PDF)",
+     "en": "France: Météo-France, Mont Blanc bulletin (PDF, in French)"
+    },
+    "linkki": "https://skitour.fr/neige/bera_03.pdf"
+   },
+   {
+    "nimi": {
+     "fi": "Italia: AINEVA / Valle d'Aosta",
+     "en": "Italy: AINEVA / Valle d'Aosta"
+    },
+    "linkki": "https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&lang=it"
+   },
+   {
+    "nimi": {
+     "fi": "Sveitsi: SLF, Glacier de l'Evole",
+     "en": "Switzerland: SLF, Glacier de l'Evole"
+    },
+    "linkki": "https://whiterisk.ch/en/conditions/measurements/station/IMIS/FOU2"
+   },
+   {
+    "nimi": {
+     "fi": "Sveitsi: SLF, lumivyörybulletiini",
+     "en": "Switzerland: SLF, avalanche bulletin"
+    },
+    "linkki": "https://whiterisk.ch/en/conditions"
+   }
+  ],
+  "tuore": [
+   {
+    "fi": "1300–1600 m: 15–30 cm tuoretta, märkää lunta.",
+    "en": "1300–1600 m: 15–30 cm of fresh, wet snow."
+   },
+   {
+    "fi": "Yli 1600 m: 30–50 cm kevyttä tuoretta lunta kovan pohjan päällä. Harjanteilla tuulen kovettamaa tai paljasta.",
+    "en": "Above 1600 m: 30–50 cm of light fresh snow on a hard base. Wind-packed or bare on ridges."
+   },
+   {
+    "fi": "Alle 1300 m lunta on vielä vähän hiihtämiseen, ja kivet ovat lähellä pintaa.",
+    "en": "Below 1300 m there is still too little snow for good skiing, and rocks are close to the surface."
+   }
+  ],
+  "italia": [
+   {
+    "fi": "Perjantaista alkaen 30–40 cm uutta lunta, paikoin 60 cm.",
+    "en": "30–40 cm of new snow since Friday, up to 60 cm in places."
+   },
+   {
+    "fi": "Metsänrajan yläpuolella lunta on hyvin vaihtelevasti, ja tuore lumi peittää kiviä. Alhaalla lunta on vähän.",
+    "en": "Above the treeline the snow depth varies a lot, and the fresh snow hides rocks. There is little snow lower down."
+   },
+   {
+    "fi": "Keskikorkeuksilla ja ylhäällä on yksittäisiä heikkoja kerroksia. Sunnuntaina havaittiin keskikokoisia lumivyöryjä hyvin jyrkissä rinteissä.",
+    "en": "Isolated weak layers at mid and high elevations. Medium-sized avalanches were seen on very steep slopes on Sunday."
+   }
+  ],
+  "syvyys_cm": [
+   {
+    "korkeus": 2500,
+    "pohjoinen": 210,
+    "etela": 190
+   },
+   {
+    "korkeus": 2000,
+    "pohjoinen": 125,
+    "etela": 115
+   },
+   {
+    "korkeus": 1500,
+    "pohjoinen": 90,
+    "etela": 65
+   }
+  ],
+  "syvyys_paiva": "2026-12-22",
+  "sveitsi": [
+   {
+    "fi": "Glacier de l'Evole, 2800 m: lunta 164 cm. Uutta lunta 0 cm vuorokaudessa, 11 cm kolmessa ja 36 cm seitsemässä päivässä.",
+    "en": "Glacier de l'Evole, 2800 m: 164 cm of snow. New snow 0 cm in 24 hours, 11 cm in three days and 36 cm in seven days."
+   },
+   {
+    "fi": "Metsänrajan yläpuolella lumi on monin paikoin tuulen muovaamaa.",
+    "en": "Above the treeline the snow is often shaped by the wind."
+   }
+  ]
+ },
+ "webcamit": [
+  {
+   "nimi": "Aiguille du Midi",
+   "korkeus": 3842,
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "linkki": "https://en.chamonix.com/webcams/aiguille-du-midi-view-of-mont-blanc",
+   "lat": 45.8785,
+   "lon": 6.8875
+  },
+  {
+   "nimi": "Flégère, Index",
+   "korkeus": 2396,
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "linkki": "https://en.chamonix.com/webcams/flegere-index-2396-m",
+   "lat": 45.969,
+   "lon": 6.88
+  },
+  {
+   "nimi": "Brévent, Planpraz",
+   "korkeus": 2000,
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "linkki": "https://en.chamonix.com/brevent-altitude-2000",
+   "lat": 45.937,
+   "lon": 6.852
+  },
+  {
+   "nimi": {
+    "fi": "Kaikki Chamonix'n laakson kamerat",
+    "en": "All Chamonix valley webcams"
+   },
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "linkki": "https://en.chamonix.com/webcams"
+  },
+  {
+   "nimi": "Punta Helbronner, Skyway",
+   "korkeus": 3466,
+   "maa": {
+    "fi": "Italia",
+    "en": "Italy"
+   },
+   "linkki": "https://montblanc.panomax.com/",
+   "lat": 45.8457,
+   "lon": 6.9319
+  },
+  {
+   "nimi": "La Fouly",
+   "korkeus": 1600,
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "linkki": "https://www.valais.ch/en/destinations/pays-du-st-bernard/la-fouly/webcams",
+   "lat": 45.934,
+   "lon": 7.098
+  },
+  {
+   "nimi": {
+    "fi": "Champex, Vichères ja muut Pays du St-Bernardin kamerat",
+    "en": "Champex, Vichères and other Pays du St-Bernard webcams"
+   },
+   "lyhyt": "Champex, Vichères",
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "linkki": "https://www.saint-bernard.ch/en/practical/webcams-13666",
+   "lat": 46.029,
+   "lon": 7.118
+  }
+ ],
+ "kentalta": {
+  "paiva": "2026-12-22",
+  "lahteet": [
+   {
+    "nimi": "La Chamoniarde, Fil info",
+    "linkki": "https://www.chamoniarde.com/montagne/fil-info?activity=toutes&id="
+   }
+  ],
+  "havainnot": [
+   {
+    "paikka": "Argentière",
+    "teksti": {
+     "fi": "Lunta on hyvin, mutta se on tuulen työstämää. Jyrkissä rinteissä spontaaneja lumivyöryjä. Col du Chardonnet'lla käännyttiin puolivälistä.",
+     "en": "Plenty of snow, but worked by the wind. Natural avalanches on steep slopes. A party turned around halfway on Col du Chardonnet."
+    }
+   },
+   {
+    "paikka": "Cascade de Bérard",
+    "teksti": {
+     "fi": "Suljettu huollon vuoksi.",
+     "en": "Closed for maintenance."
+    }
+   },
+   {
+    "paikka": "Refuge de Loriaz",
+    "teksti": {
+     "fi": "Talviavaus on lykätty.",
+     "en": "The winter opening has been postponed."
+    }
+   }
+  ]
+ },
+ "kuvat": {}
 }
