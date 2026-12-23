@@ -22,17 +22,35 @@ function kirjasto(){
 }
 function kangas(n){var c=document.createElement("canvas");c.width=c.height=n;return c}
 
-/* Riskitaso: jokaisen pisteen korkeus luetaan korkeusmallista ja väritetään sen maan bulletiinin mukaan */
-function riskiruutu(p,keskeytys){
+/* Korkeusmallin ruutu korkeuksina (m). Pieni muisti, koska sama ruutu tarvitaan usein uudestaan. */
+var demMuisti={},demJono=[];
+function dem(z,x,y){
+  var k=z+"/"+x+"/"+y; if(demMuisti[k]) return demMuisti[k];
+  var p=fetch(DEM+k+".png").then(function(r){ if(!r.ok) throw new Error("korkeusmalli "+r.status); return r.blob() })
+    .then(function(b){return createImageBitmap(b,{colorSpaceConversion:"none",premultiplyAlpha:"none"})})
+    .then(function(kuva){
+      var c=kangas(256),g=c.getContext("2d",{willReadFrequently:true}); g.drawImage(kuva,0,0,256,256);
+      var h=g.getImageData(0,0,256,256).data,e=new Float32Array(65536);
+      for(var i=0;i<65536;i++) e[i]=h[i*4]*256+h[i*4+1]+h[i*4+2]/256-32768;
+      return e;
+    });
+  demMuisti[k]=p; demJono.push(k); if(demJono.length>90) delete demMuisti[demJono.shift()];
+  p.catch(function(){delete demMuisti[k]});
+  return p;
+}
+var KAHDEKSAN=["N","NE","E","SE","S","SW","W","NW"],TAN30=1/3; /* tan(30°)² */
+/* Riskitaso: jokaisen pisteen korkeus, jyrkkyys ja rinteen suunta lasketaan korkeusmallista.
+   Väri tulee maan bulletiinista. Ydinalue (bulletiinin ilmansuunnat, yli 30°, rajan yläpuolella) piirretään voimakkaana, muu haaleana.
+   Jyrkkyys lasketaan tarkemmasta ruudusta kuin mitä piirretään, jotta se ei riipu liikaa lähennyksestä. */
+function riskiruutu(p){
   var m=/^riski:\/\/(\d+)\/(\d+)\/(\d+)/.exec(p.url),z=+m[1],x=+m[2],yy=+m[3],N=256;
-  return fetch(DEM+z+"/"+x+"/"+yy+".png",{signal:keskeytys.signal}).then(function(r){
-    if(!r.ok) throw new Error("korkeusmalli "+r.status);
-    return r.blob();
-  }).then(function(b){return createImageBitmap(b,{colorSpaceConversion:"none",premultiplyAlpha:"none"})}).then(function(kuva){
-    var c=kangas(N),g=c.getContext("2d",{willReadFrequently:true}); g.drawImage(kuva,0,0,N,N);
-    var h=g.getImageData(0,0,N,N).data;
+  var jako=z<12,n=jako?512:256,zc=jako?z+1:z;
+  var haut=jako?[dem(zc,2*x,2*yy),dem(zc,2*x+1,2*yy),dem(zc,2*x,2*yy+1),dem(zc,2*x+1,2*yy+1)]:[dem(z,x,yy)];
+  return Promise.all(haut).then(function(t){
+    var E=t[0];
+    if(jako){ E=new Float32Array(n*n); for(var q=0;q<4;q++){var ox=(q%2)*256,oy=(q>>1)*256; for(var r=0;r<256;r++) E.set(t[q].subarray(r*256,r*256+256),(oy+r)*n+ox)} }
     /* Maiden alueet: yksi värikanava kullekin */
-    var c2=kangas(N),g2=c2.getContext("2d",{willReadFrequently:true}),S=N*Math.pow(2,z);
+    var c=kangas(N),g=c.getContext("2d"),c2=kangas(N),g2=c2.getContext("2d",{willReadFrequently:true}),S=N*Math.pow(2,z);
     g2.globalCompositeOperation="lighter";
     tila.alueet.features.forEach(function(f){
       var i=TUNNUKSET.indexOf(f.properties.tunnus); if(i<0) return;
@@ -43,17 +61,30 @@ function riskiruutu(p,keskeytys){
       }); g2.closePath()});
       g2.fill();
     });
-    var a=g2.getImageData(0,0,N,N).data,ulos=g.createImageData(N,N),o=ulos.data;
-    for(var j=0;j<o.length;j+=4){
-      var i=a[j]>127?0:a[j+1]>127?1:a[j+2]>127?2:-1; if(i<0) continue;
-      var b=tila.bulletiinit[TUNNUKSET[i]]; if(!b) continue;
-      var m2=h[j]*256+h[j+1]+h[j+2]/256-32768,osa;
-      if(typeof b.raja_m==="number") osa=m2>=b.raja_m?1:0;
-      else osa=Math.max(0,Math.min(1,(m2-METSA[0])/(METSA[1]-METSA[0])));
-      var ylla=VARIT[b.riski_ylla],alla=VARIT[b.riski_alla];
-      if(!alla){ if(osa<0.5||!ylla) continue; alla=ylla }
-      if(!ylla) continue;
-      o[j]=alla[0]+(ylla[0]-alla[0])*osa; o[j+1]=alla[1]+(ylla[1]-alla[1])*osa; o[j+2]=alla[2]+(ylla[2]-alla[2])*osa; o[j+3]=255;
+    var a=g2.getImageData(0,0,N,N).data,ulos=g.createImageData(N,N),o=ulos.data,s=n/N,maailma=256*Math.pow(2,zc);
+    for(var j=0;j<N;j++){
+      var yw=(yy*N+j+0.5)/S,lat=Math.atan(Math.sinh(Math.PI*(1-2*yw))),res=40075016.686*Math.cos(lat)/maailma;
+      for(var i=0;i<N;i++){
+        var k4=(j*N+i)*4,maa=a[k4]>127?0:a[k4+1]>127?1:a[k4+2]>127?2:-1; if(maa<0) continue;
+        var b=tila.bulletiinit[TUNNUKSET[maa]]; if(!b) continue;
+        var kork=0,ydin=0;
+        for(var dj=0;dj<s;dj++) for(var di=0;di<s;di++){
+          var u=i*s+di,v=j*s+dj; kork+=E[v*n+u];
+          if(!b.suunnat) continue;
+          var ul=u>0?u-1:u,ur=u<n-1?u+1:u,vu=v>0?v-1:v,vd=v<n-1?v+1:v;
+          var gx=(E[v*n+ur]-E[v*n+ul])/((ur-ul)*res),gy=(E[vd*n+u]-E[vu*n+u])/((vd-vu)*res);
+          if(gx*gx+gy*gy<TAN30) continue;
+          var as=Math.atan2(-gx,gy)*180/Math.PI; if(as<0) as+=360;
+          if(b.suunnat[Math.round(as/45)%8]) ydin++;
+        }
+        kork/=s*s;
+        var osa=typeof b.raja_m==="number"?(kork>=b.raja_m?1:0):Math.max(0,Math.min(1,(kork-METSA[0])/(METSA[1]-METSA[0])));
+        var ylla=VARIT[b.riski_ylla],alla=VARIT[b.riski_alla];
+        if(!alla){ if(osa<0.5||!ylla) continue; alla=ylla }
+        if(!ylla) continue;
+        o[k4]=alla[0]+(ylla[0]-alla[0])*osa; o[k4+1]=alla[1]+(ylla[1]-alla[1])*osa; o[k4+2]=alla[2]+(ylla[2]-alla[2])*osa;
+        o[k4+3]=!b.suunnat?185:(osa>=0.5&&ydin*2>=s*s?255:78);
+      }
     }
     g.putImageData(ulos,0,0);
     return new Promise(function(ok,ei){c.toBlob(function(b){b?b.arrayBuffer().then(ok,ei):ei(new Error("kuva"))},"image/png")});
@@ -70,7 +101,7 @@ function el(tagi,luokka,lapset){
 /* Nuoli makaa maaston pinnalla ja kääntyy kartan mukana. Pituus kasvaa tuulen mukana. */
 /* Asteikot: sama väri kartalla ja selitteessä */
 var ASTEIKOT={
-  riski:{fi:"Lumivyöryriski",en:"Avalanche danger",luokat:[{vari:"#ccff66",fi:"1 vähäinen",en:"1 low"},{vari:"#ffff00",fi:"2 kohtalainen",en:"2 moderate"},{vari:"#ff9900",fi:"3 huomattava",en:"3 considerable"},{vari:"#ff3b30",fi:"4 suuri",en:"4 high"},{vari:"#c4121a",fi:"5 erittäin suuri",en:"5 very high"}],tyhja:{fi:"ei lukua",en:"no level given"}},
+  riski:{fi:"Lumivyöryriski",en:"Avalanche danger",luokat:[{vari:"#ccff66",fi:"1 vähäinen",en:"1 low"},{vari:"#ffff00",fi:"2 kohtalainen",en:"2 moderate"},{vari:"#ff9900",fi:"3 huomattava",en:"3 considerable"},{vari:"#ff3b30",fi:"4 suuri",en:"4 high"},{vari:"#c4121a",fi:"5 erittäin suuri",en:"5 very high"}],tyhja:{fi:"ei lukua",en:"no level given"},ydin:{fi:"voimakas väri: bulletiinin ilmansuunnat ja yli 30° jyrkkyys",en:"strong colour: the bulletin's aspects and steeper than 30°"}},
   tuuli:{fi:"Keskituuli, km/h",en:"Mean wind, km/h",luokat:[{alle:10,vari:"#f5d0fe",fi:"alle 10",en:"under 10"},{alle:25,vari:"#e879f9",fi:"10–24"},{alle:40,vari:"#c026d3",fi:"25–39"},{alle:60,vari:"#86198f",fi:"40–59"},{alle:1e9,vari:"#4a044e",fi:"60 tai yli",en:"60 or more"}]},
   lampo:{fi:"Ilman lämpötila, °C",en:"Air temperature, °C",luokat:[{alle:-15,vari:"#1e40af",fi:"alle −15",en:"below −15"},{alle:-10,vari:"#3b82f6",fi:"−15…−10"},{alle:-5,vari:"#7fb2f5",fi:"−10…−5"},{alle:0,vari:"#c7dcf7",fi:"−5…0"},{alle:5,vari:"#f7c9b8",fi:"0…+5"},{alle:1e9,vari:"#e0603a",fi:"yli +5",en:"above +5"}]},
   lumi:{fi:"Lumensyvyys, cm",en:"Snow depth, cm",luokat:[{alle:25,vari:"#d9f2ee",fi:"alle 25",en:"under 25"},{alle:50,vari:"#a5dfd6",fi:"25–49"},{alle:100,vari:"#5cc0b3",fi:"50–99"},{alle:150,vari:"#1f9a8c",fi:"100–149"},{alle:1e9,vari:"#0b6b62",fi:"150 tai yli",en:"150 or more"}]},
@@ -88,7 +119,22 @@ function nuoli(kmh){
 /* o: {data,alueet,K,luku,vuori,taso,virhe,valmis} */
 function luo(kehys,o){
   var K=o.K,kapea=kehys.clientWidth<560,kartta=null,merkit=[],taso=o.taso,purettu=false,ajastin;
-  tila.alueet=o.alueet; tila.bulletiinit={}; o.data.bulletiinit.forEach(function(b){tila.bulletiinit[b.tunnus]=b});
+  var paiva=o.paiva===undefined?null:o.paiva,Hm={},versio=0;
+  if(o.historia&&o.historia.asemat) o.historia.asemat.forEach(function(s){Hm[s.id]=s});
+  /* Kartalla näkyvä bulletiini: tämän päivän tiedot tai valitun päivän riskiluokka historiasta */
+  function asetaRiski(){
+    tila.bulletiinit={};
+    o.data.bulletiinit.forEach(function(b){
+      if(paiva===null){
+        var s=null; (b.ongelmat||[]).forEach(function(p){ if(p.ilmansuunnat){ s=s||[0,0,0,0,0,0,0,0]; p.ilmansuunnat.forEach(function(q){var i=KAHDEKSAN.indexOf(q); if(i>=0) s[i]=1}) } });
+        tila.bulletiinit[b.tunnus]={maa:b.maa,raja:b.raja,raja_m:b.raja_m,riski_ylla:b.riski_ylla,riski_alla:b.riski_alla,suunnat:s||[1,1,1,1,1,1,1,1]}; return;
+      }
+      var pv=new Date(Date.parse(o.historia.paivat.alku+"T12:00:00Z")+paiva*864e5).toISOString().slice(0,10),h=(b.historia||[]).filter(function(x){return x.paiva===pv})[0]; if(!h) return;
+      var mm=typeof h.raja==="string"&&/\d{3,4}/.exec(h.raja);
+      tila.bulletiinit[b.tunnus]={maa:b.maa,raja:h.raja,raja_m:mm?+mm[0]:null,riski_ylla:h.ylla,riski_alla:h.alla,suunnat:null};
+    });
+  }
+  tila.alueet=o.alueet; asetaRiski();
   function hylkaa(e){ if(purettu) return; clearTimeout(ajastin); console.warn("3D-kuva: "+(e&&e.message||e)); pura(); o.virhe(); }
   function pura(){ purettu=true; clearTimeout(ajastin); merkit=[]; if(kartta){try{kartta.remove()}catch(e){} kartta=null} }
   function lisaa(e,p,asetukset,tarkeys){
@@ -109,14 +155,25 @@ function luo(kehys,o){
       var e=el("div","k3-lappu k3-maa",[el("div","k3-teksti",[o.vuori(b.riski_ylla,b.riski_alla),el("strong","",b.maa),el("span","",b.raja)])]);
       lisaa(e,x[1],{anchor:"center"},200);
     });
+    function hd(a){return Hm[a.id]&&Hm[a.id].d}
     if(taso==="tuuli") A.forEach(function(a){
-      var n=a.nyt; if(!n||!onLuku(n.tuuli)) return;
-      var suunta=n.tuuli>0&&n.suunta;
-      if(suunta) lisaa(nuoli(n.tuuli),[a.lon,a.lat],{rotationAlignment:"map",pitchAlignment:"map",rotation:asteet(n)+180,anchor:"center"},null);
-      lisaa(lappu(a.nimi,suunta?n.suunta+" "+n.tuuli:K("tyyntä","calm"),onLuku(n.puuska)&&!kapea?K("puuska ","gusts ")+n.puuska:null,null,vari("tuuli",n.tuuli)),[a.lon,a.lat],{anchor:"bottom",offset:[0,suunta?-20:4]},t(a));
+      var v,dd=null,fx,suunta;
+      if(paiva===null){ var n=a.nyt; if(!n||!onLuku(n.tuuli)) return; v=n.tuuli; suunta=v>0&&n.suunta; if(suunta) dd=asteet(n); fx=n.puuska }
+      else { var d=hd(a); if(!d||!d.ff||!onLuku(d.ff[paiva])) return; v=d.ff[paiva]; if(v>0&&d.dd&&onLuku(d.dd[paiva])) dd=d.dd[paiva]; suunta=dd!==null&&ILMAN[Math.round(dd/22.5)%16]; fx=d.fx&&d.fx[paiva] }
+      if(suunta) lisaa(nuoli(v),[a.lon,a.lat],{rotationAlignment:"map",pitchAlignment:"map",rotation:dd+180,anchor:"center"},null);
+      lisaa(lappu(a.nimi,suunta?suunta+" "+v:(v>0?String(v):K("tyyntä","calm")),onLuku(fx)&&!kapea?K("puuska ","gusts ")+fx:null,null,vari("tuuli",v)),[a.lon,a.lat],{anchor:"bottom",offset:[0,suunta?-20:4]},t(a));
     });
-    if(taso==="lampo") A.forEach(function(a){ if(a.nyt&&onLuku(a.nyt.lampo)) lisaa(lappu(a.nimi,o.luku(a.nyt.lampo)+" °C",null,a.korkeus,vari("lampo",a.nyt.lampo)),[a.lon,a.lat],{anchor:"bottom",offset:[0,4]},t(a)) });
-    if(taso==="lumi") A.forEach(function(a){ if(a.lumi) lisaa(lappu(a.nimi,a.lumi.nyt+" cm",K("24 h sitten ","24 h ago ")+a.lumi.ennen,a.korkeus,vari("lumi",a.lumi.nyt)),[a.lon,a.lat],{anchor:"bottom",offset:[0,4]},t(a)) });
+    if(taso==="lampo") A.forEach(function(a){
+      if(paiva===null){ if(a.nyt&&onLuku(a.nyt.lampo)) lisaa(lappu(a.nimi,o.luku(a.nyt.lampo)+" °C",null,a.korkeus,vari("lampo",a.nyt.lampo)),[a.lon,a.lat],{anchor:"bottom",offset:[0,4]},t(a)); return }
+      var d=hd(a); if(!d||!d.tn||!onLuku(d.tn[paiva])||!onLuku(d.tx[paiva])) return;
+      lisaa(lappu(a.nimi,o.luku(d.tn[paiva])+"…"+o.luku(d.tx[paiva])+" °C",null,a.korkeus,vari("lampo",(d.tn[paiva]+d.tx[paiva])/2)),[a.lon,a.lat],{anchor:"bottom",offset:[0,4]},t(a));
+    });
+    if(taso==="lumi") A.forEach(function(a){
+      if(paiva===null){ if(a.lumi) lisaa(lappu(a.nimi,a.lumi.nyt+" cm",K("24 h sitten ","24 h ago ")+a.lumi.ennen,a.korkeus,vari("lumi",a.lumi.nyt)),[a.lon,a.lat],{anchor:"bottom",offset:[0,4]},t(a)); return }
+      var d=hd(a); if(!d||!d.hs||!onLuku(d.hs[paiva])) return;
+      var ed=paiva>0&&onLuku(d.hs[paiva-1])?d.hs[paiva-1]:null,hn=d.hn&&onLuku(d.hn[paiva])?d.hn[paiva]:null;
+      lisaa(lappu(a.nimi,d.hs[paiva]+" cm",hn!==null?K("uutta lunta ","new snow ")+hn+" cm":ed!==null?K("edellisenä päivänä ","day before ")+ed:null,a.korkeus,vari("lumi",d.hs[paiva])),[a.lon,a.lat],{anchor:"bottom",offset:[0,4]},t(a));
+    });
     if(taso==="webcam") (o.data.webcamit||[]).forEach(function(w,i){
       if(!onLuku(w.lat)) return;
       var e=el("a","k3-lappu k3-kamera",[el("div","k3-teksti",[el("strong","",w.lyhyt||w.nimi)]),el("div","k3-piste")]);
@@ -170,7 +227,7 @@ function luo(kehys,o){
           {id:"tausta",type:"background",paint:{"background-color":"#dfe7ee"}},
           /* Pohjakartta on harmaa, jotta sen omat korkeusvärit eivät sekoitu riskin väreihin */
           {id:"pohja",type:"raster",source:"pohja",paint:{"raster-saturation":-1,"raster-contrast":0.05}},
-          {id:"riski",type:"raster",source:"riski",paint:{"raster-opacity":0.55,"raster-resampling":"nearest","raster-fade-duration":0}},
+          {id:"riski",type:"raster",source:"riski",paint:{"raster-opacity":0.8,"raster-resampling":"linear","raster-fade-duration":0}},
           {id:"varjo",type:"hillshade",source:"varjo",paint:{"hillshade-exaggeration":0.45,"hillshade-shadow-color":"#1b2a38"}},
           {id:"rajat",type:"line",source:"rajat",paint:{"line-color":"#0e1620","line-width":1.5,"line-dasharray":[3,2]}}
         ],
@@ -187,6 +244,10 @@ function luo(kehys,o){
   }).catch(hylkaa);
   return {
     taso:function(t){taso=t; if(kartta&&kartta.getLayer&&kartta.getLayer("riski")) piirraMerkit()},
+    paiva:function(i){
+      if(i===paiva) return; paiva=i; asetaRiski();
+      if(kartta&&kartta.getLayer&&kartta.getLayer("riski")){ var s=kartta.getSource("riski"); if(s&&s.setTiles) s.setTiles(["riski://{z}/{x}/{y}?v="+(++versio)]); piirraMerkit() }
+    },
     koko:function(){if(kartta) kartta.resize()},
     pura:pura
   };

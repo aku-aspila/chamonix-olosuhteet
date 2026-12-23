@@ -71,6 +71,8 @@ Tarkista ennen tallennusta:
 ## 3D-tilannekuva
 
 - Riskin väri lasketaan korkeusmallista: kunkin maan bulletiinin riski rajan ylä- ja alapuolella. Väri ei kerro yksittäisen rinteen turvallisuudesta.
+- **Ydinalue:** riskitasolla voimakas väri merkitsee rinteet, jotka ovat bulletiinin nimeämissä ilmansuunnissa (`ongelmat[].ilmansuunnat`), riskirajan yläpuolella ja korkeusmallin mukaan yli 30° jyrkkiä. Muu maasto on haalea. Jos bulletiini ei nimeä ilmansuuntia, kaikki suunnat lasketaan mukaan. Korkeusmallin ruutu on noin 25–50 m, joten pienet muodot eivät näy.
+- **Aikajana:** kartan alla oleva liuku vaihtaa päivää. Tuuli, lämpötila ja lumi tulevat tiedoston `historia.json` päiväarvoista ja riski bulletiinien kohdasta `historia`. Menneiltä päiviltä riski näkyy vain korkeuden mukaan.
 - Tuulinuolet makaavat maaston pinnalla ja näyttävät, minne tuuli puhaltaa.
 - Jokaisella tasolla on oma väriasteikko ja selite. Asteikot ovat tiedoston `kartta3d.js` kohdassa `ASTEIKOT`. Pohjakartta on harmaa, jotta värit tarkoittavat vain mittauksia.
 - Tason voi valita osoitteessa: `?taso=tuuli` (riski, tuuli, lampo, lumi, webcam, leikkaus).
@@ -89,6 +91,10 @@ Lukija vaihtaa kielen sivun yläreunasta. Tekstit kirjoitetaan `olosuhteet.json`
 - Päivitä molemmat tekstit yhtä aikaa. Muuten englanninkieliseen versioon jää vanha teksti.
 - Jos `en` puuttuu, englanninkielinen sivu näyttää suomenkielisen tekstin ja kertoo siitä lukijalle.
 - Otsikot ja muut kiinteät tekstit ovat `index.html`-tiedostossa muodossa `K("suomi","englanti")`.
+
+## Tiivistelmä sivun alussa
+
+Osio "Lyhyesti" lasketaan samasta datasta kuin muu sivu, joten sitä ei päivitetä erikseen. Johdantolause on `yhteista`. Tuulikortti näyttää kolme tuulisinta asemaa yli 2400 metrissä, ja lumikortti asemat Couvercle, Mont de la Saxe ja Glacier de l'Evole.
 
 ## Vanhentuneet tiedot
 
