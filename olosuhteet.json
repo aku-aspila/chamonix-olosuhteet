@@ -11,39 +11,78 @@
     }
   ],
 
-  "bulletiini": {
-    "laadittu": "2026-12-22T16:00",
-    "koskee": "2026-12-23",
-    "raja_m": 2200,
-    "riski_ylla": 3,
-    "riski_alla": 2,
-    "ongelmat": [
-      {
-        "nimi": "Tuulilaatat tuoreessa lumessa",
-        "missa": "Kaikki ilmansuunnat, erityisesti harjanteiden lähellä ja rinteen taitteissa.",
-        "koko": "1–2, alle 2200 m harvinaisempia ja koko 1.",
-        "teksti": "Hauraita ja helposti laukeavia. Syntyneet edellispäivien lounaistuulesta (SW) ja keskiviikon koillistuulesta (NE)."
-      },
-      {
-        "nimi": "Vanha heikko kerros",
-        "missa": "Yli 2500 m pohjoisrinteillä, yli 2800 m etelärinteillä.",
-        "koko": "3.",
-        "teksti": "Voi tehdä tuulilaatoista paksumpia ja leveämpiä."
-      },
-      {
-        "nimi": "Liukulumivyöryt (pohjalaatat)",
-        "missa": "Noin 1600–2200 m, sileä alusta kuten ruoho ja kalliolaatat.",
-        "koko": "2.",
-        "teksti": "Voivat lähteä itsestään mihin aikaan vuorokaudesta tahansa."
+  "yhteista": "Tuulilaatat ovat pääongelma rajan molemmin puolin, ja riski on ylhäällä 3/5. Tuuli voimistuu iltaa kohti, ja Italian bulletiinin mukaan vaara kasvaa päivän mittaan.",
+
+  "bulletiinit": [
+    {
+      "maa": "Ranska",
+      "alue": "Mont-Blancin massiivi",
+      "lahde": "Météo-France",
+      "linkki": "https://skitour.fr/neige/bera_03.pdf",
+      "laadittu": "2026-12-22T16:00",
+      "koskee": "2026-12-23",
+      "uusi_yleensa_klo": "16:30",
+      "raja": "2200 m",
+      "raja_m": 2200,
+      "riski_ylla": 3,
+      "riski_alla": 2,
+      "ongelmat": [
+        {
+          "nimi": "Tuulilaatat tuoreessa lumessa",
+          "ilmansuunnat": ["N", "NE", "E", "SE", "S", "SW", "W", "NW"],
+          "missa": "Kaikki ilmansuunnat, erityisesti harjanteiden lähellä ja rinteen taitteissa.",
+          "koko": "1–2, alle 2200 m harvinaisempia ja koko 1.",
+          "teksti": "Hauraita ja helposti laukeavia. Syntyneet edellispäivien lounaistuulesta (SW) ja keskiviikon koillistuulesta (NE)."
+        },
+        {
+          "nimi": "Vanha heikko kerros",
+          "missa": "Yli 2500 m pohjoisrinteillä, yli 2800 m etelärinteillä.",
+          "koko": "3.",
+          "teksti": "Voi tehdä tuulilaatoista paksumpia ja leveämpiä."
+        },
+        {
+          "nimi": "Liukulumivyöryt (pohjalaatat)",
+          "missa": "Noin 1600–2200 m, sileä alusta kuten ruoho ja kalliolaatat.",
+          "koko": "2.",
+          "teksti": "Voivat lähteä itsestään mihin aikaan vuorokaudesta tahansa."
+        }
+      ],
+      "merkit": "Halkeamat suksien alla, tuulen kuljettama lumi, kertymäalueet ja liukuhalkeamat.",
+      "seuraava_paiva": {
+        "paiva": "2026-12-24",
+        "riski": "3/5",
+        "teksti": "Kuivaa ja aurinkoista. Sää alkaa lauhtua ja koillinen Bise-tuuli voimistuu. Uusia tuulilaattoja korkealle ja harjanteiden lähelle."
       }
-    ],
-    "merkit": "Halkeamat suksien alla, tuulen kuljettama lumi, kertymäalueet ja liukuhalkeamat.",
-    "seuraava_paiva": {
-      "paiva": "2026-12-24",
-      "riski": 3,
-      "teksti": "Kuivaa ja aurinkoista. Sää alkaa lauhtua ja koillinen Bise-tuuli voimistuu. Uusia tuulilaattoja korkealle ja harjanteiden lähelle."
+    },
+    {
+      "maa": "Italia",
+      "alue": "Val Veny, Val Ferret, La Thuile ja Gran San Bernardo–Ollomont",
+      "lahde": "Regione Autonoma Valle d'Aosta / AINEVA",
+      "linkki": "https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&lang=it",
+      "laadittu": "2026-12-22T17:00",
+      "koskee": "2026-12-23",
+      "uusi_yleensa_klo": "17:30",
+      "raja": "metsänraja",
+      "raja_m": null,
+      "riski_ylla": 3,
+      "riski_alla": 1,
+      "ongelmat": [
+        {
+          "nimi": "Tuulilaatat",
+          "ilmansuunnat": ["E", "SE", "S", "SW", "W"],
+          "missa": "Metsänrajan yläpuolella idästä etelän kautta länteen. Erityisesti harjanteiden lähellä, painanteissa ja kuluaareissa.",
+          "koko": "2.",
+          "teksti": "Maanantain tuuli teki pehmeitä tuulilaattoja, ja päivän aikana voimistuva tuuli tekee niitä lisää. Vaarapaikat ja laukeamisherkkyys lisääntyvät päivän mittaan. Yksikin laskija voi laukaista laatan, etenkin hyvin jyrkässä rinteessä."
+        }
+      ],
+      "merkit": "Halkeamat, joita syntyy, kun lumelle astuu.",
+      "seuraava_paiva": {
+        "paiva": "2026-12-24",
+        "riski": "ennallaan",
+        "teksti": "Tuuli on monin paikoin voimakasta."
+      }
     }
-  },
+  ],
 
   "saa": {
     "paiva": "2026-12-23",
@@ -59,6 +98,11 @@
       "1300–1600 m: 15–30 cm tuoretta, märkää lunta.",
       "Yli 1600 m: 30–50 cm kevyttä tuoretta lunta kovan pohjan päällä. Harjanteilla tuulen kovettamaa tai paljasta.",
       "Alle 1300 m lunta on vielä vähän hiihtämiseen, ja kivet ovat lähellä pintaa."
+    ],
+    "italia": [
+      "Perjantaista alkaen 30–40 cm uutta lunta, paikoin 60 cm.",
+      "Metsänrajan yläpuolella lunta on hyvin vaihtelevasti, ja tuore lumi peittää kiviä. Alhaalla lunta on vähän.",
+      "Keskikorkeuksilla ja ylhäällä on yksittäisiä heikkoja kerroksia. Sunnuntaina havaittiin keskikokoisia lumivyöryjä hyvin jyrkissä rinteissä."
     ],
     "syvyys_cm": [
       { "korkeus": 2500, "pohjoinen": 210, "etela": 190 },
