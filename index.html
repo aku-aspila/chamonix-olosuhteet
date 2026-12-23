@@ -32,18 +32,23 @@ h4,h5{font-size:1rem;margin:0}
 .osanav a:hover{border-color:var(--otsikko)}
 .paaosa{margin-top:34px;padding-top:4px;border-top:2px solid var(--viiva);scroll-margin-top:10px}
 .paaosa>h2.paa+section>h3:first-child,.paaosa>h2.paa+section.laatikko{margin-top:.9em}
-.ai{border:1px solid #8f7ae6;border-left-width:6px;border-radius:12px;padding:14px 16px;margin:28px 0 6px;background:#1d2040;max-width:78ch}
+.ai{border:1px solid #8f7ae6;border-left-width:6px;border-radius:12px;padding:14px 16px;margin:28px 0 6px;background:#1d2040}
 .ai-merkki{display:inline-block;background:#8f7ae6;color:#0e1620;font-weight:700;font-size:.8rem;padding:2px 8px;border-radius:6px;margin-right:8px;vertical-align:middle}
 .ai h3{color:var(--teksti)}
-.lue{margin:8px 0 0;font-size:.9rem}.lue summary{cursor:pointer;color:var(--linkki);font-weight:600;padding:8px 0}.lue p{margin:6px 0;max-width:78ch}
+.lue{margin:8px 0 0;font-size:.9rem}.lue summary{cursor:pointer;color:var(--linkki);font-weight:600;padding:8px 0}.lue p{margin:6px 0}
 .ai h3{margin:0 0 8px;font-size:1rem}
 .ai p{margin:8px 0}
 .saakortti{background:#10283a;border-color:#3987e5}
 .saakortti .maa+.maa{border-left-color:#27506e}
 .windy{margin:8px 0}.windy iframe{display:block;width:100%;height:min(70vh,520px);border:0;border-radius:12px;background:#0b1118}
+.saakortti .maa>*{margin:0;padding:7px 0}
+.saa-arvo{display:flex;flex-direction:column;gap:1px;border-top:1px solid #27506e}
+.saa-arvo .nimi,.saa-arvo small{font-size:.8rem;color:var(--himmea)}
+.saa-arvo b{font-size:1.08rem;font-variant-numeric:tabular-nums}.saa-arvo b.ei{font-weight:400;color:var(--himmea)}
+@supports (grid-template-rows:subgrid){.saakortti .maat{grid-template-rows:repeat(10,auto)}.saakortti .maa{display:grid;grid-row:span 10;grid-template-rows:subgrid}}
 .saarivit{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:12px 0}
 .saarivit dt{color:var(--himmea)}.saarivit dd{margin:0;font-weight:600;text-align:right}
-p{margin:.5em 0;max-width:72ch}
+p{margin:.5em 0}
 a{color:var(--linkki)}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--otsikko);outline-offset:3px;border-radius:3px}
 .himmea{color:var(--himmea);font-size:.92rem}
@@ -98,7 +103,7 @@ dialog.kamera p{margin:0;padding:8px 14px;font-size:.82rem}
 .aikajana button:disabled{opacity:.4;cursor:default}
 .aikajana button:focus-visible,.aikajana input:focus-visible{outline:3px solid #fff;outline-offset:1px}
 .lyhyesti h3{margin-top:.9em}
-.ly-karki{font-size:1.05rem;max-width:62ch}
+.ly-karki{font-size:1.05rem}
 .ly-ruudukko{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .ly-kortti{background:var(--pinta);border-radius:12px;padding:12px 14px;font-size:.9rem;line-height:1.4}
 .ly-kortti h4{margin:0 0 8px;font-size:.82rem;font-weight:600;color:var(--himmea)}
@@ -761,18 +766,21 @@ function windy(d){
 /* Sää maittain: sama rakenne kuin lumivyörykortissa */
 function saakortti(d){
   var m=d.saa&&d.saa.maat; if(!m||!m.length) return null;
+  var NIMET=[K("Tuuli ylhäällä","Wind high up"),K("Nollaraja","Freezing level"),K("Lämpötila ylhäällä","Temperature high up"),K("Uusi lumi","New snow")];
+  /* Sama rivi joka maalle: nimi, arvo isolla ja tarkenne pienellä. Puuttuva arvo on viiva. */
+  function arvo(nimi,a){
+    return el("div",{class:"saa-arvo"},[el("span",{class:"nimi"},nimi),a&&a.arvo?el("b",{},a.arvo):el("b",{class:"ei"},"–"),a&&a.lisa?el("small",{},a.lisa):null]);
+  }
   return el("section",{class:"laatikko saakortti"},[
     el("h3",{style:"margin-top:0;color:inherit"},K("Sää ","Weather, ")+pvm(d.saa.paiva)),
     el("div",{class:"maat",style:"margin-top:16px"},m.map(function(x){
-      var ylin=d.asemat.filter(function(a){return a.maa===x.maa&&a.nyt&&onLuku(a.nyt.lampo)}).sort(function(p,q){return q.korkeus-p.korkeus})[0],mit=null;
-      if(ylin){ mit=[el("strong",{},K("Mitattu: ","Measured: ")),ylin.nimi+" "+ylin.korkeus+" m "+aste(ylin.nyt.lampo)]; if(onLuku(ylin.nyt.tuuli)) mit.push(", ",tuuli(ylin.nyt,"nyt")," km/h"); mit.push(" ("+kloAsema(ylin.nyt.klo)+")") }
+      var y=d.asemat.filter(function(a){return a.maa===x.maa&&a.nyt&&onLuku(a.nyt.lampo)}).sort(function(p,q){return q.korkeus-p.korkeus})[0],mit=null,a=x.arvot||[];
+      if(y) mit={arvo:aste(y.nyt.lampo)+(onLuku(y.nyt.tuuli)?" · "+(y.nyt.tuuli>0?(y.nyt.suunta||"")+" "+y.nyt.tuuli+" km/h":K("tyyntä","calm")):""),lisa:y.nimi+" "+y.korkeus+" m, "+kloAsema(y.nyt.klo)};
       return el("div",{class:"maa"},[
-        el("h4",{},x.maa),el("p",{class:"himmea"},x.alue),
-        x.teksti?el("p",{},x.teksti):null,
-        el("dl",{class:"saarivit"},[].concat.apply([],(x.rivit||[]).map(function(r){return [el("dt",{},r.nimi),el("dd",{},r.arvo)]}))),
-        mit?el("p",{},mit):null,
-        x.edelliset?el("p",{},[el("strong",{},K("Edelliset päivät: ","Previous days: ")),x.edelliset]):null,
-        el("p",{},[el("strong",{},K("Huomenna: ","Tomorrow: ")),x.huomenna||K("(puuttuu)","(missing)")]),
+        el("h4",{},x.maa),el("p",{class:"himmea"},x.alue),el("p",{},x.teksti||""),
+        arvo(NIMET[0],a[0]),arvo(NIMET[1],a[1]),arvo(NIMET[2],a[2]),arvo(NIMET[3],a[3]),
+        arvo(K("Mitattu nyt","Measured now"),mit),
+        el("div",{class:"saa-arvo"},[el("span",{class:"nimi"},K("Huomenna","Tomorrow")),el("span",{},x.huomenna||K("(puuttuu)","(missing)"))]),
         el("p",{class:"himmea"},[el("a",{href:x.linkki},x.lahde),x.laadittu?K(", laadittu ",", issued ")+pvm(x.laadittu)+" "+klo(x.laadittu):"","."])
       ]);
     }))

@@ -1201,36 +1201,24 @@
      "fi": "Aamulla jäätävää sumua, keskivuoristossa mahdollisesti hiutaleita. Iltapäivällä selkenee. Tuuli koillisesta (NE).",
      "en": "Freezing fog in the morning, possibly a few flakes at mid-mountain level. Clearing in the afternoon. North-easterly wind (NE)."
     },
-    "rivit": [
-     {
-      "nimi": {
-       "fi": "Tuuli 4000 m",
-       "en": "Wind at 4000 m"
-      },
-      "arvo": {
-       "fi": "30 → 80 km/h illaksi",
-       "en": "30 → 80 km/h by evening"
-      }
-     },
-     {
-      "nimi": {
-       "fi": "Tuuli 2000 m",
-       "en": "Wind at 2000 m"
-      },
-      "arvo": "5 → 25 km/h"
-     },
-     {
-      "nimi": {
-       "fi": "Nollaraja",
-       "en": "Freezing level"
-      },
-      "arvo": "1400–1700 m"
-     }
-    ],
     "huomenna": {
      "fi": "Aurinkoista, yläpilviä. Bise on ylhäällä yhä kovaa. Nollaraja noin 2500 m. (chamonix-meteo.com, meteo-chamonix.org)",
      "en": "Sunny with high cloud. The Bise is still strong high up. Freezing level about 2500 m. (chamonix-meteo.com, meteo-chamonix.org)"
-    }
+    },
+    "arvot": [
+     {
+      "arvo": "30 → 80 km/h",
+      "lisa": {
+       "fi": "4000 m, kovin illalla",
+       "en": "4000 m, strongest in the evening"
+      }
+     },
+     {
+      "arvo": "1400–1700 m"
+     },
+     null,
+     null
+    ]
    },
    {
     "maa": {
@@ -1248,47 +1236,27 @@
      "fi": "Melko aurinkoista, iltapäivällä selkeämpää. Lämpenee. Laaksoissa luoteinen föhn.",
      "en": "Fairly sunny, clearer in the afternoon. Warming. A north-westerly foehn in the valleys."
     },
-    "rivit": [
-     {
-      "nimi": {
-       "fi": "Tuuli 3000 m",
-       "en": "Wind at 3000 m"
-      },
-      "arvo": {
-       "fi": "NW, illalla voimakasta",
-       "en": "NW, strong by evening"
-      }
-     },
-     {
-      "nimi": {
-       "fi": "Nollaraja",
-       "en": "Freezing level"
-      },
-      "arvo": "1200 → 2000 m"
-     },
-     {
-      "nimi": {
-       "fi": "Lämpötila 3000 m",
-       "en": "Temperature at 3000 m"
-      },
-      "arvo": "−9 → −6 °C"
-     },
-     {
-      "nimi": {
-       "fi": "Lämpötila 1500 m",
-       "en": "Temperature at 1500 m"
-      },
-      "arvo": "−2 → +4 °C"
-     },
-     {
-      "nimi": "Courmayeur",
-      "arvo": "−3…+2 °C"
-     }
-    ],
     "huomenna": {
      "fi": "Aurinkoista, rajavuorilla ajoittain lumipyryä. Tuuli 3000 m erittäin voimakasta (N–NW), tuulivaroitus. Nollaraja 2000 → 2700 m.",
      "en": "Sunny, blowing snow at times on the border ridges. Very strong wind at 3000 m (N–NW), wind warning. Freezing level 2000 → 2700 m."
-    }
+    },
+    "arvot": [
+     {
+      "arvo": {
+       "fi": "NW, illalla voimakasta",
+       "en": "NW, strong by evening"
+      },
+      "lisa": "3000 m"
+     },
+     {
+      "arvo": "1200 → 2000 m"
+     },
+     {
+      "arvo": "−9 → −6 °C",
+      "lisa": "3000 m"
+     },
+     null
+    ]
    },
    {
     "maa": {
@@ -1306,50 +1274,28 @@
      "fi": "Ennuste ti klo 17 – ke klo 17.",
      "en": "Forecast for Tue 17:00 – Wed 17:00."
     },
-    "rivit": [
+    "arvot": [
      {
-      "nimi": {
-       "fi": "Tuuli",
-       "en": "Wind"
-      },
       "arvo": "N 30 km/h"
      },
      {
-      "nimi": {
-       "fi": "Ylin lämpötila 2000 m",
-       "en": "Maximum temperature at 2000 m"
-      },
-      "arvo": "−3,5 °C"
-     },
-     {
-      "nimi": {
-       "fi": "Uusi lumi 2000 m",
-       "en": "New snow at 2000 m"
-      },
-      "arvo": "1 cm"
-     },
-     {
-      "nimi": {
-       "fi": "Uusi lumi 3000 m",
-       "en": "New snow at 3000 m"
-      },
-      "arvo": "0 cm"
-     },
-     {
-      "nimi": {
-       "fi": "Lumisateen raja",
-       "en": "Snowfall limit"
-      },
-      "arvo": {
-       "fi": "alle 760–970 m",
-       "en": "below 760–970 m"
+      "lisa": {
+       "fi": "lumisateen raja alle 760–970 m",
+       "en": "snowfall limit below 760–970 m"
       }
+     },
+     {
+      "arvo": {
+       "fi": "enintään −3,5 °C",
+       "en": "at most −3.5 °C"
+      },
+      "lisa": "2000 m"
+     },
+     {
+      "arvo": "0–1 cm",
+      "lisa": "2000–3000 m"
      }
-    ],
-    "edelliset": {
-     "fi": "Ma–ti: uutta lunta 0–1 cm, tuuli S 29 km/h. Su–ma: 3–11 cm, tuuli SW 21 km/h.",
-     "en": "Mon–Tue: 0–1 cm of new snow, wind S 29 km/h. Sun–Mon: 3–11 cm, wind SW 21 km/h."
-    }
+    ]
    }
   ]
  },

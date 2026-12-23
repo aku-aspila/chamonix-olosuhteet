@@ -97,7 +97,7 @@ Lukija vaihtaa kielen sivun yläreunasta. Tekstit kirjoitetaan `olosuhteet.json`
 Sivu on jaettu osiin Yhteenveto, Lumivyöryt ja Sää. Jokaisessa osassa on ensin data ja lopuksi AI-tulkinta.
 
 - **`tulkinnat`** sisältää AI-tulkinnat: `yhteenveto`, `lumivyoryt` ja `saa` ovat kappalelistoja, ja `laadittu` on kirjoitushetki. Päivitä ne aina, kun data muuttuu. Jos jokin lista puuttuu, sen osan AI-tulkintaa ei näytetä.
-- **`saa.maat`** on sääkortti maittain: `teksti`, `rivit` (nimi ja arvo), `edelliset`, `huomenna`, `lahde`, `linkki` ja `laadittu`. Lähteet: Ranska Météo-Francen bulletiini, Italia [Centro Funzionalen sääbulletiini](https://cf.regione.vda.it/it/bollettino-meteo), Sveitsi SLF:n bulletiinin kohdat `weatherForecast` ja `weatherReview` (koneluettava tiedosto alla).
+- **`saa.maat`** on sääkortti maittain: `teksti`, `arvot` (neljä kohtaa aina samassa järjestyksessä: tuuli ylhäällä, nollaraja, lämpötila ylhäällä, uusi lumi; kussakin `arvo` ja tarkenne `lisa`, puuttuva on `null`), `huomenna`, `lahde`, `linkki` ja `laadittu`. Lähteet: Ranska Météo-Francen bulletiini, Italia [Centro Funzionalen sääbulletiini](https://cf.regione.vda.it/it/bollettino-meteo), Sveitsi SLF:n bulletiinin kohdat `weatherForecast` ja `weatherReview` (koneluettava tiedosto alla).
 
 ## Windyn ennustekartta
 
