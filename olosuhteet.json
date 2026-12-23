@@ -13,6 +13,8 @@
 
   "yhteista": "Tuulilaatat ovat pääongelma rajan molemmin puolin, ja riski on ylhäällä 3/5. Tuuli voimistuu iltaa kohti, ja Italian bulletiinin mukaan vaara kasvaa päivän mittaan.",
 
+  "riskin_kehitys": "Riski on ollut ylhäällä 3/5 joka päivä sunnuntaista lähtien. Ranskassa raja on noussut 1800 metristä 2200 metriin, ja Italiassa alarinteiden riski on laskenut kahdesta yhteen.",
+
   "bulletiinit": [
     {
       "maa": "Ranska",
@@ -22,6 +24,11 @@
       "laadittu": "2026-12-22T16:00",
       "koskee": "2026-12-23",
       "uusi_yleensa_klo": "16:30",
+      "historia": [
+        { "paiva": "2026-12-20", "ylla": 3, "alla": 2, "raja": "1800 m" },
+        { "paiva": "2026-12-21", "ylla": 3, "alla": 2, "raja": "1800 m" },
+        { "paiva": "2026-12-22", "ylla": 3, "alla": 2, "raja": "1800 m" }
+      ],
       "raja": "2200 m",
       "raja_m": 2200,
       "riski_ylla": 3,
@@ -51,6 +58,7 @@
       "seuraava_paiva": {
         "paiva": "2026-12-24",
         "riski": "3/5",
+        "ylla": 3, "alla": null, "raja": null,
         "teksti": "Kuivaa ja aurinkoista. Sää alkaa lauhtua ja koillinen Bise-tuuli voimistuu. Uusia tuulilaattoja korkealle ja harjanteiden lähelle."
       }
     },
@@ -62,6 +70,11 @@
       "laadittu": "2026-12-22T17:00",
       "koskee": "2026-12-23",
       "uusi_yleensa_klo": "17:30",
+      "historia": [
+        { "paiva": "2026-12-20", "ylla": 3, "alla": 2, "raja": "2300 m" },
+        { "paiva": "2026-12-21", "ylla": 3, "alla": 2, "raja": "2300 m" },
+        { "paiva": "2026-12-22", "ylla": 3, "alla": 1, "raja": "metsänraja" }
+      ],
       "raja": "metsänraja",
       "raja_m": null,
       "riski_ylla": 3,
@@ -79,6 +92,7 @@
       "seuraava_paiva": {
         "paiva": "2026-12-24",
         "riski": "ennallaan",
+        "ylla": null, "alla": null, "raja": null,
         "teksti": "Tuuli on monin paikoin voimakasta."
       }
     }
@@ -87,6 +101,9 @@
   "saa": {
     "paiva": "2026-12-23",
     "teksti": "Aamulla jäätävää sumua, keskivuoristossa mahdollisesti hiutaleita. Iltapäivällä selkenee. Tuuli koillisesta (NE).",
+    "lahteet": [
+      { "nimi": "Météo-France, Mont-Blancin bulletiini (PDF)", "linkki": "https://skitour.fr/neige/bera_03.pdf" }
+    ],
     "jaksot": ["yö", "aamu", "iltapäivä", "ilta"],
     "nollaraja_m": [1400, 1400, 1500, 1700],
     "tuuli_2000_kmh": [5, 20, 20, 25],
@@ -94,6 +111,10 @@
   },
 
   "lumi": {
+    "lahteet": [
+      { "nimi": "Ranska: Météo-France, Mont-Blancin bulletiini (PDF)", "linkki": "https://skitour.fr/neige/bera_03.pdf" },
+      { "nimi": "Italia: AINEVA / Valle d'Aosta", "linkki": "https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&lang=it" }
+    ],
     "tuore": [
       "1300–1600 m: 15–30 cm tuoretta, märkää lunta.",
       "Yli 1600 m: 30–50 cm kevyttä tuoretta lunta kovan pohjan päällä. Harjanteilla tuulen kovettamaa tai paljasta.",
@@ -115,41 +136,51 @@
   "asemat": [
     {
       "id": "midi", "nimi": "Aiguille du Midi", "korkeus": 3845, "maa": "Ranska",
+      "lahde": "Météo60", "linkki": "https://www.meteo60.fr/stations-releves/station-jour",
       "nyt": { "klo": "08", "lampo": -13.2, "suunta": "NW", "tuuli": 32, "puuska": 42 },
       "vrk": { "min": -13.9, "max": -11.2, "suunta": "W", "tuuli": 8, "puuska": 42, "sade": 0 }
     },
     {
       "id": "helbronner", "nimi": "Punta Helbronner", "korkeus": 3460, "maa": "Italia",
-      "nyt": null, "vrk": null
+      "lahde": "Skyway Monte Bianco", "linkki": "https://www.montebianco.com/it/webcam-e-meteo",
+      "nyt": { "klo": "9.50", "lampo": -10.4, "suunta": "NW", "tuuli": 6 },
+      "vrk": null
     },
     {
       "id": "rouges", "nimi": "Aiguilles Rouges", "korkeus": 2365, "maa": "Ranska",
+      "lahde": "Météo60", "linkki": "https://www.meteo60.fr/stations-releves/station-jour",
       "nyt": { "klo": "07", "lampo": -7.6, "suunta": "N", "tuuli": 4, "puuska": 13 },
       "vrk": { "min": -7.9, "max": -4.5, "suunta": "NNW", "tuuli": 2, "puuska": 23, "sade": 0 }
     },
     {
       "id": "saxe", "nimi": "Mont de la Saxe", "korkeus": 2076, "maa": "Italia",
-      "nyt": { "klo": "08", "lampo": -4.9 },
+      "lahde": "Centro Funzionale", "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1200",
+      "nyt": { "klo": "9.50", "lampo": -4.6, "suunta": "ENE", "tuuli": 12 },
       "vrk": { "min": -6.6, "max": -4.4 },
-      "lumi": { "ennen": 85, "nyt": 82 }
+      "lumi": { "ennen": 85, "nyt": 81 }
     },
     {
       "id": "dolonne", "nimi": "Dolonne", "korkeus": 1200, "maa": "Italia",
-      "nyt": { "klo": "08", "lampo": -0.3 },
+      "lahde": "Centro Funzionale", "linkki": "https://presidi2.regione.vda.it/str_dataview_station/3110",
+      "nyt": { "klo": "9.50", "lampo": 0.9, "suunta": null, "tuuli": 0 },
       "vrk": { "min": -2.6, "max": 2.6 },
-      "lumi": { "ennen": 11, "nyt": 9 }
+      "lumi": { "ennen": 11, "nyt": 7 }
     },
     {
       "id": "lespraz", "nimi": "Les Praz", "korkeus": 1042, "maa": "Ranska",
+      "lahde": "Météo60", "linkki": "https://www.meteo60.fr/stations-releves/station-jour",
       "nyt": { "klo": "08", "lampo": -2.7, "suunta": null, "tuuli": 0, "puuska": 9 },
       "vrk": { "min": -2.8, "max": 2.2, "suunta": null, "tuuli": 0, "puuska": 13, "sade": 0 }
     }
   ],
 
-  "tulkinta": "Tuuli on 2365 metrissä vielä heikkoa, joten koillistuulen kuormitus on vasta alkamassa keskikorkeuksilla. Midillä luoteistuuli on jo voimakas ja kuormittaa itä- ja kaakkoisrinteitä. Ennusteen mukaan tuuli yltyy 4000 metrissä illaksi 80 km/h:iin. Sadetta mittaavilla asemilla ei ole satanut 24 tuntiin. Italian puoli on lauhempi kuin Ranskan.",
+  "tulkinta": "Tuuli on 2365 metrissä vielä heikkoa, joten koillistuulen kuormitus on vasta alkamassa keskikorkeuksilla. Midillä luoteistuuli on jo voimakas ja kuormittaa itä- ja kaakkoisrinteitä. Punta Helbronnerissa luoteistuuli oli klo 9.50 vielä heikkoa. Ennusteen mukaan tuuli yltyy 4000 metrissä illaksi 80 km/h:iin. Sadetta mittaavilla asemilla ei ole satanut 24 tuntiin. Italian puoli on lauhempi kuin Ranskan.",
 
   "kentalta": {
     "paiva": "2026-12-22",
+    "lahteet": [
+      { "nimi": "La Chamoniarde, Fil info", "linkki": "https://www.chamoniarde.com/montagne/fil-info?activity=toutes&id=" }
+    ],
     "havainnot": [
       { "paikka": "Argentière", "teksti": "Lunta on hyvin, mutta se on tuulen työstämää. Jyrkissä rinteissä spontaaneja lumivyöryjä. Col du Chardonnet'lla käännyttiin puolivälistä." },
       { "paikka": "Cascade de Bérard", "teksti": "Suljettu huollon vuoksi." },
@@ -158,6 +189,6 @@
   },
 
   "kuvat": {
-    "kartta": { "tiedosto": "asemakartta.jpg", "paiva": "2026-12-23" }
+    "kartta": { "tiedosto": "asemakartta.jpg", "paiva": "2026-12-23", "klo": "8" }
   }
 }

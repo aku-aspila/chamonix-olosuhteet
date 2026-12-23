@@ -49,6 +49,14 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--otsikko);outline-o
 .asema .tuuli{display:block;white-space:nowrap}
 .nuoli{width:1.15em;height:1.15em;vertical-align:-.2em}
 .nyt{color:var(--nyt)}.vrk{color:var(--vrk)}
+.lahteet{color:var(--himmea);font-size:.88rem;margin-top:.7em}
+.kehitys{table-layout:fixed;margin:18px 0 6px;text-align:center}
+.kehitys th,.kehitys td{text-align:center;padding:8px 2px;font-size:.8rem;line-height:1.3;border-bottom:1px solid var(--viiva)}
+.kehitys th:first-child{text-align:left;width:4.4em;vertical-align:middle;padding-left:0}
+.kehitys .nykyinen{background:var(--pinta)}
+.kehitys thead .nykyinen{color:var(--teksti);border-radius:8px 8px 0 0}
+.kehitys small{white-space:normal}
+.vuori{display:block;width:52px;height:42px;margin:0 auto 3px}
 .vierita{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--viiva);vertical-align:top}
@@ -66,6 +74,8 @@ footer{color:var(--himmea);font-size:.88rem;margin-top:2.5em;border-top:1px soli
  .maa+.maa{border-left:0;padding-left:0;border-top:3px solid #d99a2b;margin-top:14px;padding-top:18px}
 }
 @media(max-width:620px){
+ .kehitys th:first-child{width:3.8em}.kehitys thead td{width:3.8em!important}
+ .kehitys small{font-size:.68rem}.kehitys td{padding:8px 5px}
  .leikkaus{height:460px}
  .asema{font-size:.7rem}.asema strong{font-size:.92rem}
  .asemataulu thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -88,7 +98,7 @@ footer{color:var(--himmea);font-size:.88rem;margin-top:2.5em;border-top:1px soli
 <div id="sisalto"></div>
 <noscript><p>Sivu tarvitsee JavaScriptin. Katso alkuperäiset bulletiinit alla olevista linkeistä.</p></noscript>
 <footer>
-<p><strong>Lähteet.</strong> Ranska: <a href="https://skitour.fr/neige/bera_03.pdf">Météo-Francen lumivyörybulletiini, Mont-Blanc (PDF, skitour.fr)</a>, <a href="https://www.chamonix.com/bulletin-avalanche">sama bulletiini Chamonix'n matkailutoimiston sivulla</a>, <a href="https://www.chamoniarde.com/montagne/fil-info?activity=toutes&amp;id=">La Chamoniarde, Fil info</a> ja Météo60:n asemat. Italia: <a href="https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&amp;lang=it">Valle d'Aostan lumivyörybulletiini (AINEVA)</a>, © Regione Autonoma Valle d'Aosta, <a href="https://creativecommons.org/licenses/by/4.0/deed.fi">CC BY 4.0</a>, suomennettu ja lyhennetty, sekä <a href="https://cf.regione.vda.it/allegati/bollettini/dettaglio/nivometri_Zona_D.pdf">lumiasemat, alue D (PDF)</a>.</p>
+<p><strong>Lähteet.</strong> Ranska: <a href="https://skitour.fr/neige/bera_03.pdf">Météo-Francen lumivyörybulletiini, Mont-Blanc (PDF, skitour.fr)</a>, <a href="https://www.chamonix.com/bulletin-avalanche">sama bulletiini Chamonix'n matkailutoimiston sivulla</a>, <a href="https://www.chamoniarde.com/montagne/fil-info?activity=toutes&amp;id=">La Chamoniarde, Fil info</a> ja Météo60:n asemat. Italia: <a href="https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&amp;lang=it">Valle d'Aostan lumivyörybulletiini (AINEVA)</a>, © Regione Autonoma Valle d'Aosta, <a href="https://creativecommons.org/licenses/by/4.0/deed.fi">CC BY 4.0</a>, suomennettu ja lyhennetty, sekä <a href="https://presidi2.regione.vda.it/str_dataview">Centro Funzionalen sääasemat</a> ja Punta Helbronnerin asema: <a href="https://www.montebianco.com/it/webcam-e-meteo">Skyway Monte Bianco</a>.</p>
 <p>Kartta: © OpenTopoMap (CC-BY-SA), © OpenStreetMap contributors.</p>
 <p>Tämä on käännetty yhteenveto kahdesta bulletiinista, ei virallinen bulletiini. Tarkista aina alkuperäinen.</p>
 </footer>
@@ -137,6 +147,13 @@ function tuuli(t,luokka){
   if(t.tuuli===0) return el("span",{},"tyyntä");
   return el("span",{},[nuoli(t.suunta,luokka)," "+(t.suunta||"")+" "+t.tuuli]);
 }
+/* Lähderivi osion loppuun */
+function lahteet(l){
+  if(!l||!l.length) return null;
+  var o=[l.length>1?"Lähteet: ":"Lähde: "];
+  l.forEach(function(x,i){ if(i) o.push("; "); if(x.ennen) o.push(x.ennen+" "); o.push(x.linkki?el("a",{href:x.linkki},x.nimi):x.nimi) });
+  return el("p",{class:"lahteet"},o.concat("."));
+}
 function osio(otsikko,lapset){return el("section",{},[el("h2",{},otsikko)].concat(lapset))}
 
 function tarkeaa(d){
@@ -180,6 +197,51 @@ function riski(d){
   ]);
 }
 function y(m){return (YLIN-m)/(YLIN-ALIN)*100}
+/* Pieni vuori kuten bulletiineissa: ylhäällä yläosan riski, alhaalla alaosan */
+function vuori(yla,ala){
+  var t=document.createElement("template"),k="M30 2 38 13 43 9 58 46H2Z";
+  function luku(n,y){return '<text x="30" y="'+y+'" text-anchor="middle" font-size="15" font-weight="700" fill="'+(n>=4?"#fff":"#111")+'">'+n+'</text>'}
+  var s;
+  if(!onLuku(yla)) s='<path d="'+k+'" fill="none" stroke="#9fb3c4" stroke-width="1.5" stroke-dasharray="4 3"/><text x="30" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#9fb3c4">?</text>';
+  else if(!onLuku(ala)) s='<path d="'+k+'" fill="var(--r'+yla+')" stroke="#e8eef4" stroke-width="1.5" stroke-dasharray="4 3"/>'+luku(yla,36);
+  else s='<path d="'+k+'" fill="var(--r'+ala+')"/><path d="M30 2 38 13 43 9 50 27H15Z" fill="var(--r'+yla+')"/><path d="M15 27H50" stroke="#111"/><path d="'+k+'" fill="none" stroke="#e8eef4" stroke-width="1.5" stroke-linejoin="round"/>'+luku(yla,24.5)+luku(ala,42);
+  t.innerHTML='<svg class="vuori" viewBox="0 0 60 48" aria-hidden="true">'+s+'</svg>';
+  return t.content.firstChild;
+}
+function kehitys(d){
+  var l=d.bulletiinit,paivat={},nykyinen=l[0].koskee;
+  l.forEach(function(b){
+    (b.historia||[]).forEach(function(h){paivat[h.paiva]=1}); paivat[b.koskee]=1;
+    if(b.seuraava_paiva) paivat[b.seuraava_paiva.paiva]=1;
+  });
+  /* Seuraava päivä näkyy aina, vaikka ennuste puuttuisi */
+  paivat[new Date(Date.parse(nykyinen+"T12:00:00Z")+864e5).toISOString().slice(0,10)]=1;
+  var p=Object.keys(paivat).sort();
+  function solu(b,x){
+    var h=null,e=x>b.koskee,c=x===nykyinen?"nykyinen":"";
+    if(x===b.koskee) h={ylla:b.riski_ylla,alla:b.riski_alla,raja:b.raja};
+    else if(e){ if(b.seuraava_paiva&&b.seuraava_paiva.paiva===x) h=b.seuraava_paiva; }
+    else h=(b.historia||[]).filter(function(i){return i.paiva===x})[0]||null;
+    var teksti,kuvaus;
+    if(!h){ teksti="(puuttuu)"; kuvaus="tieto puuttuu"; h={}; }
+    else if(!onLuku(h.ylla)){ teksti=(h.riski?h.riski+", ":"")+"luku (puuttuu)"; kuvaus=teksti; }
+    else if(!onLuku(h.alla)){ teksti="raja (puuttuu)"; kuvaus="riski "+h.ylla+", korkeusraja puuttuu"; }
+    else { teksti=h.raja; kuvaus="riski "+h.ylla+" ylhäällä, "+h.alla+" alhaalla, raja "+h.raja; }
+    return el("td",{class:c,"aria-label":kuvaus},[vuori(h.ylla,h.alla),el("small",{},teksti.replace("metsänraja","metsän\u00adraja"))]);
+  }
+  return el("div",{},[
+    el("h3",{style:"margin-top:1.4em"},"Riskin kehitys ja ennuste"),
+    el("table",{class:"kehitys"},[
+      el("thead",{},el("tr",{},[el("td",{style:"width:4.4em"})].concat(p.map(function(x){
+        return el("th",{scope:"col",class:x===nykyinen?"nykyinen":""},[pvm(x).split(" ")[0],el("br"),pvm(x).split(" ")[1],x>nykyinen?el("small",{},"ennuste"):null]);
+      })))),
+      el("tbody",{},l.map(function(b){return el("tr",{},[el("th",{scope:"row"},b.maa)].concat(p.map(function(x){return solu(b,x)})))}))
+    ]),
+    d.riskin_kehitys?el("p",{},d.riskin_kehitys):null,
+    el("p",{class:"himmea"},"Luvut ovat riski rajan ylä- ja alapuolella. Ennuste on edellisen bulletiinin alustava arvio, ja tarkka tieto tulee seuraavassa bulletiinissa."),
+    lahteet(l.map(function(b){return {ennen:b.maa+":",nimi:b.lahde,linkki:b.linkki}}).concat({ennen:"aiemmat päivät:",nimi:"avalanche.report",linkki:"https://avalanche.report/"}))
+  ]);
+}
 function leikkaus(d){
   var ra=d.bulletiinit[0],it=d.bulletiinit[1],pol=MAASTO.map(function(p){return p[0]+","+y(p[1]).toFixed(2)}).join(" ");
   /* Raja metreinä on terävä. Metsänraja piirretään liukuvana, koska bulletiini ei anna sille korkeutta. */
@@ -203,8 +265,11 @@ function leikkaus(d){
       a.nyt&&onLuku(a.nyt.tuuli)?el("span",{class:"tuuli"},a.nyt.tuuli===0?"tyyntä":[nuoli(a.nyt.suunta,"nyt")," "+a.nyt.suunta+" "+a.nyt.tuuli]):null
     ]));
   });
-  return osio("Tilanne korkeuksittain "+pvm(d.asemat_paivitetty)+" "+klo(d.asemat_paivitetty),[k,
-    el("p",{class:"himmea"},"Kaavamainen leikkaus Chamonix'sta Courmayeuriin. Väri on kunkin maan oma riskiluokka, ja katkoviiva on valtionraja. Nuoli näyttää, minne tuuli puhaltaa (km/h)."+(it&&!onLuku(it.raja_m)?" Italian bulletiini ei anna metsänrajalle korkeutta. Kuvassa se on arvioitu noin 1900–2200 metriin.":"")),
+  return osio("Tilanne korkeuksittain "+pvm(d.asemat_paivitetty),[k,
+    el("p",{class:"himmea"},"Kaavamainen leikkaus Chamonix'sta Courmayeuriin. Väri on kunkin maan oma riskiluokka, ja katkoviiva on valtionraja. Nuoli näyttää, minne tuuli puhaltaa (km/h). Mittausajat ovat taulukossa."+(it&&!onLuku(it.raja_m)?" Italian bulletiini ei anna metsänrajalle korkeutta. Kuvassa se on arvioitu noin 1900–2200 metriin.":"")),
+    lahteet(d.asemat.filter(function(a,i,k){return a.lahde&&k.map(function(z){return z.lahde}).indexOf(a.lahde)===i})
+      .map(function(a){return {nimi:a.lahde,linkki:a.lahde==="Centro Funzionale"?"https://presidi2.regione.vda.it/str_dataview":a.linkki,ennen:d.asemat.filter(function(z){return z.lahde===a.lahde}).map(function(z){return LYHYET[z.id]}).join(", ")+":"}})),
+    kehitys(d),
     el("p",{},[el("strong",{},"Tulkinta: "),d.tulkinta])]);
 }
 function asemat(d){
@@ -214,14 +279,14 @@ function asemat(d){
       el("thead",{},el("tr",{},["Asema","Nyt","Tuuli nyt","Lämpö 24 h","Tuuli 24 h","Lumi"].map(function(h){return el("th",{scope:"col"},h)}))),
       el("tbody",{},d.asemat.map(function(a){
         var n=a.nyt,v=a.vrk,l=a.lumi;
-        return el("tr",{},[el("th",{scope:"row"},[a.nimi,el("small",{},a.korkeus+" m, "+a.maa)]),
+        return el("tr",{},[el("th",{scope:"row"},[a.nimi,el("small",{},a.korkeus+" m, "+a.maa),a.lahde?el("small",{},["Lähde: ",el("a",{href:a.linkki},a.lahde)]):null]),
           n?td("Nyt",[aste(n.lampo)+" ",el("small",{},"klo "+n.klo)]):td("Nyt","ei tuoretta mittausta"),
-          td("Tuuli nyt",n&&onLuku(n.tuuli)?[tuuli(n,"nyt")," ",el("small",{},"puuska "+n.puuska)]:null),
+          td("Tuuli nyt",n&&onLuku(n.tuuli)?[tuuli(n,"nyt")," ",onLuku(n.puuska)?el("small",{},"puuska "+n.puuska):null]:null),
           td("Lämpö 24 h",v?luku(v.min)+"…"+(v.max>0?"+":"")+aste(v.max):null),
           td("Tuuli 24 h",v&&onLuku(v.tuuli)?[tuuli(v,"vrk")," ",el("small",{},"puuska "+v.puuska)]:null),
           td("Lumi",l?[l.nyt+" cm ",el("small",{},"24 h sitten "+l.ennen)]:null)]);
       }))]),
-    el("p",{class:"himmea"},"Tuuli km/h. 24 h tuuli on keskiarvo ja puuska kovin mitattu. Italian asemilta ei ole tuulitietoa.")]);
+    el("p",{class:"himmea"},"Tuuli km/h. 24 h tuuli on keskiarvo ja puuska kovin mitattu. Italian asemilta puuttuvat puuskat ja 24 h tuuli.")]);
 }
 function saa(d){
   var s=d.saa,j=s.jaksot;
@@ -232,25 +297,25 @@ function saa(d){
   return osio("Sääennuste, Mont-Blancin massiivi "+pvm(s.paiva),[el("p",{},s.teksti),
     el("div",{class:"vierita"},el("table",{class:"saataulu"},[
       el("thead",{},el("tr",{},[el("td")].concat(j.map(function(x){return el("th",{scope:"col"},x)})))),
-      el("tbody",{},[rivi("Tuuli 4000 m",s.tuuli_4000_kmh,"km/h"),rivi("Tuuli 2000 m",s.tuuli_2000_kmh,"km/h"),rivi("Nollaraja",s.nollaraja_m,"m")])]))]);
+      el("tbody",{},[rivi("Tuuli 4000 m",s.tuuli_4000_kmh,"km/h"),rivi("Tuuli 2000 m",s.tuuli_2000_kmh,"km/h"),rivi("Nollaraja",s.nollaraja_m,"m")])])),lahteet(s.lahteet)]);
 }
 function lumi(d){
   var l=d.lumi;
   function lista(a){return el("ul",{class:"lista"},a.map(function(t){return el("li",{},t)}))}
   return osio("Lumi",[l.italia?el("h3",{},"Ranskan puoli"):null,lista(l.tuore),l.italia?el("h3",{},"Italian puoli"):null,l.italia?lista(l.italia):null,
     el("table",{},[el("thead",{},el("tr",{},["Lumensyvyys Ranskassa "+pvm(l.syvyys_paiva),"Pohjoisrinne","Etelärinne"].map(function(h){return el("th",{scope:"col"},h)}))),
-      el("tbody",{},l.syvyys_cm.map(function(r){return el("tr",{},[el("th",{scope:"row"},r.korkeus+" m"),el("td",{},r.pohjoinen+" cm"),el("td",{},r.etela+" cm")])}))])]);
+      el("tbody",{},l.syvyys_cm.map(function(r){return el("tr",{},[el("th",{scope:"row"},r.korkeus+" m"),el("td",{},r.pohjoinen+" cm"),el("td",{},r.etela+" cm")])}))]),lahteet(l.lahteet)]);
 }
 function kentalta(d){
   var k=d.kentalta; if(!k||!k.havainnot.length) return null;
-  return osio("Kentältä, La Chamoniarde "+pvm(k.paiva),el("ul",{class:"lista"},k.havainnot.map(function(h){return el("li",{},[el("strong",{},h.paikka+": "),h.teksti])})));
+  return osio("Kentältä, La Chamoniarde "+pvm(k.paiva),[el("ul",{class:"lista"},k.havainnot.map(function(h){return el("li",{},[el("strong",{},h.paikka+": "),h.teksti])})),lahteet(k.lahteet)]);
 }
 function kuvat(d){
   var k=d.kuvat||{},l=[];
   function kuva(t,alt){return el("a",{href:t},el("img",{src:t,alt:alt,loading:"lazy"}))}
   /* Vanhaa kuvaa ei näytetä uusien tietojen kanssa */
   if(k.kartta&&k.kartta.paiva===d.asemat_paivitetty.slice(0,10))
-    l.push(el("details",{},[el("summary",{},"Asemat kartalla"),el("p",{class:"himmea"},"Punainen nuoli on tuuli nyt, sininen 24 h keskiarvo. Nuoli näyttää, minne tuuli puhaltaa. Avaa kuva isommaksi napauttamalla."),kuva(k.kartta.tiedosto,"Asemat topografisella kartalla. Samat luvut ovat asemataulukossa.")]));
+    l.push(el("details",{},[el("summary",{},"Asemat kartalla"+(k.kartta.klo?" klo "+k.kartta.klo:"")),el("p",{class:"himmea"},"Punainen nuoli on tuuli nyt, sininen 24 h keskiarvo. Nuoli näyttää, minne tuuli puhaltaa. Avaa kuva isommaksi napauttamalla."),kuva(k.kartta.tiedosto,"Asemat topografisella kartalla. Samat luvut ovat asemataulukossa."),lahteet([{ennen:"pohjakartta:",nimi:"OpenTopoMap (CC-BY-SA)",linkki:"https://opentopomap.org/"},{nimi:"OpenStreetMap",linkki:"https://www.openstreetmap.org/copyright"},{ennen:"lukemat:",nimi:"samat kuin asemataulukossa"}])]));
   if(k.bulletiini&&k.bulletiini.koskee===d.bulletiinit[0].koskee)
     l.push(el("details",{},[el("summary",{},"Lumivyörybulletiini suomeksi (epävirallinen käännös)")].concat(k.bulletiini.tiedostot.map(function(t,i){return kuva(t,"Suomennettu lumivyörybulletiini, sivu "+(i+1)+". Tärkeimmät tiedot ovat tekstinä sivun alussa.")}))));
   return l.length?osio(l.length>1?"Kartta ja koko bulletiini":"Kartta",l):null;

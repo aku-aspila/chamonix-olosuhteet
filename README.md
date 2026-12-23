@@ -26,12 +26,18 @@ Muista nämä:
 - **`asemat_paivitetty`** on mittausten kellonaika, ei tallennushetki.
 - **Sääennusteessa on neljä arvoa:** yö, aamu, iltapäivä ja ilta. Kopioi ne bulletiinin taulukosta samassa järjestyksessä.
 - **Tuulen suunta** on se, mistä tuulee (`NW` = luoteesta). Sivu kääntää nuolen itse. Tyynellä `suunta` on `null` ja `tuuli` on `0`.
+- **Centro Funzionalen luvut:** kellonajat ovat UTC-aikaa (talvella lisää tunti) ja tuuli on m/s (kerro 3,6:lla).
+- **Helbronner:** käytä vain kohtaa "Dettagli meteo". Sivun yläosan sääteksti ja ennuste ovat OpenWeatherin.
+- **Lavancher Vento (2876 m)** näytti 23.12.2026 koko vuorokauden nollaa. Älä käytä sitä, jos lukema ei muutu.
+- **Lähteet** näkyvät jokaisen osion lopussa. Muuta ne kohdista `lahteet`, `lahde` ja `linkki`. Jos vaihdat tiedon lähdettä, vaihda myös linkki.
 - **Puuttuva mittaus:** merkitse `nyt` ja `vrk` arvoksi `null`. Älä jätä vanhaa lukua.
 - **Kuvat:** päivitä `kuvat`-kohdan päivämäärä vain, kun vaihdat kuvan. Sivu piilottaa kuvan, jonka päivä ei täsmää muihin tietoihin.
 - **`bulletiinit`** sisältää ensin Ranskan ja sitten Italian. Päivitä kummankin `laadittu` ja `koskee` erikseen. Italian `raja_m` on `null`, kun bulletiini rajaa riskin metsänrajaan. Jos raja on metreinä, kirjoita se molempiin: `"raja": "2300 m"`, `"raja_m": 2300`.
 - **`ilmansuunnat`** piirtää ruusukkeen. Jätä kohta pois, jos bulletiini ei anna ilmansuuntia.
 - **AINEVAn sivu näyttää julkaisuajan selaimesi aikavyöhykkeessä.** Muunna se Chamonix'n ajaksi.
-- **`yhteista`** on oma tiivistelmäsi molemmista. Päivitä se aina, kun riski muuttuu.
+- **`historia`** on kunkin bulletiinin kolme edellistä päivää. Kun vaihdat päivän, siirrä eilinen `historia`-listan loppuun ja poista vanhin.
+- **`seuraava_paiva`:** jos ennusteen luku tai raja puuttuu, kirjoita `null`. Sivulla lukee silloin (puuttuu). Kun uusi bulletiini tulee, täytä `ylla`, `alla` ja `raja`.
+- **`riskin_kehitys`** ja **`yhteista`** ovat omia tiivistelmiäsi. Päivitä ne aina, kun riski muuttuu.
 - **`tarkeaa_tanaan`** on suluille ja varoituksille. Tyhjä lista on `[]`.
 
 ## Vanhentuneet tiedot
@@ -55,6 +61,8 @@ Samat tiedot JSON-muodossa. Vaihda päivä osoitteeseen.
 - [Sama bulletiini Chamonix'n matkailutoimiston sivulla](https://www.chamonix.com/bulletin-avalanche)
 - [La Chamoniarde, Fil info](https://www.chamoniarde.com/montagne/fil-info?activity=toutes&id=)
 - [Valle d'Aostan lumivyörybulletiini, AINEVA](https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&lang=it): © Regione Autonoma Valle d'Aosta, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fi), suomennettu ja lyhennetty
-- [Centro Funzionale, lumiasemat alue D](https://cf.regione.vda.it/allegati/bollettini/dettaglio/nivometri_Zona_D.pdf)
-- Météo60:n asemat
+- Punta Helbronner: [Skyway Monte Bianco](https://www.montebianco.com/it/webcam-e-meteo), kohta "Dettagli meteo"
+- [Mont de la Saxe](https://presidi2.regione.vda.it/str_dataview_station/1200) ja [Dolonne](https://presidi2.regione.vda.it/str_dataview_station/3110): Centro Funzionale Valle d'Aosta
+- [Météo60, asemien mittaukset](https://www.meteo60.fr/stations-releves/station-jour): Midi, Aiguilles Rouges ja Les Praz
+- Riskihistoria: [avalanche.report](https://avalanche.report/), tiedostot kohdassa Koneluettavat bulletiinit
 - Kartta: © OpenTopoMap (CC-BY-SA), © OpenStreetMap contributors
