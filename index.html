@@ -185,7 +185,7 @@ footer{color:var(--himmea);font-size:.88rem;margin-top:2.5em;border-top:1px soli
 </div>
 </footer>
 </main>
-<script src="kartta3d.js"></script>
+<script src="kartta3d.js?v=11"></script>
 <script>
 (function(){
 "use strict";
@@ -428,7 +428,7 @@ function tilanne(d){
       v=Math.max(0,Math.min(pn,v)); liuku.value=String(v); PAIVA=v===pn?null:v;
       aikanimi.textContent=PAIVA===null?K("Nyt: ","Now: ")+pvm(d.asemat_paivitetty):kello(pd0+PAIVA*864e5,"pvm")+K(", päivän arvot",", daily values");
       liuku.setAttribute("aria-valuetext",aikanimi.textContent); edel.disabled=v===0; seur.disabled=v===pn;
-      if(K3) K3.paiva(PAIVA); teksti.textContent=S[TASO]+(PAIVA!==null&&S2[TASO]?" "+S2[TASO]:""); seliteRivi();
+      if(K3&&K3.paiva) K3.paiva(PAIVA); teksti.textContent=S[TASO]+(PAIVA!==null&&S2[TASO]?" "+S2[TASO]:""); seliteRivi();
     };
     var pysayta=function(){ if(TOISTO){clearInterval(TOISTO);TOISTO=null} toisto.textContent=K("Toista","Play") };
     liuku.addEventListener("input",function(){pysayta(); asetaPaiva(+liuku.value)});

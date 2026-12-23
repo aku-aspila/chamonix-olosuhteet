@@ -15,7 +15,7 @@ Englanniksi: https://aku-aspila.github.io/chamonix-olosuhteet/?lang=en
 | `olosuhteet.json` | Riski, asemat, sää, lumi, webcamit ja tekstit. Yleensä muutat vain tätä. |
 | `historia.json` | Tuuli, lämpötila, lumi ja lumen pinta: 24 tuntia tunneittain ja 14 päivää päiväarvoina. |
 | `index.html` | Sivun ulkoasu ja toiminta. |
-| `kartta3d.js` | 3D-tilannekuva ja sen tasot. |
+| `kartta3d.js` | 3D-tilannekuva ja sen tasot. Kun muutat tätä, kasvata numeroa `index.html`-tiedoston kohdassa `kartta3d.js?v=11`, muuten selaimet käyttävät hetken vanhaa versiota. |
 | `alueet.json` | Bulletiinialueiden rajat 3D-kuvaa varten. Ei muutu päivittäin. |
 | `asemakartta.jpg` | Vanha asemakartta. Sivu ei enää käytä sitä. |
 
