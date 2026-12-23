@@ -15,7 +15,7 @@ Englanniksi: https://aku-aspila.github.io/chamonix-olosuhteet/?lang=en
 | `olosuhteet.json` | Riski, asemat, sää, lumi, webcamit ja tekstit. Yleensä muutat vain tätä. |
 | `historia.json` | Tuuli, lämpötila, lumi ja lumen pinta: 24 tuntia tunneittain ja 14 päivää päiväarvoina. |
 | `index.html` | Sivun ulkoasu ja toiminta. |
-| `kartta3d.js` | 3D-tilannekuva ja sen tasot. Kun muutat tätä, kasvata numeroa `index.html`-tiedoston kohdassa `kartta3d.js?v=11`, muuten selaimet käyttävät hetken vanhaa versiota. |
+| `kartta3d.js` | 3D-tilannekuva ja sen tasot. Kun muutat tätä, kasvata numeroa `index.html`-tiedoston kohdassa `kartta3d.js?v=12`, muuten selaimet käyttävät hetken vanhaa versiota. |
 | `alueet.json` | Bulletiinialueiden rajat 3D-kuvaa varten. Ei muutu päivittäin. |
 | `asemakartta.jpg` | Vanha asemakartta. Sivu ei enää käytä sitä. |
 
@@ -37,7 +37,7 @@ Muista nämä:
 - **Lähteet** näkyvät jokaisen osion lopussa. Muuta ne kohdista `lahteet`, `lahde` ja `linkki`. Jos vaihdat tiedon lähdettä, vaihda myös linkki.
 - **Puuttuva mittaus:** merkitse `nyt` ja `vrk` arvoksi `null`. Älä jätä vanhaa lukua.
 - **Asemat** ovat maittain: Ranska, Italia, Sveitsi. `lat` ja `lon` ovat paikka 3D-kuvassa. `"paa": true` näkyy asemataulukossa heti, muut napista "Näytä kaikki".
-- **Webcamit:** kamera näkyy 3D-kuvassa, kun sillä on `lat` ja `lon`. `lyhyt` on kartalla näkyvä nimi.
+- **Webcamit:** kamera näkyy 3D-kuvassa, kun sillä on `lat` ja `lon`. `lyhyt` on kartalla näkyvä nimi. Jos kameralla on `upotus`, se aukeaa sivun päälle ylläpitäjän omassa katselimessa. Käytä sitä vain, kun ylläpitäjä sallii upotuksen (Panomax, Roundshot). chamonix.comin kamerat pidetään linkkeinä, koska sen käyttöehdot kieltävät sivujen kehystämisen ja kuvien käytön ilman lupaa.
 - **`saa.tulevat`** on seuraavien päivien nollaraja ja sää. Jos nollarajaa ei ole annettu, kirjoita `null`.
 - **`bulletiinit`** sisältää järjestyksessä Ranskan, Italian ja Sveitsin. Päivitä jokaisen `laadittu` ja `koskee` erikseen. Italian `raja_m` on `null`, kun bulletiini rajaa riskin metsänrajaan. Jos raja on metreinä, kirjoita se molempiin: `"raja": "2300 m"`, `"raja_m": 2300`.
 - **`ilmansuunnat`** piirtää ruusukkeen. Jätä kohta pois, jos bulletiini ei anna ilmansuuntia.
@@ -91,6 +91,17 @@ Lukija vaihtaa kielen sivun yläreunasta. Tekstit kirjoitetaan `olosuhteet.json`
 - Päivitä molemmat tekstit yhtä aikaa. Muuten englanninkieliseen versioon jää vanha teksti.
 - Jos `en` puuttuu, englanninkielinen sivu näyttää suomenkielisen tekstin ja kertoo siitä lukijalle.
 - Otsikot ja muut kiinteät tekstit ovat `index.html`-tiedostossa muodossa `K("suomi","englanti")`.
+
+## Sivun kolme osaa
+
+Sivu on jaettu osiin Yhteenveto, Lumivyöryt ja Sää. Jokaisessa osassa on ensin data ja lopuksi AI-tulkinta.
+
+- **`tulkinnat`** sisältää AI-tulkinnat: `yhteenveto`, `lumivyoryt` ja `saa` ovat kappalelistoja, ja `laadittu` on kirjoitushetki. Päivitä ne aina, kun data muuttuu. Jos jokin lista puuttuu, sen osan AI-tulkintaa ei näytetä.
+- **`saa.maat`** on sääkortti maittain: `teksti`, `rivit` (nimi ja arvo), `edelliset`, `huomenna`, `lahde`, `linkki` ja `laadittu`. Lähteet: Ranska Météo-Francen bulletiini, Italia [Centro Funzionalen sääbulletiini](https://cf.regione.vda.it/it/bollettino-meteo), Sveitsi SLF:n bulletiinin kohdat `weatherForecast` ja `weatherReview` (koneluettava tiedosto alla).
+
+## Windyn ennustekartta
+
+Sää-osassa on Windyn oma upotus (`embed.windy.com`). Se ladataan vasta, kun lukija avaa sen. Paikka, zoomaus ja tasot ovat `index.html`-tiedoston funktiossa `windy`.
 
 ## Tiivistelmä sivun alussa
 

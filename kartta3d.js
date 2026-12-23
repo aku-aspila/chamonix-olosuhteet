@@ -177,7 +177,9 @@ function luo(kehys,o){
     if(taso==="webcam") (o.data.webcamit||[]).forEach(function(w,i){
       if(!onLuku(w.lat)) return;
       var e=el("a","k3-lappu k3-kamera",[el("div","k3-teksti",[el("strong","",w.lyhyt||w.nimi)]),el("div","k3-piste")]);
-      e.href=w.linkki; e.target="_blank"; e.rel="noopener"; lisaa(e,[w.lon,w.lat],{anchor:"bottom",offset:[0,4]},100-i);
+      e.href=w.linkki; e.target="_blank"; e.rel="noopener";
+      if(w.upotus&&o.kamera) e.addEventListener("click",function(ev){ev.preventDefault(); o.kamera(w,e)});
+      lisaa(e,[w.lon,w.lat],{anchor:"bottom",offset:[0,4]},100-i);
     });
     kartta.setLayoutProperty("riski","visibility",taso==="riski"?"visible":"none");
     kartta.setLayoutProperty("rajat","visibility",taso==="riski"?"visible":"none");

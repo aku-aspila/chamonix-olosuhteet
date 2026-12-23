@@ -1184,6 +1184,173 @@
    40,
    60,
    80
+  ],
+  "maat": [
+   {
+    "maa": {
+     "fi": "Ranska",
+     "en": "France"
+    },
+    "alue": {
+     "fi": "Mont-Blancin massiivi",
+     "en": "Mont Blanc massif"
+    },
+    "lahde": "Météo-France",
+    "linkki": "https://skitour.fr/neige/bera_03.pdf",
+    "teksti": {
+     "fi": "Aamulla jäätävää sumua, keskivuoristossa mahdollisesti hiutaleita. Iltapäivällä selkenee. Tuuli koillisesta (NE).",
+     "en": "Freezing fog in the morning, possibly a few flakes at mid-mountain level. Clearing in the afternoon. North-easterly wind (NE)."
+    },
+    "rivit": [
+     {
+      "nimi": {
+       "fi": "Tuuli 4000 m",
+       "en": "Wind at 4000 m"
+      },
+      "arvo": {
+       "fi": "30 → 80 km/h illaksi",
+       "en": "30 → 80 km/h by evening"
+      }
+     },
+     {
+      "nimi": {
+       "fi": "Tuuli 2000 m",
+       "en": "Wind at 2000 m"
+      },
+      "arvo": "5 → 25 km/h"
+     },
+     {
+      "nimi": {
+       "fi": "Nollaraja",
+       "en": "Freezing level"
+      },
+      "arvo": "1400–1700 m"
+     }
+    ],
+    "huomenna": {
+     "fi": "Aurinkoista, yläpilviä. Bise on ylhäällä yhä kovaa. Nollaraja noin 2500 m. (chamonix-meteo.com, meteo-chamonix.org)",
+     "en": "Sunny with high cloud. The Bise is still strong high up. Freezing level about 2500 m. (chamonix-meteo.com, meteo-chamonix.org)"
+    }
+   },
+   {
+    "maa": {
+     "fi": "Italia",
+     "en": "Italy"
+    },
+    "alue": {
+     "fi": "Valle d'Aosta",
+     "en": "Aosta Valley"
+    },
+    "lahde": "Centro Funzionale Valle d'Aosta",
+    "linkki": "https://cf.regione.vda.it/it/bollettino-meteo",
+    "laadittu": "2026-12-23T10:13",
+    "teksti": {
+     "fi": "Melko aurinkoista, iltapäivällä selkeämpää. Lämpenee. Laaksoissa luoteinen föhn.",
+     "en": "Fairly sunny, clearer in the afternoon. Warming. A north-westerly foehn in the valleys."
+    },
+    "rivit": [
+     {
+      "nimi": {
+       "fi": "Tuuli 3000 m",
+       "en": "Wind at 3000 m"
+      },
+      "arvo": {
+       "fi": "NW, illalla voimakasta",
+       "en": "NW, strong by evening"
+      }
+     },
+     {
+      "nimi": {
+       "fi": "Nollaraja",
+       "en": "Freezing level"
+      },
+      "arvo": "1200 → 2000 m"
+     },
+     {
+      "nimi": {
+       "fi": "Lämpötila 3000 m",
+       "en": "Temperature at 3000 m"
+      },
+      "arvo": "−9 → −6 °C"
+     },
+     {
+      "nimi": {
+       "fi": "Lämpötila 1500 m",
+       "en": "Temperature at 1500 m"
+      },
+      "arvo": "−2 → +4 °C"
+     },
+     {
+      "nimi": "Courmayeur",
+      "arvo": "−3…+2 °C"
+     }
+    ],
+    "huomenna": {
+     "fi": "Aurinkoista, rajavuorilla ajoittain lumipyryä. Tuuli 3000 m erittäin voimakasta (N–NW), tuulivaroitus. Nollaraja 2000 → 2700 m.",
+     "en": "Sunny, blowing snow at times on the border ridges. Very strong wind at 3000 m (N–NW), wind warning. Freezing level 2000 → 2700 m."
+    }
+   },
+   {
+    "maa": {
+     "fi": "Sveitsi",
+     "en": "Switzerland"
+    },
+    "alue": {
+     "fi": "Val d'Entremont ja Val Ferret",
+     "en": "Val d'Entremont and Val Ferret"
+    },
+    "lahde": "SLF",
+    "linkki": "https://whiterisk.ch/en/conditions",
+    "laadittu": "2026-12-23T08:00",
+    "teksti": {
+     "fi": "Ennuste ti klo 17 – ke klo 17.",
+     "en": "Forecast for Tue 17:00 – Wed 17:00."
+    },
+    "rivit": [
+     {
+      "nimi": {
+       "fi": "Tuuli",
+       "en": "Wind"
+      },
+      "arvo": "N 30 km/h"
+     },
+     {
+      "nimi": {
+       "fi": "Ylin lämpötila 2000 m",
+       "en": "Maximum temperature at 2000 m"
+      },
+      "arvo": "−3,5 °C"
+     },
+     {
+      "nimi": {
+       "fi": "Uusi lumi 2000 m",
+       "en": "New snow at 2000 m"
+      },
+      "arvo": "1 cm"
+     },
+     {
+      "nimi": {
+       "fi": "Uusi lumi 3000 m",
+       "en": "New snow at 3000 m"
+      },
+      "arvo": "0 cm"
+     },
+     {
+      "nimi": {
+       "fi": "Lumisateen raja",
+       "en": "Snowfall limit"
+      },
+      "arvo": {
+       "fi": "alle 760–970 m",
+       "en": "below 760–970 m"
+      }
+     }
+    ],
+    "edelliset": {
+     "fi": "Ma–ti: uutta lunta 0–1 cm, tuuli S 29 km/h. Su–ma: 3–11 cm, tuuli SW 21 km/h.",
+     "en": "Mon–Tue: 0–1 cm of new snow, wind S 29 km/h. Sun–Mon: 3–11 cm, wind SW 21 km/h."
+    }
+   }
   ]
  },
  "lumi": {
@@ -1283,19 +1450,9 @@
     "en": "France"
    },
    "linkki": "https://en.chamonix.com/webcams/aiguille-du-midi-view-of-mont-blanc",
+   "lahde": "chamonix.com",
    "lat": 45.8785,
    "lon": 6.8875
-  },
-  {
-   "nimi": "Flégère, Index",
-   "korkeus": 2396,
-   "maa": {
-    "fi": "Ranska",
-    "en": "France"
-   },
-   "linkki": "https://en.chamonix.com/webcams/flegere-index-2396-m",
-   "lat": 45.969,
-   "lon": 6.88
   },
   {
    "nimi": "Brévent, Planpraz",
@@ -1304,9 +1461,32 @@
     "fi": "Ranska",
     "en": "France"
    },
-   "linkki": "https://en.chamonix.com/brevent-altitude-2000",
+   "linkki": "https://en.chamonix.com/webcams/panocam-planpraz-altitude-2000-m",
+   "lahde": "chamonix.com",
    "lat": 45.937,
    "lon": 6.852
+  },
+  {
+   "nimi": "Grands Montets, Bochard",
+   "korkeus": 1972,
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "linkki": "https://en.chamonix.com/webcams/bochard-grands-montets-1972-m",
+   "lahde": "chamonix.com",
+   "lat": 45.9683,
+   "lon": 6.9428
+  },
+  {
+   "nimi": "Tête de Balme",
+   "korkeus": 2320,
+   "maa": {
+    "fi": "Ranska",
+    "en": "France"
+   },
+   "linkki": "https://en.chamonix.com/webcams/panocam-tete-de-balme-2320m",
+   "lahde": "chamonix.com"
   },
   {
    "nimi": {
@@ -1317,7 +1497,8 @@
     "fi": "Ranska",
     "en": "France"
    },
-   "linkki": "https://en.chamonix.com/webcams"
+   "linkki": "https://en.chamonix.com/webcams",
+   "lahde": "chamonix.com"
   },
   {
    "nimi": "Punta Helbronner, Skyway",
@@ -1327,6 +1508,8 @@
     "en": "Italy"
    },
    "linkki": "https://montblanc.panomax.com/",
+   "upotus": "https://montblanc.panomax.com/",
+   "lahde": "Skyway Monte Bianco, Panomax",
    "lat": 45.8457,
    "lon": 6.9319
   },
@@ -1337,23 +1520,43 @@
     "fi": "Sveitsi",
     "en": "Switzerland"
    },
-   "linkki": "https://www.valais.ch/en/destinations/pays-du-st-bernard/la-fouly/webcams",
+   "linkki": "https://saint-bernard.roundshot.com/lafouly",
+   "upotus": "https://saint-bernard.roundshot.com/lafouly",
+   "lahde": "Pays du St-Bernard, Roundshot",
    "lat": 45.934,
    "lon": 7.098
   },
   {
-   "nimi": {
-    "fi": "Champex, Vichères ja muut Pays du St-Bernardin kamerat",
-    "en": "Champex, Vichères and other Pays du St-Bernard webcams"
+   "nimi": "Champex, La Breya",
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
    },
-   "lyhyt": "Champex, Vichères",
+   "linkki": "https://saint-bernard.roundshot.com/champex-la-breya",
+   "upotus": "https://saint-bernard.roundshot.com/champex-la-breya",
+   "lahde": "Pays du St-Bernard, Roundshot"
+  },
+  {
+   "nimi": "Vichères–Liddes, La Vuardette",
+   "maa": {
+    "fi": "Sveitsi",
+    "en": "Switzerland"
+   },
+   "linkki": "https://lavuardette.roundshot.com/",
+   "upotus": "https://lavuardette.roundshot.com/",
+   "lahde": "Pays du St-Bernard, Roundshot"
+  },
+  {
+   "nimi": {
+    "fi": "Kaikki Pays du St-Bernardin kamerat",
+    "en": "All Pays du St-Bernard webcams"
+   },
    "maa": {
     "fi": "Sveitsi",
     "en": "Switzerland"
    },
    "linkki": "https://www.saint-bernard.ch/en/practical/webcams-13666",
-   "lat": 46.029,
-   "lon": 7.118
+   "lahde": "saint-bernard.ch"
   }
  ],
  "kentalta": {
@@ -1388,5 +1591,50 @@
    }
   ]
  },
- "kuvat": {}
+ "kuvat": {},
+ "tulkinnat": {
+  "laadittu": "2026-12-23T11:45",
+  "yhteenveto": [
+   {
+    "fi": "Tuulilaatat ovat pääongelma kaikissa kolmessa maassa. Riski on ylhäällä 3/5 Ranskassa ja Italiassa ja 2/5 Sveitsissä.",
+    "en": "Wind slabs are the main problem in all three countries. The risk higher up is 3/5 in France and Italy and 2/5 in Switzerland."
+   },
+   {
+    "fi": "Tuuli voimistuu iltaa kohti, ja sää lämpenee jouluksi: nollaraja nousee torstaina noin 2000–2700 metriin ja joulupäivänä yli 3000 metrin.",
+    "en": "The wind strengthens towards the evening, and it turns warmer for Christmas: the freezing level rises to about 2000–2700 m on Thursday and above 3000 m on Christmas Day."
+   },
+   {
+    "fi": "Merkittävää lumisadetta ei ole tullut 20.12. jälkeen. Lumensyvyys on painunut vuorokaudessa 4–8 cm kolmella vertailuasemalla.",
+    "en": "There has been no significant snowfall since 20 December. The snow depth has settled by 4–8 cm in 24 hours at the three reference stations."
+   }
+  ],
+  "lumivyoryt": [
+   {
+    "fi": "Riski on ollut ylhäällä 3/5 Ranskassa ja Italiassa joka päivä sunnuntaista lähtien. Sveitsissä se laski tiistaina kahteen. Ranskassa raja on noussut 1800 metristä 2200 metriin, ja Italiassa alarinteiden riski on laskenut kahdesta yhteen.",
+    "en": "The risk higher up has been 3/5 in France and Italy every day since Sunday. In Switzerland it dropped to two on Tuesday. In France the limit has risen from 1800 to 2200 m, and in Italy the risk on the lower slopes has dropped from two to one."
+   },
+   {
+    "fi": "Kaikki kolme bulletiinia nimeävät pääongelmaksi tuulilaatat. Mittaukset sopivat tähän: lunta tuli eniten 19.–20.12., ja sen jälkeen tuuli on puhaltanut harjanteilla ensin lounaan puolelta (Aiguille du Midi 19.–22.12.) ja keskiviikkoaamuna idän puolelta (Mont de la Saxe, Col du Grand St-Bernard). Tuulen kuljettamaa lunta on siis voinut kertyä usealle ilmansuunnalle.",
+    "en": "All three bulletins name wind slabs as the main problem. The measurements fit this: most of the snow fell on 19–20 December, and since then the wind on the ridges has blown first from the south-west (Aiguille du Midi, 19–22 December) and on Wednesday morning from the east (Mont de la Saxe, Col du Grand St-Bernard). Wind-transported snow may therefore have accumulated on several aspects."
+   },
+   {
+    "fi": "Lumen pinta on pysynyt pakkasella 15.12. jälkeen ja jäähtynyt öisin −20…−25 asteeseen. Torstaista alkaen sää lämpenee selvästi ja tuuli voimistuu. Italian bulletiini odottaa vaaran pysyvän ennallaan ja Sveitsin bulletiini sen kasvavan hieman, joten seuraavat bulletiinit kannattaa lukea tarkasti.",
+    "en": "The snow surface has stayed below freezing since 15 December and cooled to between −20 and −25 degrees at night. From Thursday it turns clearly warmer and the wind strengthens. The Italian bulletin expects the danger to persist and the Swiss bulletin expects it to rise slightly, so the next bulletins are worth reading closely."
+   }
+  ],
+  "saa": [
+   {
+    "fi": "Ranskan ja Italian ennusteiden mukaan keskiviikko on aamun sumun ja pilvien jälkeen aurinkoinen. Sveitsin ennuste antaa enintään 1 cm uutta lunta.",
+    "en": "According to the French and Italian forecasts, Wednesday turns sunny after morning fog and cloud. The Swiss forecast gives at most 1 cm of new snow."
+   },
+   {
+    "fi": "Aamulla harjanteilla mitattiin 16–35 km/h tuulta. Illaksi tuuli voimistuu: Ranskan ennuste 4000 metriin on 80 km/h, ja Italian ennusteessa 3000 metrin tuuli on illasta alkaen voimakasta ja torstaina erittäin voimakasta pohjoisen ja luoteen väliltä. Italian laaksoissa puhaltaa föhn.",
+    "en": "In the morning the ridges measured 16–35 km/h of wind. It strengthens by the evening: the French forecast for 4000 m is 80 km/h, and in the Italian forecast the wind at 3000 m is strong from the evening and very strong on Thursday from between north and north-west. A foehn blows in the Italian valleys."
+   },
+   {
+    "fi": "Lämpötila nousee. Nollaraja on keskiviikkona 1200–2000 metrissä, torstaina 2000–2700 metrissä ja joulupäivänä yli 3000 metrissä.",
+    "en": "Temperatures rise. The freezing level is at 1200–2000 m on Wednesday, 2000–2700 m on Thursday and above 3000 m on Christmas Day."
+   }
+  ]
+ }
 }
