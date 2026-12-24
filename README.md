@@ -15,7 +15,7 @@ Englanniksi: https://aku-aspila.github.io/chamonix-olosuhteet/?lang=en
 | `olosuhteet.json` | Riski, asemat, sää, lumi, webcamit ja tekstit. Yleensä muutat vain tätä. |
 | `historia.json` | Tuuli, lämpötila, lumi ja lumen pinta: 24 tuntia tunneittain ja 14 päivää päiväarvoina. Lisäksi lumen sisäiset lämpötilat ja kohta `paivittain` (uusi lumi ja taivas päivä päivältä). |
 | `index.html` | Sivun ulkoasu ja toiminta. |
-| `kartta3d.js` | 3D-tilannekuva ja sen tasot. Kun muutat tätä, kasvata numeroa `index.html`-tiedoston kohdassa `kartta3d.js?v=15`, muuten selaimet käyttävät hetken vanhaa versiota. |
+| `kartta3d.js` | 3D-tilannekuva ja sen tasot. Kun muutat tätä, kasvata numeroa `index.html`-tiedoston kohdassa `kartta3d.js?v=16`, muuten selaimet käyttävät hetken vanhaa versiota. |
 | `alueet.json` | Bulletiinialueiden rajat 3D-kuvaa varten. Ei muutu päivittäin. |
 | `asemakartta.jpg` | Vanha asemakartta. Sivu ei enää käytä sitä. |
 
@@ -39,14 +39,14 @@ Muista nämä:
 - **Asemat** ovat maittain: Ranska, Italia, Sveitsi. `lat` ja `lon` ovat paikka 3D-kuvassa. `"paa": true` näkyy asemataulukossa heti, muut napista "Näytä kaikki".
 - **Webcamit:** kamera näkyy 3D-kuvassa, kun sillä on `lat` ja `lon`. `lyhyt` on kartalla näkyvä nimi. Jos kameralla on `upotus`, se aukeaa sivun päälle ylläpitäjän omassa katselimessa. Käytä sitä vain, kun ylläpitäjä sallii upotuksen (Panomax, Roundshot). chamonix.comin kamerat pidetään linkkeinä, koska sen käyttöehdot kieltävät sivujen kehystämisen ja kuvien käytön ilman lupaa.
 - **`saa.tulevat`** on seuraavien päivien nollaraja ja sää. Jos nollarajaa ei ole annettu, kirjoita `null`.
-- **`bulletiinit`** sisältää järjestyksessä Ranskan, Italian ja Sveitsin. Päivitä jokaisen `laadittu` ja `koskee` erikseen. Italian `raja_m` on `null`, kun bulletiini rajaa riskin metsänrajaan. Jos raja on metreinä, kirjoita se molempiin: `"raja": "2300 m"`, `"raja_m": 2300`.
+- **`bulletiinit`** sisältää järjestyksessä Ranskan, Italian ja Sveitsin. Päivitä jokaisen `laadittu`, `koskee` ja voimassaolo erikseen (ks. kohta Voimassaolo). Italian `raja_m` on `null`, kun bulletiini rajaa riskin metsänrajaan. Jos raja on metreinä, kirjoita se molempiin: `"raja": "2300 m"`, `"raja_m": 2300`.
 - **`tyyppi`** (ongelmassa) valitsee EAWS:n vakiokuvakkeen: `new_snow`, `wind_slab`, `persistent_weak_layers`, `wet_snow` tai `gliding_snow`. Kuvake ladataan osoitteesta avalanches.org. **`korkeus`** piirtää vuorikuvakkeen: `ala` ja `yla` metreinä (tai `"metsänraja"`) ja `teksti` kuvan alle.
 - **`ilmansuunnat`** piirtää ruusukkeen. Jätä kohta pois, jos bulletiini ei anna ilmansuuntia.
 - **AINEVAn sivu näyttää julkaisuajan selaimesi aikavyöhykkeessä.** Muunna se Chamonix'n ajaksi.
 - **`historia`** on kunkin bulletiinin kolme edellistä päivää. Kun vaihdat päivän, siirrä eilinen `historia`-listan loppuun ja poista vanhin.
 - **`seuraava_paiva`:** jos ennusteen luku tai raja puuttuu, kirjoita `null`. Sivulla lukee silloin (puuttuu). Kun uusi bulletiini tulee, täytä `ylla`, `alla` ja `raja`.
 - **`riskin_kehitys`** ja **`yhteista`** ovat omia tiivistelmiäsi. Päivitä ne aina, kun riski muuttuu.
-- **`tarkeaa_tanaan`** on suluille ja varoituksille. Tyhjä lista on `[]`.
+- **`tarkeaa_tanaan`** on suluille ja varoituksille. Tyhjä lista on `[]`. Anna jokaiselle `alku`, `loppu` (tai `null`, jos päättymisaikaa ei tiedetä), `vahvistettu` (milloin tieto on viimeksi tarkistettu lähteestä) ja `lahde_tyyppi` (`viranomainen` tai `uutinen`). Ajat ovat muotoa `2026-12-23T08:15:00+01:00`.
 
 ## Historia: 24 tuntia ja 14 päivää
 
@@ -139,15 +139,33 @@ Sää-osassa on Windyn oma upotus (`embed.windy.com`). Se ladataan vasta, kun lu
 
 ## Tiivistelmä sivun alussa
 
-Osio "Lyhyesti" lasketaan samasta datasta kuin muu sivu, joten sitä ei päivitetä erikseen. Johdantolause on `yhteista`. Tuulikortti näyttää kolme tuulisinta asemaa yli 2400 metrissä, ja lumikortti asemat Couvercle, Mont de la Saxe ja Glacier de l'Evole.
+Osio "Lyhyesti" lasketaan samasta datasta kuin muu sivu, joten sitä ei päivitetä erikseen. Tuulikortti näyttää kolme tuulisinta asemaa yli 2400 metrissä, ja lumikortti asemat Couvercle, Mont de la Saxe ja Glacier de l'Evole. Kentät `yhteista`, `riskin_kehitys` ja `tulkinta` ovat tiedostossa, mutta sivu ei tällä hetkellä näytä niitä.
 
-## Vanhentuneet tiedot
+Lumikortissa on kolme erillistä tietoa: viimeisin lumensyvyys (`lumi.nyt`), muutos vuorokautta aiempaan (`lumi.ennen`) ja päiväarvojen erotus päivämäärillä, esimerkiksi "19.–22.12. +27 cm". Erotus lasketaan tiedoston `historia.json` sarjasta `d.hs`: sarjan viimeinen päivä ja kolme kalenteripäivää aiempi. Päivät haetaan päivämäärän mukaan (`paivat.alku`), ei taulukon lopusta. Jos jompikumpi arvo puuttuu, sivu näyttää "ei vertailuarvoa". Mikään näistä ei ole uuden lumen määrä.
 
-Sivu varoittaa lukijaa itse, kun
+## Voimassaolo
 
-- asematiedot ovat vähintään 12 tuntia vanhoja
-- uusi bulletiini on yleensä jo julkaistu (`uusi_yleensa_klo`: Ranska 16.30, Sveitsi 17.15, Italia 17.30)
-- bulletiinin päivä on ohi.
+Sivu päättelee tiedotteen tilan lähteen omasta voimassaoloajasta, ei kalenteripäivästä. Kirjoita jokaiselle tiedotteelle:
+
+- **`julkaistu`**: lähteen julkaisuhetki.
+- **`voimassa`**: `alku` ja `loppu`. Koneluettavassa tiedotteessa ne ovat kohdassa `validTime` (`startTime`, `endTime`).
+- **`seuraava_julkaisu`**: lähteen ilmoittama seuraava päivitys (`nextUpdate`) tai `null`.
+- **`uusi_yleensa_klo`** on vain arvio seuraavasta julkaisusta. Se ei vaikuta tilaan.
+- **`puuttuu`**: `true`, jos tiedotetta ei saatu. Sivu näyttää silloin "tiedotetta ei saatu" ja linkin lähteeseen.
+
+Ajat kirjoitetaan aikavyöhykkeen kanssa, esimerkiksi `2026-12-23T18:00:00+01:00`. Lähteen ajat ovat UTC-aikaa, joten lisää talvella tunti ja kesällä kaksi ja kirjoita vastaava loppuosa (`+01:00` tai `+02:00`). Sivu näyttää ajat aina Chamonix'n aikana lukijan omasta aikavyöhykkeestä riippumatta.
+
+Tilat ovat **tulee voimaan**, **voimassa**, **päättynyt**, **tiedotetta ei saatu** ja **voimassaoloa ei ole vahvistettu**. Viimeinen tulee, jos `voimassa` puuttuu: sivu ei arvaa voimassaoloa. Sama tila ohjaa tiivistelmää, tiedotekorttia, kehitystaulukkoa, riskikarttaa, leikkauskuvaa, yläreunan varoitusta ja AI-tulkintaa:
+
+- Päättynyttä tiedotetta ei näytetä nykyhetken lukuna. Tiivistelmässä lukee "päättynyt klo 17" ja linkki uusimpaan, kortissa luvut ovat harmaat ja kartalla alue on väritön.
+- Tila päivittyy itsestään voimassaolon rajalla, vaikka sivu olisi auki eikä verkkoyhteyttä olisi.
+- Sivu hakee aineiston uudelleen kymmenen minuutin välein ja aina, kun lukija palaa välilehdelle. Jos haku epäonnistuu, vanha aineisto jää näkyviin ja yläreunassa kerrotaan viimeisin onnistunut haku.
+
+**Ilmoitukset (`tarkeaa_tanaan`):** tuleva ilmoitus näkyy merkinnällä "Tulossa", päättynyt ei näy lainkaan. Jos `loppu` on `null`, ilmoitus näkyy voimassa olevana vain sen päivän, jona se on viimeksi vahvistettu (`vahvistettu`). Sen jälkeen sivu kertoo, ettei nykytilaa ole vahvistettu, eikä väitä tietä avatuksi tai suljetuksi.
+
+**AI-tulkinta:** `tulkinnat.perustuu` kertoo, minkä tiedotteiden pohjalta tulkinta on kirjoitettu (maan tunnus ja tiedotteen `laadittu`). Kun tiedote vaihtuu tai kaikki tiedotteet ovat päättyneet, tulkinta siirtyy avattavaksi otsikolla "Aiempi tulkinta". Päivitä `perustuu` aina, kun kirjoitat tulkinnan uudelleen.
+
+Sivu varoittaa lisäksi, kun asematiedot ovat vähintään 12 tuntia vanhoja.
 
 ## Koneluettavat bulletiinit
 

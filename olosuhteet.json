@@ -12,7 +12,11 @@
     "en": "The road between La Palud and Planpincieux is closed to cars and pedestrians from 08:15 until the preventive avalanche release (PIDAV) is finished. The release zones are Marbrée, Rochefort and Praz de Moulin."
    },
    "lahde": "AostaSera",
-   "linkki": "https://aostasera.it/notizie/montagna/domani-mattina-chiude-la-val-ferret-per-il-piano-di-distacco-artificiale-delle-valanghe/"
+   "linkki": "https://aostasera.it/notizie/montagna/domani-mattina-chiude-la-val-ferret-per-il-piano-di-distacco-artificiale-delle-valanghe/",
+   "alku": "2026-12-23T08:15:00+01:00",
+   "loppu": null,
+   "vahvistettu": "2026-12-23T09:37:00+01:00",
+   "lahde_tyyppi": "uutinen"
   }
  ],
  "yhteista": {
@@ -41,6 +45,12 @@
    "linkki": "https://skitour.fr/neige/bera_03.pdf",
    "laadittu": "2026-12-22T16:00",
    "koskee": "2026-12-23",
+   "julkaistu": "2026-12-22T16:00:00+01:00",
+   "voimassa": {
+    "alku": "2026-12-22T16:00:00+01:00",
+    "loppu": "2026-12-23T18:00:00+01:00"
+   },
+   "seuraava_julkaisu": null,
    "uusi_yleensa_klo": "16:30",
    "historia": [
     {
@@ -163,7 +173,8 @@
      "en": "Dry and sunny. It starts to warm up, and the north-easterly Bise wind strengthens. New wind slabs high up and near ridges."
     }
    },
-   "tunnus": "FR"
+   "tunnus": "FR",
+   "ongelmat_tulkittu": true
   },
   {
    "maa": {
@@ -178,6 +189,12 @@
    "linkki": "https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&lang=it",
    "laadittu": "2026-12-22T17:00",
    "koskee": "2026-12-23",
+   "julkaistu": "2026-12-22T17:00:00+01:00",
+   "voimassa": {
+    "alku": "2026-12-23T00:00:00+01:00",
+    "loppu": "2026-12-24T00:00:00+01:00"
+   },
+   "seuraava_julkaisu": null,
    "uusi_yleensa_klo": "17:30",
    "historia": [
     {
@@ -275,6 +292,12 @@
    "linkki": "https://whiterisk.ch/en/conditions",
    "laadittu": "2026-12-23T08:00",
    "koskee": "2026-12-23",
+   "julkaistu": "2026-12-23T08:00:00+01:00",
+   "voimassa": {
+    "alku": "2026-12-23T08:00:00+01:00",
+    "loppu": "2026-12-23T17:00:00+01:00"
+   },
+   "seuraava_julkaisu": "2026-12-23T17:00:00+01:00",
    "uusi_yleensa_klo": "17:15",
    "historia": [
     {
@@ -1662,8 +1685,46 @@
    }
   ],
   "laadittu_osat": {
-   "lumivyoryt": "2026-12-23T12:15"
-  }
+   "lumivyoryt": "2026-12-23T12:15",
+   "etusivu": "2026-12-23T14:50"
+  },
+  "perustuu": {
+   "FR": "2026-12-22T16:00",
+   "IT": "2026-12-22T17:00",
+   "CH": "2026-12-23T08:00"
+  },
+  "etusivu": [
+   {
+    "otsikko": {
+     "fi": "Muuttui",
+     "en": "Changed"
+    },
+    "teksti": {
+     "fi": "Ranskassa raja nousi 1800 → 2200 m, luokat ennallaan. Sveitsissä vaara laski tiistaina 3 → 2.",
+     "en": "In France the limit rose 1800 → 2200 m with unchanged levels. In Switzerland the danger fell 3 → 2 on Tuesday."
+    }
+   },
+   {
+    "otsikko": {
+     "fi": "Ennuste",
+     "en": "Forecast"
+    },
+    "teksti": {
+     "fi": "Tuuli voimistuu illaksi (4000 m: 80 km/h). Torstaiksi ennustetaan Ranskaan ylös luokkaa 3 ja Sveitsiin lievää nousua.",
+     "en": "Wind strengthens by evening (4000 m: 80 km/h). Thursday: level 3 expected high up in France, a slight rise in Switzerland."
+    }
+   },
+   {
+    "otsikko": {
+     "fi": "Epävarmaa",
+     "en": "Uncertain"
+    },
+    "teksti": {
+     "fi": "Torstain korkeusrajoja ei ole annettu. Ranskan ongelmat ja korkeudet on luettu tiedotteen tekstistä.",
+     "en": "No elevation limits are given for Thursday. The French problems and elevations were read from the bulletin text."
+    }
+   }
+  ]
  },
  "lumipeite": {
   "paivitetty": "2026-12-23T11:30",

@@ -68,7 +68,7 @@ function riskiruutu(p){
       var yw=(yy*N+j+0.5)/S,lat=Math.atan(Math.sinh(Math.PI*(1-2*yw))),res=40075016.686*Math.cos(lat)/maailma;
       for(var i=0;i<N;i++){
         var k4=(j*N+i)*4,maa=a[k4]>127?0:a[k4+1]>127?1:a[k4+2]>127?2:-1; if(maa<0) continue;
-        var b=tila.bulletiinit[TUNNUKSET[maa]]; if(!b) continue;
+        var b=tila.bulletiinit[TUNNUKSET[maa]]; if(!b||b.eiVoimassa) continue;
         var kork=0,ydin=0;
         for(var dj=0;dj<s;dj++) for(var di=0;di<s;di++){
           var u=i*s+di,v=j*s+dj; kork+=E[v*n+u];
@@ -129,6 +129,9 @@ function luo(kehys,o){
     tila.bulletiinit={};
     o.data.bulletiinit.forEach(function(b){
       if(paiva===null){
+        /* Päättynyttä, tulevaa tai puuttuvaa tiedotetta ei piirretä nykyhetken värinä */
+        var tl=o.tila?o.tila(b):null;
+        if(tl&&tl.tila!=="voimassa"&&tl.tila!=="tuntematon"){ tila.bulletiinit[b.tunnus]={maa:b.maa,eiVoimassa:o.tilateksti?o.tilateksti(b):"–"}; return }
         var s=null; (b.ongelmat||[]).forEach(function(p){ if(p.ilmansuunnat){ s=s||[0,0,0,0,0,0,0,0]; p.ilmansuunnat.forEach(function(q){var i=KAHDEKSAN.indexOf(q); if(i>=0) s[i]=1}) } });
         tila.bulletiinit[b.tunnus]={maa:b.maa,raja:b.raja,raja_m:b.raja_m,riski_ylla:b.riski_ylla,riski_alla:b.riski_alla,suunnat:s||[1,1,1,1,1,1,1,1]}; return;
       }
@@ -155,6 +158,7 @@ function luo(kehys,o){
     function t(a){var i=JARJESTYS.indexOf(a.id);return i<0?a.korkeus/100:100-i}
     if(taso==="riski") [["FR",[6.845,45.955]],["IT",[7.03,45.835]],["CH",[7.10,45.985]]].forEach(function(x){
       var b=tila.bulletiinit[x[0]]; if(!b) return;
+      if(b.eiVoimassa){ lisaa(el("div","k3-lappu k3-maa k3-ei",[el("div","k3-teksti",[el("strong","",b.maa),el("span","",b.eiVoimassa)])]),x[1],{anchor:"center"},200); return }
       var kuvat=[o.vuori(b.riski_ylla,b.riski_alla)]; if(b.suunnat&&o.ruusu) kuvat.push(o.ruusu(KAHDEKSAN.filter(function(_,i){return b.suunnat[i]})));
       var e=el("div","k3-lappu k3-maa",[el("div","k3-teksti",[el("div","k3-kuvat",kuvat),el("strong","",b.maa),el("span","",b.raja)])]);
       lisaa(e,x[1],{anchor:"center"},200);
