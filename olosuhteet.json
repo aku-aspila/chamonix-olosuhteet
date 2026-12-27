@@ -1,17 +1,17 @@
 {
- "asemat_paivitetty": "2026-12-27T18:02",
+ "asemat_paivitetty": "2026-12-27T19:59",
  "paivitysajat": {
-  "lyhyesti": "2026-12-27T18:10",
+  "lyhyesti": "2026-12-27T20:02",
   "bulletiinit": "2026-12-27T17:00",
-  "tilannekuva": "2026-12-27T18:02",
+  "tilannekuva": "2026-12-27T19:59",
   "saa": "2026-12-27T17:00",
   "lumi": "2026-12-27",
   "kentalta": "2026-12-26",
-  "asemat": "2026-12-27T18:02",
-  "historia": "2026-12-27T18:03",
-  "paivittain": "2026-12-27T18:03",
-  "lumipeite": "2026-12-27T17:30",
-  "havainnot": "2026-12-27T18:01",
+  "asemat": "2026-12-27T19:59",
+  "historia": "2026-12-27T19:59",
+  "paivittain": "2026-12-27T19:59",
+  "lumipeite": "2026-12-27T19:30",
+  "havainnot": "2026-12-27T19:57",
   "webcamit": null,
   "windy": null
  },
@@ -404,16 +404,16 @@
    "lahde": "Météo60",
    "linkki": "https://www.meteo60.fr/stations-releves/station-jour?station_id=--74056006&date=26%2F12%2F2026",
    "nyt": {
-    "klo": "17.54",
-    "lampo": -15.0,
-    "suunta": "W",
-    "asteet": 280,
+    "klo": "19.48",
+    "lampo": -15.8,
+    "suunta": "NNW",
+    "asteet": 330,
     "tuuli": 39,
-    "puuska": 48
+    "puuska": 59
    },
    "vrk": {
-    "min": -15.2,
-    "max": -2.6,
+    "min": -15.8,
+    "max": -3.7,
     "suunta": null,
     "tuuli": null,
     "puuska": null,
@@ -440,16 +440,16 @@
     "en": "France"
    },
    "nyt": {
-    "klo": "17",
-    "lampo": -8.0,
+    "klo": "19",
+    "lampo": -7.6,
     "suunta": "S",
     "asteet": 170,
-    "tuuli": 25,
-    "puuska": 51
+    "tuuli": 11,
+    "puuska": 48
    },
    "vrk": {
     "min": -8.4,
-    "max": 5.6,
+    "max": 4.5,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -541,16 +541,15 @@
     "en": "France"
    },
    "nyt": {
-    "klo": "17.54",
-    "lampo": -1.2,
-    "suunta": "NNE",
-    "asteet": 30,
-    "tuuli": 4,
-    "puuska": 6
+    "klo": "19.48",
+    "lampo": -0.7,
+    "suunta": null,
+    "tuuli": 0,
+    "puuska": 2
    },
    "vrk": {
     "min": -1.4,
-    "max": 7.5,
+    "max": 6.9,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -574,14 +573,14 @@
     "en": "France"
    },
    "nyt": {
-    "klo": "17.54",
-    "lampo": 1.2,
+    "klo": "19.48",
+    "lampo": 0.5,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "vrk": {
-    "min": 0.8,
+    "min": 0.5,
     "max": 8.6,
     "suunta": null,
     "tuuli": null,
@@ -603,11 +602,11 @@
    "lahde": "Météo60",
    "linkki": "https://www.meteo60.fr/stations-releves/station-jour?station_id=-07469-74056001&date=26%2F12%2F2026",
    "nyt": {
-    "klo": "17.54",
-    "lampo": 1.4,
+    "klo": "19.48",
+    "lampo": 1.3,
     "suunta": null,
     "tuuli": 0,
-    "puuska": 2
+    "puuska": 4
    },
    "vrk": {
     "min": -2.1,
@@ -636,11 +635,11 @@
    "lahde": "Skyway Monte Bianco",
    "linkki": "https://www.montebianco.com/it/webcam-e-meteo",
    "nyt": {
-    "klo": "18",
-    "lampo": -12.7,
-    "suunta": "NE",
-    "asteet": 42,
-    "tuuli": 22
+    "klo": "19.58",
+    "lampo": -13.0,
+    "suunta": "N",
+    "asteet": 360,
+    "tuuli": 27
    },
    "vrk": null,
    "lat": 45.8457,
@@ -660,21 +659,21 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.02",
-    "lampo": -8.8,
+    "klo": "19.59",
+    "lampo": -9.1,
     "suunta": null,
     "tuuli": null
    },
    "vrk": {
-    "min": -8.8,
-    "max": 4.6,
+    "min": -9.2,
+    "max": 4.1,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 120,
-    "nyt": 122
+    "ennen": 119,
+    "nyt": 117
    }
   },
   {
@@ -690,15 +689,15 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.02",
-    "lampo": -6.7,
+    "klo": "19.59",
+    "lampo": -6.8,
     "suunta": "NNW",
-    "asteet": 343,
-    "tuuli": 82
+    "asteet": 342,
+    "tuuli": 73
    },
    "vrk": {
     "min": -8.0,
-    "max": 7.0,
+    "max": 6.9,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -717,22 +716,22 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.02",
-    "lampo": -6.3,
-    "suunta": "SSW",
-    "asteet": 199,
+    "klo": "19.59",
+    "lampo": -6.4,
+    "suunta": "SW",
+    "asteet": 223,
     "tuuli": 23
    },
    "vrk": {
     "min": -7.1,
-    "max": 7.1,
+    "max": 6.4,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 57,
-    "nyt": 59
+    "ennen": 56,
+    "nyt": 58
    }
   },
   {
@@ -748,11 +747,11 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.02",
-    "lampo": -5.4,
-    "suunta": "NW",
-    "asteet": 314,
-    "tuuli": 5
+    "klo": "19.59",
+    "lampo": -4.6,
+    "suunta": "NNW",
+    "asteet": 332,
+    "tuuli": 7
    },
    "vrk": {
     "min": -6.3,
@@ -762,8 +761,8 @@
     "puuska": null
    },
    "lumi": {
-    "ennen": 98,
-    "nyt": 103
+    "ennen": 97,
+    "nyt": 105
    },
    "paa": true
   },
@@ -780,11 +779,11 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.02",
-    "lampo": -3.2,
-    "suunta": "NE",
-    "asteet": 41,
-    "tuuli": 18
+    "klo": "19.59",
+    "lampo": -2.8,
+    "suunta": "ENE",
+    "asteet": 72,
+    "tuuli": 9
    },
    "vrk": {
     "min": -4.4,
@@ -811,14 +810,14 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.02",
-    "lampo": -4.1,
+    "klo": "19.59",
+    "lampo": -4.2,
     "suunta": null,
     "tuuli": null
    },
    "vrk": {
-    "min": -4.1,
-    "max": 9.1,
+    "min": -4.4,
+    "max": 8.7,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -835,21 +834,21 @@
    "lahde": "Centro Funzionale",
    "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1200",
    "nyt": {
-    "klo": "18.02",
-    "lampo": -2.5,
+    "klo": "19.59",
+    "lampo": -3.4,
     "suunta": "ESE",
-    "asteet": 111,
-    "tuuli": 10
+    "asteet": 112,
+    "tuuli": 9
    },
    "vrk": {
     "min": -3.4,
-    "max": 9.2,
+    "max": 9.0,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 75,
+    "ennen": 74,
     "nyt": 76
    },
    "lat": 45.817,
@@ -869,14 +868,14 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.02",
-    "lampo": -3.6,
+    "klo": "19.58",
+    "lampo": -3.8,
     "suunta": null,
     "tuuli": null
    },
    "vrk": {
     "min": -4.3,
-    "max": 8.4,
+    "max": 7.7,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -893,14 +892,14 @@
    "lahde": "Centro Funzionale",
    "linkki": "https://presidi2.regione.vda.it/str_dataview_station/3110",
    "nyt": {
-    "klo": "18.02",
-    "lampo": 3.7,
+    "klo": "19.59",
+    "lampo": 2.6,
     "suunta": "NNW",
-    "asteet": 336,
-    "tuuli": 4
+    "asteet": 338,
+    "tuuli": 2
    },
    "vrk": {
-    "min": 3.0,
+    "min": 2.6,
     "max": 6.4,
     "suunta": null,
     "tuuli": null,
@@ -927,16 +926,16 @@
    "lat": 45.9915,
    "lon": 7.056,
    "nyt": {
-    "klo": "17.30",
-    "lampo": -12.7,
-    "suunta": "WNW",
-    "asteet": 301,
-    "tuuli": 24,
-    "puuska": 43
+    "klo": "19.30",
+    "lampo": -13.0,
+    "suunta": "W",
+    "asteet": 281,
+    "tuuli": 20,
+    "puuska": 31
    },
    "vrk": {
     "min": -14.0,
-    "max": 1.4,
+    "max": 0.6,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -956,16 +955,16 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "17.30",
-    "lampo": -11.0,
-    "suunta": "N",
-    "asteet": 350,
-    "tuuli": 13,
-    "puuska": 36
+    "klo": "19.30",
+    "lampo": -10.7,
+    "suunta": "NNE",
+    "asteet": 32,
+    "tuuli": 25,
+    "puuska": 46
    },
    "vrk": {
     "min": -12.4,
-    "max": 2.9,
+    "max": 2.6,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -984,23 +983,23 @@
    "lat": 45.9718,
    "lon": 7.0672,
    "nyt": {
-    "klo": "17.30",
+    "klo": "19.30",
     "lampo": -7.2,
-    "suunta": "WSW",
-    "asteet": 252,
-    "tuuli": 15,
-    "puuska": 40
+    "suunta": "WNW",
+    "asteet": 302,
+    "tuuli": 10,
+    "puuska": 35
    },
    "vrk": {
     "min": -7.9,
-    "max": 5.6,
+    "max": 4.9,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
     "ennen": 146,
-    "nyt": 153
+    "nyt": 146
    },
    "paa": true
   },
@@ -1017,16 +1016,16 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "17.30",
-    "lampo": -8.0,
-    "suunta": "E",
-    "asteet": 83,
-    "tuuli": 1,
-    "puuska": 11
+    "klo": "19.30",
+    "lampo": -7.7,
+    "suunta": null,
+    "asteet": 171,
+    "tuuli": 0,
+    "puuska": 7
    },
    "vrk": {
     "min": -8.2,
-    "max": 5.7,
+    "max": 5.5,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -1045,16 +1044,16 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "17.30",
+    "klo": "19.30",
     "lampo": -7.3,
-    "suunta": "NE",
-    "asteet": 43,
-    "tuuli": 12,
+    "suunta": "N",
+    "asteet": 11,
+    "tuuli": 11,
     "puuska": 27
    },
    "vrk": {
     "min": -8.5,
-    "max": 6.5,
+    "max": 6.1,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -1077,12 +1076,12 @@
    "lat": 45.869,
    "lon": 7.1707,
    "nyt": {
-    "klo": "17.50",
-    "lampo": -6.7,
+    "klo": "19.40",
+    "lampo": -6.4,
     "suunta": "E",
     "asteet": 95,
-    "tuuli": 54,
-    "puuska": 66
+    "tuuli": 53,
+    "puuska": 70
    },
    "vrk": null,
    "paa": true
@@ -1100,23 +1099,23 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "17.30",
-    "lampo": -4.2,
-    "suunta": "SW",
-    "asteet": 216,
-    "tuuli": 7,
-    "puuska": 22
+    "klo": "19.30",
+    "lampo": -4.9,
+    "suunta": "WSW",
+    "asteet": 253,
+    "tuuli": 1,
+    "puuska": 9
    },
    "vrk": {
     "min": -5.6,
-    "max": 8.1,
+    "max": 7.8,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 163,
-    "nyt": 167
+    "ennen": 162,
+    "nyt": 168
    }
   },
   {
@@ -1705,7 +1704,7 @@
  },
  "kuvat": {},
  "tulkinnat": {
-  "laadittu": "2026-12-27T18:10",
+  "laadittu": "2026-12-27T20:02",
   "perustuu": {
    "FR": "2026-12-27T16:00",
    "IT": "2026-12-27T17:00",
@@ -1717,8 +1716,8 @@
     "en": "On Monday the danger is 2/5 high up in all three bulletins, with 1/5 below in France and Italy. Wind slabs high up and glide avalanches lower down are the main problems."
    },
    {
-    "fi": "Korkealla on kylmää ja tuulista: Midillä illalla −15,0 astetta, länsituuli 39 km/h, puuskat 48 km/h, Helbronnerilla −12,7 astetta. Maanantaina on enimmäkseen poutaa ja nollaraja nousee Ranskassa illalla noin 2500 metriin.",
-    "en": "It is cold and windy high up: −15.0 degrees at the Midi in the evening, westerly wind 39 km/h gusting 48 km/h, and −12.7 degrees at Helbronner. Monday is mostly dry and the freezing level in France rises to about 2500 m by the evening."
+    "fi": "Korkealla on kylmää ja tuulista: Midillä illalla −15,8 astetta, luoteistuuli 39 km/h, puuskat 59 km/h, Helbronnerilla −13,0 astetta. Maanantaina on enimmäkseen poutaa ja nollaraja nousee Ranskassa illalla noin 2500 metriin.",
+    "en": "It is cold and windy high up: −15.8 degrees at the Midi in the evening, north-westerly wind 39 km/h gusting 59 km/h, and −13.0 degrees at Helbronner. Monday is mostly dry and the freezing level in France rises to about 2500 m by the evening."
    },
    {
     "fi": "Fil infossa ei ole uusia merkintöjä sunnuntailta; uusin on lauantain havainto liukuhalkeamista ja pohjalaatoista laaksossa. Midi-harjanteen uusin tieto on 23.12.: harjannetta ei ollut vielä varusteltu.",
@@ -1745,8 +1744,8 @@
     "en": "On Monday in France there is cloud at various levels with clear spells, especially in the afternoon. The freezing level is between 2000 and 2500 m, highest in the evening."
    },
    {
-    "fi": "Tuuli heikkenee hieman korkealla: BERA ennustaa 4000 metrissä 90 km/h yöllä ja aamulla, 60 km/h illalla. Sunnuntai-iltana mitattiin Midillä lännestä 39 km/h, puuskat 48 km/h; laaksossa Les Praz'ssa oli +1,4 astetta ja lähes tyyntä.",
-    "en": "The wind eases a little high up: the French bulletin forecasts 90 km/h at 4000 m overnight and in the morning, 60 km/h in the evening. On Sunday evening the Midi measured a westerly 39 km/h gusting 48 km/h; in the valley Les Praz measured +1.4 degrees and it was almost calm."
+    "fi": "Tuuli heikkenee hieman korkealla: BERA ennustaa 4000 metrissä 90 km/h yöllä ja aamulla, 60 km/h illalla. Sunnuntai-iltana mitattiin Midillä luoteesta 39 km/h, puuskat 59 km/h; laaksossa Les Praz'ssa oli +1,3 astetta ja tyyntä.",
+    "en": "The wind eases a little high up: the French bulletin forecasts 90 km/h at 4000 m overnight and in the morning, 60 km/h in the evening. On Sunday evening the Midi measured a north-westerly 39 km/h gusting 59 km/h; in the valley Les Praz measured +1.3 degrees and it was calm."
    },
    {
     "fi": "Tiistaista alkaen on aurinkoista ja aamuisin kylmää, keskiviikosta sää heikkenee ja nollaraja laskee.",
@@ -1755,12 +1754,12 @@
   ]
  },
  "lumipeite": {
-  "paivitetty": "2026-12-27T17:30",
+  "paivitetty": "2026-12-27T19:30",
   "raja": 10,
   "asemat": [
    {
     "id": "fnh2",
-    "hs": 167,
+    "hs": 168,
     "hs_luotettava": true,
     "anturit": [
      {
@@ -1785,14 +1784,14 @@
      }
     ],
     "pinta": {
-     "t": -5.6,
-     "min24": -8.9,
+     "t": -6.0,
+     "min24": -8.2,
      "max24": -3.5
     },
     "ilma": {
-     "t": -4.2,
+     "t": -4.9,
      "min24": -5.6,
-     "max24": 8.1
+     "max24": 7.8
     },
     "kerrokset": [
      {
@@ -1813,8 +1812,8 @@
      {
       "ala": 100,
       "yla": "pinta",
-      "g": 2.7,
-      "g_yo": 7.6
+      "g": 3.2,
+      "g_yo": 6.5
      }
     ]
    },
@@ -1840,19 +1839,19 @@
      },
      {
       "cm": 100,
-      "t": -7.4,
+      "t": -7.5,
       "lumessa": false
      }
     ],
     "pinta": {
-     "t": -7.6,
+     "t": -7.5,
      "min24": -12.1,
      "max24": -5.6
     },
     "ilma": {
      "t": -7.3,
      "min24": -8.5,
-     "max24": 6.5
+     "max24": 6.1
     },
     "kerrokset": [
      {
@@ -1936,7 +1935,7 @@
   ]
  },
  "havainnot": {
-  "paivitetty": "2026-12-27T18:01",
+  "paivitetty": "2026-12-27T19:57",
   "jakso": [
    "2026-12-20",
    "2026-12-27"
