@@ -1,5 +1,20 @@
 {
  "asemat_paivitetty": "2026-12-27T08:05",
+ "paivitysajat": {
+  "lyhyesti": "2026-12-27T08:15",
+  "bulletiinit": "2026-12-26T17:00",
+  "tilannekuva": "2026-12-27T08:05",
+  "saa": "2026-12-26T17:00",
+  "lumi": "2026-12-26",
+  "kentalta": "2026-12-26",
+  "asemat": "2026-12-27T08:05",
+  "historia": "2026-12-27T08:15",
+  "paivittain": "2026-12-27T08:15",
+  "lumipeite": "2026-12-27T07:30",
+  "havainnot": "2026-12-27T08:15",
+  "webcamit": null,
+  "windy": null
+ },
  "tarkeaa_tanaan": [],
  "yhteista": {
   "fi": "Sunnuntaina riski on 2/5 korkealla kaikissa kolmessa bulletiinissa: Ranskassa yli 2000 m (alla 1/5), Italiassa yli 2300 m (alla 1/5) ja Sveitsissä yli 2000 m. Pääongelmat ovat tuulilaatat korkealla ja liukulumivyöryt alempana. Kylmenee voimakkaasti, aamulla sataa hieman lunta ja tuuli voimistuu korkealla.",

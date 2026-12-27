@@ -29,6 +29,7 @@ Englanniksi: https://aku-aspila.github.io/chamonix-olosuhteet/?lang=en
 Muista nämä:
 
 - **`asemat_paivitetty`** on mittausten kellonaika, ei tallennushetki.
+- **`paivitysajat`** kertoo jokaisen osion päivitysajan, ja sivu näyttää sen osion otsikon alla ("Päivitetty 27.12. klo 8.05"). Avaimet: `lyhyesti`, `bulletiinit`, `tilannekuva`, `saa`, `lumi`, `kentalta`, `asemat`, `historia`, `paivittain`, `lumipeite`, `havainnot`, `webcamit`, `windy`. Päivitä aika **vain niille osioille, joiden data oikeasti haettiin tai päivitettiin tässä päivityksessä**. Jos osiota ei päivitetty, jätä sen vanha aika ennalleen, älä siirrä sitä eteenpäin. Aika on Chamonix'n aikaa muodossa `2026-12-27T08:05`; pelkkä päivämäärä `2026-12-26` käy, kun kellonaikaa ei tiedetä. Jos aikaa ei tiedetä lainkaan, arvo on `null` ja sivulla lukee "Päivitysaikaa ei tiedossa". Älä keksi tarkkaa aikaa: käytä lähteen omaa aikaa (esimerkiksi bulletiinin `laadittu`, `asemat_paivitetty`, `lumipeite.paivitetty`, `havainnot.paivitetty`) tai hetkeä, jolloin osion data haettiin.
 - **Sääennusteessa on neljä arvoa:** yö, aamu, iltapäivä ja ilta. Kopioi ne bulletiinin taulukosta samassa järjestyksessä.
 - **Tuulen suunta** on se, mistä tuulee (`NW` = luoteesta). Sivu kääntää nuolen itse. Tyynellä `suunta` on `null` ja `tuuli` on `0`.
 - **Centro Funzionalen luvut:** kellonajat ovat UTC-aikaa (talvella lisää tunti) ja tuuli on m/s (kerro 3,6:lla).
