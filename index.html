@@ -390,7 +390,6 @@ main{max-width:1160px;padding-top:10px}
 .nakyvyys b{color:#fbb315}
 .meteoblue{margin:10px 0 0}.meteoblue iframe{display:block;border:0;overflow:hidden;background:#16406b;color-scheme:light;border-radius:6px}
 .meteoblue p{margin:4px 0}.meteoblue h3{margin:10px 0 6px;font-size:1rem}
-.meteoblue iframe.mb-paiva{width:100%;height:calc(270px + min(100vw - 32px,1128px)/7)}
 .mb-vieri{overflow-x:auto}.meteoblue iframe.mb-tunti{width:100%;min-width:700px;height:calc(max(700px,min(100vw - 32px,1128px))*.54);background:#222}
 .mb-haku{display:block;width:100%;max-width:360px;min-height:44px;margin:8px 0;padding:0 12px;border:1px solid var(--viiva);border-radius:8px;background:var(--pinta);color:var(--teksti);font:inherit;font-size:16px}
 .mb-napit{display:flex;flex-wrap:wrap;gap:8px}
@@ -1463,28 +1462,25 @@ function kokoKehitys(d){
 /* Meteobluen omat upotuswidgetit. Jokaisella kohteella on Meteobluen sivulla luotu oma koodi (embed_key ja sig),
    joten uusi kohde lisätään luomalla sille koodit ja lisäämällä rivi tähän. */
 var MB_KOHTEET=[
-  {"n": "Aiguille du Midi", "m": 3842, "s": "aiguille-du-midi_france_2993964", "d": ["7e56d912b3be1164", "d740069f723e33b4c9381fde5ca52d32a2dc5aac99205e4d4c2049d713072d51"], "t": ["585c3bb490bfb26f", "38100c63e0da3cef922c620ce8420d0ab2589a9f16e4cc4c0ec7d4a8cc5ffcde"]},
-  {"n": "Grands Montets", "m": 3295, "s": "aiguille-des-grands-montets_france_3014961", "d": ["88e27bdb380f52d1", "65d5e35d8317d330b770423caae2b31d8c9868d56b672e4f2158fb952e061689"], "t": ["2696e25e953e93c0", "39e26c5c3037b609ac651551861a3b1dd0d17e50b0417c34eb010e44a467cebf"]},
-  {"n": "Chamonix", "m": 1060, "s": "chamonix_france_3027301", "d": ["243fe6ca82e63731", "ea099c60129754b854f8baef46834831914204fec22d475b6f8ef60670f7eea1"], "t": ["1583e6291c49a188", "3744c7546cbd1384e128abe1d20d967d7c85966b95ac3a4a42957b6b4b3162f5"]},
-  {"n": "Courmayeur", "m": 1224, "s": "courmayeur_italy_3177872", "d": ["c6e6e5e1b83ee4ba", "69c603ff006a2c344e1109500a37da566279d6d3c1b4636a1c079e27d2284870"], "t": ["cc75d00c6a900a2b", "6fb7bfb8a5998456d75123d8df61dd67352ca08960cfb40a5fa928951045772c"]}
+  {"n": "Aiguille du Midi", "m": 3842, "s": "aiguille-du-midi_france_2993964", "t": ["585c3bb490bfb26f", "38100c63e0da3cef922c620ce8420d0ab2589a9f16e4cc4c0ec7d4a8cc5ffcde"]},
+  {"n": "Grands Montets", "m": 3295, "s": "aiguille-des-grands-montets_france_3014961", "t": ["2696e25e953e93c0", "39e26c5c3037b609ac651551861a3b1dd0d17e50b0417c34eb010e44a467cebf"]},
+  {"n": "Chamonix", "m": 1060, "s": "chamonix_france_3027301", "t": ["1583e6291c49a188", "3744c7546cbd1384e128abe1d20d967d7c85966b95ac3a4a42957b6b4b3162f5"]},
+  {"n": "Courmayeur", "m": 1224, "s": "courmayeur_italy_3177872", "t": ["cc75d00c6a900a2b", "6fb7bfb8a5998456d75123d8df61dd67352ca08960cfb40a5fa928951045772c"]}
 ];
 var METEOBLUE={kohde:0};
-function mbOsoite(k,tunti){
-  var avain=tunti?k.t:k.d;
-  return (tunti?"https://www.meteoblue.com/en/weather/widget/meteogram/{s}?geoloc=fixed&temperature_units=CELSIUS&windspeed_units=KILOMETER_PER_HOUR&precipitation_units=MILLIMETER&forecast_days=3&layout=dark&autowidth=auto&user_key=36aea781150560bf&embed_key={e}&sig={g}":"https://www.meteoblue.com/en/weather/widget/daily/{s}?geoloc=fixed&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&precipunit=MILLIMETER&days=7&coloured=coloured&pictoicon=1&maxtemperature=1&mintemperature=1&windspeed=1&windgust=1&winddirection=1&uv=0&humidity=0&precipitation=1&precipitationprobability=1&spot=0&pressure=0&layout=dark&user_key=36aea781150560bf&embed_key={e}&sig={g}").replace("{s}",k.s).replace("{e}",avain[0]).replace("{g}",avain[1]);
+function mbOsoite(k){
+  return "https://www.meteoblue.com/en/weather/widget/meteogram/{s}?geoloc=fixed&temperature_units=CELSIUS&windspeed_units=KILOMETER_PER_HOUR&precipitation_units=MILLIMETER&forecast_days=3&layout=dark&autowidth=auto&user_key=36aea781150560bf&embed_key={e}&sig={g}".replace("{s}",k.s).replace("{e}",k.t[0]).replace("{g}",k.t[1]);
 }
 function meteoblue(){
   var haku=el("input",{type:"search",class:"mb-haku",placeholder:K("Hae kohdetta","Search for a place"),"aria-label":K("Hae kohdetta","Search for a place"),autocomplete:"off"});
   var napit=el("div",{class:"mb-napit"}),ei=el("p",{class:"himmea",role:"status"}),kehys=el("div");
-  function kehysIframe(k,tunti){
-    return el("iframe",{class:tunti?"mb-tunti":"mb-paiva",src:mbOsoite(k,tunti),title:K("Meteobluen ennuste, ","meteoblue forecast, ")+k.n+(tunti?K(", tunneittain",", hourly"):K(", 7 päivää",", 7 days")),sandbox:"allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox",scrolling:"no",loading:"lazy"});
+  function kehysIframe(k){
+    return el("iframe",{class:"mb-tunti",src:mbOsoite(k),title:K("Meteobluen tuntiennuste, ","meteoblue hourly forecast, ")+k.n,sandbox:"allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox",scrolling:"no",loading:"lazy"});
   }
   function nayta(){
     var k=MB_KOHTEET[METEOBLUE.kohde];
     kehys.textContent="";
-    kehys.append(el("h3",{},k.n+" "+k.m+" m, "+K("7 päivää","7 days")),kehysIframe(k,false),
-      el("p",{class:"himmea"},K("Tuulen ylempi luku on keskituuli ja alempi puuska (km/h).","Upper wind figure is the mean wind, lower is the gust (km/h).")),
-      el("h3",{},K("Tunneittain, 3 päivää","Hourly, 3 days")),el("div",{class:"mb-vieri",tabindex:"0"},kehysIframe(k,true)),
+    kehys.append(el("h3",{},k.n+" "+k.m+" m, "+K("tunneittain 3 päivää","hourly, 3 days")),el("div",{class:"mb-vieri",tabindex:"0"},kehysIframe(k)),
       el("p",{class:"himmea"},[K("Kapealla näytöllä käyriä voi vierittää sivusuunnassa. Malliennuste, voi erota tiedotteesta. Ennuste: ","On a narrow screen the graphs scroll sideways. Model forecast, may differ from the bulletin. Forecast: "),el("a",{href:"https://www.meteoblue.com/en/weather/week/index",target:"_blank",rel:"noopener"},"meteoblue")]));
   }
   function osumat(){ var q=haku.value.trim().toLowerCase(); return MB_KOHTEET.map(function(k,i){return i}).filter(function(i){return MB_KOHTEET[i].n.toLowerCase().indexOf(q)>=0}) }
