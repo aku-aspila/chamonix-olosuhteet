@@ -388,7 +388,7 @@ main{max-width:1160px;padding-top:10px}
 .kolmio-lista a{font-weight:700;color:var(--otsikko)}
 .nakyvyys{border:1px solid #fbb315;border-left-width:6px;border-radius:8px;padding:6px 10px;margin:6px 0;font-size:.86rem;line-height:1.4}
 .nakyvyys b{color:#fbb315}
-.meteoblue{margin:10px 0 0}.meteoblue iframe{display:block;width:100%;max-width:460px;height:575px;border:0;overflow:hidden;margin:0 auto}.meteoblue p{margin:4px 0 0}
+.meteoblue{margin:10px 0 0}.meteoblue iframe{display:block;width:100%;max-width:460px;height:400px;background:#16406b;color-scheme:light;border-radius:6px;border:0;overflow:hidden;margin:0 auto}.meteoblue p{margin:4px 0 0}
 .etu-ai{grid-area:ai}
 .ai4{display:grid;gap:6px;list-style:none;margin:6px 0;padding:0}
 .ai4 li b{display:block;color:var(--otsikko);font-size:.86rem}
@@ -1453,8 +1453,8 @@ function kokoKehitys(d){
 }
 /* Meteobluen oma upotuswidget, Aiguille du Midi */
 function meteoblue(){
-  return el("div",{class:"meteoblue"},[el("iframe",{src:"https://www.meteoblue.com/en/weather/widget/three/aiguille-du-midi_france_2993964?geoloc=fixed&nocurrent=0&noforecast=0&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&days=4&layout=image&user_key=36aea781150560bf&embed_key=d2e3aca3d52a33ca&sig=85774d56036d53f598a1075780f33eee3fecff8d9cb7273fa510e64936643410",title:K("Meteobluen ennuste, Aiguille du Midi","meteoblue forecast, Aiguille du Midi"),sandbox:"allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox",scrolling:"no",loading:"lazy"}),
-    el("p",{class:"himmea"},[K("Malliennuste, voi erota tiedotteesta. Ennuste: ","Model forecast, may differ from the bulletin. Forecast: "),el("a",{href:"https://www.meteoblue.com/en/weather/week/index",target:"_blank",rel:"noopener"},"meteoblue")])]);
+  return el("div",{class:"meteoblue"},[el("iframe",{src:"https://www.meteoblue.com/en/weather/widget/daily/aiguille-du-midi_france_2993964?geoloc=fixed&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&precipunit=MILLIMETER&days=7&coloured=coloured&pictoicon=1&maxtemperature=1&mintemperature=1&windspeed=1&windgust=1&winddirection=1&uv=0&humidity=0&precipitation=1&precipitationprobability=1&spot=0&pressure=0&layout=dark&user_key=36aea781150560bf&embed_key=7e56d912b3be1164&sig=d740069f723e33b4c9381fde5ca52d32a2dc5aac99205e4d4c2049d713072d51",title:K("Meteobluen ennuste, Aiguille du Midi","meteoblue forecast, Aiguille du Midi"),sandbox:"allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox",scrolling:"no",loading:"lazy"}),
+    el("p",{class:"himmea"},[K("Aiguille du Midi 3842 m, 7 päivää. Tuulen ylempi luku on keskituuli ja alempi puuska (km/h). Malliennuste, voi erota tiedotteesta. Ennuste: ","Aiguille du Midi 3842 m, 7 days. Upper wind figure is the mean wind, lower is the gust (km/h). Model forecast, may differ from the bulletin. Forecast: "),el("a",{href:"https://www.meteoblue.com/en/weather/week/index",target:"_blank",rel:"noopener"},"meteoblue")])]);
 }
 function kokoSaa(d){
   var s=d.saa; if(!s||!s.maat||!s.maat.length) return null;
@@ -1549,8 +1549,9 @@ function piirra(){
     try{var o=f(d); if(o) kohde.append(o)}
     catch(e){console.error(e); kohde.append(virhe(K("Osan tiedoista näyttäminen epäonnistui ("+e.message+"). Katso alkuperäinen lähde sivun lopusta.","Some of the data could not be shown ("+e.message+"). See the original source at the bottom of the page.")))}
   }
-  var osat=[["nyt",K("Nyt","Now"),[etusivu],null],["lumivyoryt",K("Vyöryt","Avalanches"),[riski,kentalta],"lumivyoryt"],["lumiosa",K("Lumi","Snow"),[lumi,lumipeite,havainnot],null],
-    ["saa",K("Sää","Weather"),[saakortti,saa,windy,webcamit],"saa"],["kartta",K("Kartta","Map"),[tilanne],null],["data",K("Data","Data"),[lyhyesti,historia,paivittain,asemat],null]];
+  var osat=[["nyt",K("Nyt","Now"),[etusivu],null],["lumivyoryt",K("Vyöryt","Avalanches"),[riski,kentalta],"lumivyoryt"],["kartta",K("Kartta","Map"),[tilanne],null],
+    ["lumiosa",K("Lumi","Snow"),[lumi,lumipeite,havainnot],null],
+    ["saa",K("Sää","Weather"),[saakortti,saa,windy,webcamit],"saa"],["data",K("Data","Data"),[lyhyesti,historia,paivittain,asemat],null]];
   var KOKOON=[kentalta,lumipeite,havainnot,saa,windy,webcamit,lyhyesti,historia,paivittain,asemat];
   var navi=document.getElementById("navi"); navi.textContent=""; osat.forEach(function(x){navi.append(el("a",{href:"#"+x[0]},x[1]))});
   osat.forEach(function(x){
