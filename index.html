@@ -290,7 +290,7 @@ main{max-width:1160px;padding-top:10px}
 .etu-ilmoitus[open]{padding-bottom:8px}
 .etu-ilmoitus summary::after{content:"";position:absolute;right:4px;top:50%;margin-top:-7px;width:8px;height:8px;border-right:2px solid var(--himmea);border-bottom:2px solid var(--himmea);transform:rotate(45deg)}
 .etu-ilmoitus[open]>summary::after{margin-top:-2px;transform:rotate(-135deg)}
-.etu{display:grid;grid-template-columns:minmax(0,1fr);gap:12px 32px;grid-template-areas:"koko" "kolmio" "kehitys" "saa" "ai" "siirry"}
+.etu{display:grid;grid-template-columns:minmax(0,1fr);gap:12px 32px;grid-template-areas:"koko" "ai" "kehitys" "saa" "siirry"}
 .etu>*{min-width:0}
 .etu>*+*{border-top:1px solid var(--viiva);padding-top:10px}
 .etu h2{font-size:1.1rem;line-height:1.3;margin:0;color:var(--teksti)}
@@ -359,35 +359,20 @@ main{max-width:1160px;padding-top:10px}
  .ylapalkki .kieli{order:3}
  .etu-ilmoitus summary{grid-template-columns:auto auto minmax(0,1fr);align-items:baseline}
  .ni-merkki{grid-row:auto;align-self:center}
- .etu{grid-template-columns:minmax(0,6fr) minmax(0,5fr);grid-template-areas:"koko koko" "kolmio kolmio" "kehitys saa" "ai ai" "siirry siirry";align-items:start}
+ .etu{grid-template-columns:minmax(0,6fr) minmax(0,5fr);grid-template-areas:"koko koko" "ai ai" "kehitys saa" "siirry siirry";align-items:start}
  .etu .etu-saa{border-top:1px solid var(--viiva)}
  .koko-runko{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px;align-items:center}
  .k2{--k2-max:390px}
 }
 @media(min-width:1200px){
- .etu{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:28px;grid-template-areas:"koko koko koko koko koko koko koko koko koko kolmio kolmio kolmio" "kehitys kehitys kehitys kehitys kehitys kehitys saa saa saa saa saa saa" "ai ai ai ai ai ai ai ai ai ai ai ai" "siirry siirry siirry siirry siirry siirry siirry siirry siirry siirry siirry siirry"}
- .etu .etu-kolmio{border-top:0;border-left:1px solid var(--viiva);padding:0 0 0 18px}
+ .etu{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:28px;grid-template-areas:"koko koko koko koko koko koko koko koko koko ai ai ai" "kehitys kehitys kehitys kehitys kehitys kehitys saa saa saa saa saa saa" "siirry siirry siirry siirry siirry siirry siirry siirry siirry siirry siirry siirry"}
+ .etu .etu-ai{border-top:0;align-self:stretch;margin-top:0;border-left:4px solid #8f7ae6;padding:0 0 0 14px}
  .koko-runko{grid-template-columns:minmax(0,10fr) minmax(0,11fr);gap:22px}
  .k2{--k2-max:330px}
  .koko-karki{margin:2px 0 4px}.koko-karki span{display:inline;margin-left:8px}
  .alue-rivi{padding:3px 0}
  .etu .kehitys th,.etu .kehitys td{padding-top:5px;padding-bottom:5px}
 }
-.etu-kolmio{grid-area:kolmio}
-.kolmio-kuva{max-width:220px;margin:2px auto 4px}
-.kolmio-kuva svg{display:block;width:100%;height:auto;overflow:visible}
-.kolmio-kuva path{fill:var(--pinta);stroke:var(--otsikko);stroke-width:3;stroke-linejoin:round}
-.kolmio-kuva path.h{fill:none;stroke:var(--teksti);stroke-width:7;stroke-linecap:round}
-.kolmio-kuva circle{fill:var(--teksti)}
-.kolmio-kuva text{fill:var(--otsikko);font-weight:700;font-size:17px}
-.kolmio-kuva text.keski{fill:var(--teksti);font-size:14px}
-.kolmio-kuva a:focus-visible text{text-decoration:underline}
-.kolmio-lista{list-style:none;margin:0;padding:0;font-size:.84rem;line-height:1.35}
-.kolmio-lista li{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:8px;padding:3px 0;align-items:baseline}
-.kolmio-lista a{font-weight:700;color:var(--otsikko)}
-.nakyvyys{border:1px solid #fbb315;border-left-width:6px;border-radius:8px;padding:6px 10px;margin:6px 0;font-size:.86rem;line-height:1.4}
-.nakyvyys b{color:#fbb315}
-.meteoblue{margin:10px 0 0}.meteoblue iframe{display:block;width:100%;max-width:460px;height:575px;border:0;overflow:hidden;margin:0 auto}.meteoblue p{margin:4px 0 0}
 </style>
 </head>
 <body>
@@ -577,7 +562,7 @@ function lyhyesti(d){
     nr.length?el("p",{class:"ly-rivi"},[el("span",{},s.paiva?K("Nollaraja ","Freezing level ")+pvm(s.paiva):K("Nollaraja","Freezing level")),el("b",{},Math.min.apply(null,nr)+"–"+Math.max.apply(null,nr)+" m")]):null,
     tul?el("p",{class:"ly-rivi himmea"},[el("span",{},K("Nollaraja ","Freezing level ")+pvm(tul.paiva+"T12:00")),el("span",{},K("noin ","about ")+tul.nollaraja_m+" m")]):null]));
   var Hm={}; if(HISTORIA&&HISTORIA.asemat) HISTORIA.asemat.forEach(function(x){Hm[x.id]=x});
-  var lumiA=["couvercle","saxe","evole"].map(function(id){return d.asemat.filter(function(a){return a.id===id&&a.lumi&&onLuku(a.lumi.nyt)})[0]}).filter(Boolean);
+  var lumiA=["couvercle","saxe","evole"].map(function(id){return d.asemat.filter(function(a){return a.id===id&&a.lumi})[0]}).filter(Boolean);
   /* Päiväarvojen vertailu haetaan päivämäärän mukaan: sarjan viimeinen päivä ja kolme kalenteripäivää aiempi.
      Nykyhavainto pysyy erillään, eikä puuttuvaa päivää korvata toisella. */
   var P=HISTORIA&&HISTORIA.paivat,pv0=P?Date.parse(P.alku+"T11:00:00Z"):null,pvB=P?pv0+(P.n-1)*864e5:null,pvA=P?pvB-3*864e5:null;
@@ -1220,7 +1205,7 @@ function asemat(d){
           td(o[1],n&&onLuku(n.tuuli)?[tuuli(n,"nyt")," ",onLuku(n.puuska)?el("small",{},K("puuska ","gusts ")+n.puuska):null]:null),
           td(o[2],v?luku(v.min)+"…"+(v.max>0?"+":"")+aste(v.max):null),
           td(o[3],v&&onLuku(v.tuuli)?[tuuli(v,"vrk")," ",onLuku(v.puuska)?el("small",{},K("puuska ","gusts ")+v.puuska):null]:null),
-          td(o[4],l?(onLuku(l.nyt)?[l.nyt+" cm ",onLuku(l.ennen)?el("small",{},K("24 h sitten "+l.ennen,l.ennen+" cm 24 h ago")):null]:K("ei mittausta","no measurement")):null)])];
+          td(o[4],l?[l.nyt+" cm ",el("small",{},K("24 h sitten "+l.ennen,l.ennen+" cm 24 h ago"))]:null)])];
       }).reduce(function(a,b){return a.concat(b)},[]))]),
     el("p",{class:"himmea"},K("Tuuli km/h. 24 h tuuli on keskiarvo ja puuska kovin mitattu. Viiva tarkoittaa, ettei tietoa saatu.","Wind in km/h. The 24 h wind is the average, and gusts are the strongest measured. A dash means there was no data."))]);
 }
@@ -1437,38 +1422,32 @@ function koko(d){
 function kokoKehitys(d){
   return el("section",{class:"etu-kehitys"},[el("h2",{},K("Kehitys ja ennuste","Trend and forecast")),paivitysrivi(d,"bulletiinit"),kehitys(d)]);
 }
-/* Meteobluen oma upotuswidget, Aiguille du Midi. Ladataan vasta pyydettäessä. */
-var METEOBLUE={auki:false};
-function meteoblue(){
-  var kehys=el("div",{class:"meteoblue"});
-  function nayta(){
-    kehys.textContent="";
-    if(!METEOBLUE.auki){ var b=el("button",{type:"button",class:"kamera-nappi"},K("Näytä Meteobluen ennuste: Aiguille du Midi 3842 m","Show the meteoblue forecast: Aiguille du Midi 3842 m")); b.addEventListener("click",function(){METEOBLUE.auki=true; nayta()}); kehys.append(b) }
-    else kehys.append(el("iframe",{src:"https://www.meteoblue.com/en/weather/widget/three/aiguille-du-midi_france_2993964?geoloc=fixed&nocurrent=0&noforecast=0&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&days=4&layout=image&user_key=36aea781150560bf&embed_key=d2e3aca3d52a33ca&sig=85774d56036d53f598a1075780f33eee3fecff8d9cb7273fa510e64936643410",title:K("Meteobluen ennuste, Aiguille du Midi","meteoblue forecast, Aiguille du Midi"),sandbox:"allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox",scrolling:"no"}));
-    kehys.append(el("p",{class:"himmea"},[K("Ennuste: ","Forecast: "),el("a",{href:"https://www.meteoblue.com/en/weather/week/index",target:"_blank",rel:"noopener"},"meteoblue")]));
-  }
-  nayta(); return kehys;
-}
 function kokoSaa(d){
   var s=d.saa; if(!s||!s.maat||!s.maat.length) return null;
   var NIMET=[K("Tuuli ylhäällä","Wind high up"),K("Nollaraja","Freezing level"),K("Lämpötila ylhäällä","Temperature high up"),K("Uusi lumi","New snow")],vanha=tanaan()>s.paiva;
-  return el("section",{class:"etu-saa"},[el("h2",{},[K("Sää ","Weather ")+pvm(s.paiva)+" ",el("small",{},vanha?K("ennuste on vanha","the forecast is out of date"):K("ennuste","forecast"))]),paivitysrivi(d,"saa"),nakyvyys(),
+  return el("section",{class:"etu-saa"},[el("h2",{},[K("Sää ","Weather ")+pvm(s.paiva)+" ",el("small",{},vanha?K("ennuste on vanha","the forecast is out of date"):K("ennuste","forecast"))]),paivitysrivi(d,"saa"),
     el("table",{class:"saa3"},[el("thead",{},el("tr",{},[el("td")].concat(s.maat.map(function(m){return el("th",{scope:"col"},m.maa)})))),
       el("tbody",{},NIMET.map(function(n,i){return el("tr",{},[el("th",{scope:"row"},n)].concat(s.maat.map(function(m){
         var a=(m.arvot||[])[i];
         return el("td",{class:a&&a.arvo?"":"ei"},[a&&a.arvo?el("b",{},a.arvo):K("ei annettu","not given"),a&&a.lisa?el("small",{},a.lisa):null]);
       })))}))]),
-    el("p",{class:"himmea",style:"margin:0"},K("Lähteet: ","Sources: ")+s.maat.map(function(m){return m.lahde}).join(", ")+"."),meteoblue()]);
+    el("p",{class:"himmea",style:"margin:0"},K("Lähteet: ","Sources: ")+s.maat.map(function(m){return m.lahde}).join(", ")+".")]);
 }
 function aiEtusivu(d){
-  var t=d.tulkinnat&&d.tulkinnat.etusivu; if(!t||!t.length) return null;
+  /* Etusivun tulkinta: ensisijaisesti tulkinnat.etusivu, varalla yhteenveto-kappaleet,
+     jotta tulkinta näkyy vaikka päivitys ei olisi kirjoittanut etusivu-listaa */
+  var t=d.tulkinnat&&d.tulkinnat.etusivu;
+  if(!t||!t.length) t=(d.tulkinnat&&d.tulkinnat.yhteenveto||[]).map(function(x){return {teksti:x}});
+  if(!t.length) return null;
   var tl=tulkinnanTila(d,"yhteenveto"),kirj=(d.tulkinnat.laadittu_osat&&d.tulkinnat.laadittu_osat.etusivu)||d.tulkinnat.laadittu;
-  var lista=el("ul",{class:"ai3"},t.map(function(x){return el("li",{},[el("b",{},x.otsikko+": "),x.teksti])}));
+  var lista=el("ul",{class:"ai3"},t.map(function(x){return el("li",{},[x.otsikko?el("b",{},x.otsikko+": "):null,x.teksti])}));
   var milloin=pvm(kirj)+" "+klo(kirj);
-  if(tl.vanha) return el("details",{class:"ai etu-ai"},[el("summary",{},[el("span",{class:"ai-merkki","aria-hidden":"true"},"AI")," ",K("Aiempi tekoälyn yhteenveto, ","Earlier AI summary, ")+milloin]),
-    el("p",{class:"ai-huom"},K("Tämä ei kuvaa nykytilannetta: ","This does not describe the current situation: ")+tl.syyt.join("; ")+"."),lista]);
-  return el("section",{class:"ai etu-ai"},[el("h2",{},[el("span",{class:"ai-merkki","aria-hidden":"true"},"AI")," ",K("Tekoälyn yhteenveto","AI summary")," ",el("small",{},K("kirjoitettu ","written ")+milloin)]),
-    tl.syyt.length?el("p",{class:"ai-huom"},K("Huomaa: ","Note: ")+tl.syyt.join("; ")+"."):null,lista]);
+  var linkit=el("p",{class:"himmea"},[K("Epävirallinen tulkinta, ei korvaa tiedotteita eikä arvioi yksittäisen rinteen turvallisuutta. Alkuperäiset tiedotteet: ","Unofficial interpretation; it does not replace the bulletins or assess the safety of any single slope. Original bulletins: ")]
+    .concat(d.bulletiinit.flatMap(function(b,i){return [i?", ":null,el("a",{href:b.linkki},b.maa)]})));
+  if(tl.vanha) return el("details",{class:"ai etu-ai"},[el("summary",{},[el("span",{class:"ai-merkki","aria-hidden":"true"},"AI")," ",K("Aiempi tulkinta, ","Earlier interpretation, ")+milloin]),
+    el("p",{class:"ai-huom"},K("Tämä ei kuvaa nykytilannetta: ","This does not describe the current situation: ")+tl.syyt.join("; ")+"."),lista,linkit]);
+  return el("section",{class:"ai etu-ai"},[el("h2",{},[el("span",{class:"ai-merkki","aria-hidden":"true"},"AI")," ",K("Tänään lyhyesti, tulkinta","Today in brief, interpretation")," ",el("small",{},K("kirjoitettu ","written ")+milloin)]),
+    tl.syyt.length?el("p",{class:"ai-huom"},K("Huomaa: ","Note: ")+tl.syyt.join("; ")+"."):null,lista,linkit]);
 }
 function ilmoitusnauha(d){
   var nyt=NYT();
@@ -1483,28 +1462,8 @@ function ilmoitusnauha(d){
   }).filter(Boolean);
   return o.length?el("div",{class:"etu-ilmoitukset"},o):null;
 }
-function nakyvyys(){ return el("p",{class:"nakyvyys"},[el("b",{},K("Huomioi näkyvyys!","Check the visibility!"))," ",K("Sumussa ja lumisateessa suunnistaminen ja maaston lukeminen vaikeutuvat.","In fog and snowfall it is harder to navigate and to read the terrain.")]) }
-function kolmio(){
-  var kuva=el("div",{class:"kolmio-kuva"});
-  function sivu(href,x,y,kulma,nimi){ return '<a href="'+href+'"><text x="'+x+'" y="'+y+'" transform="rotate('+kulma+' '+x+' '+y+')" text-anchor="middle">'+nimi+'</text></a>' }
-  kuva.innerHTML='<svg viewBox="0 0 240 208" role="group" aria-label="'+K("Lumivyörykolmio: lumipeite, sää ja maasto, keskellä ihminen","Avalanche triangle: snowpack, weather and terrain, with people in the middle")+'">'
-    +'<path d="M120 26 L214 184 L26 184 Z"/>'
-    +sivu("#kartta",58,98,-59,K("Maasto","Terrain"))
-    +sivu("#saa",182,98,59,K("Sää","Weather"))
-    +sivu("#lumivyoryt",120,204,0,K("Lumipeite","Snowpack"))
-    +'<circle cx="120" cy="108" r="9"/><path class="h" d="M103 140 q17 -34 34 0"/>'
-    +'<text class="keski" x="120" y="164" text-anchor="middle">'+K("Ihminen","People")+'</text></svg>';
-  var rivit=[["#lumivyoryt",K("Lumipeite","Snowpack"),K("vaaraluku, korkeus ja ongelmat","danger level, elevation and problems")],
-    ["#saa",K("Sää","Weather"),K("tuuli, uusi lumi ja lämpötila","wind, new snow and temperature")],
-    ["#kartta",K("Maasto","Terrain"),K("yli 30° rinteet, maastoansat ja railot","slopes over 30°, terrain traps and crevasses")],
-    [null,K("Ihminen","People"),K("taidot, ryhmä, piipari, lapio ja sondi","skills, group, beacon, shovel and probe")]];
-  return el("section",{class:"etu-kolmio"},[el("h2",{},K("Lumivyörykolmio","Avalanche triangle")),kuva,
-    el("ul",{class:"kolmio-lista"},rivit.map(function(x){return el("li",{},[x[0]?el("a",{href:x[0]},x[1]):el("b",{},x[1]),el("span",{},x[2])])})),
-    nakyvyys(),
-    el("p",{class:"himmea"},K("Sivu kertoo lumesta ja säästä. Maasto ja ryhmä pitää arvioida itse. Huomioi myös kivet.","The page covers snow and weather. You have to judge terrain and your group yourself. Also watch for rocks."))]);
-}
 function etusivu(d){
-  var osat=[koko(d),kolmio(),kokoKehitys(d),kokoSaa(d),aiEtusivu(d),
+  var osat=[koko(d),kokoKehitys(d),kokoSaa(d),aiEtusivu(d),
     el("nav",{class:"etu-siirry","aria-label":K("Siirry","Go to")},[el("a",{href:"#lumivyoryt"},K("Alueet tarkemmin","Area details")),el("a",{href:"#kartta"},K("3D-kartta","3D map")),el("a",{href:"#os-asemat"},K("Asemat","Stations"))])];
   return el("div",{},[el("span",{id:"yhteenveto"}),el("p",{class:"epavirallinen"},kello(NYT())+K(" · epävirallinen, tarkista tiedotteet"," · unofficial, check the bulletins")),
     ilmoitusnauha(d),el("div",{class:"etu"},osat)]);

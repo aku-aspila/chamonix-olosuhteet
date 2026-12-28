@@ -25,8 +25,8 @@
   "en": "The danger high up has stayed at 2/5 since Saturday in all three bulletins and remains 2/5 on Monday, with 1/5 below in France and Italy. The Italian elevation boundary rose from 2300 m to 2400 m. For Tuesday all three bulletins expect the danger to persist unchanged."
  },
  "tulkinta": {
-  "fi": "Yöllä lämpeni voimakkaasti korkealla ja tuuli kääntyi pohjoiseen: Aiguille du Midillä (3845 m) oli aamulla −8,6 astetta, tuuli pohjoisesta 26 km/h ja puuskat 59 km/h, kun vuorokauden alin oli −15,9 astetta. Aiguilles Rouges'lla (2365 m) oli 0,0 astetta ja tuuli pohjoisesta 11 km/h, puuskat 31 km/h. Italian puolella Botsaletissa (2500 m) tuuli pohjoisluoteesta 81 km/h ja Helbronnerilla (3460 m) −6,5 astetta, tuuli luoteesta 34 km/h. Laaksossa Les Praz'ssa oli +0,2 astetta ja lähes tyyntä, Dolonnessa +2,4 astetta. Mont de la Saxen tuorein mittaus on klo 5 (+0,8 astetta), sen jälkeen asema ei ole antanut arvoja.",
-  "en": "It warmed up markedly high up overnight and the wind turned northerly: Aiguille du Midi (3845 m) measured −8.6 degrees in the morning with a northerly wind of 26 km/h gusting 59 km/h, after a 24-hour minimum of −15.9 degrees. Aiguilles Rouges (2365 m) was 0.0 degrees with a northerly wind of 11 km/h gusting 31 km/h. On the Italian side Botsalet (2500 m) measured 81 km/h from the north-north-west and Punta Helbronner (3460 m) −6.5 degrees with a north-westerly wind of 34 km/h. In the valley Les Praz was +0.2 degrees and almost calm, Dolonne +2.4 degrees. The latest measurement from Mont de la Saxe is from 05:00 (+0.8 degrees); the station has not reported since."
+  "fi": "Mitattu tuuli tukee tiedotteita, mutta kuormitussuunta on vaihdellut: eilen lounaistuuli kuormitti itä- ja koillisrinteitä, yöllä tuuli kääntyi pohjoiseen ja kuormitus siirtyi etelä- ja kaakkoisrinteille, joten tuulilaattoja voi olla useilla ilmansuunnilla. Korkealla lämpeni yöllä selvästi: Aiguille du Midillä (3845 m) aamulla −8,6 astetta, tuuli pohjoisesta 26 km/h, puuskat 59 km/h, vuorokauden alin −15,9 astetta. Aiguilles Rouges'lla (2365 m) oli 0,0 astetta, ennustettua lämpimämpää. Italian puolella Botsaletissa tuuli 81 km/h pohjoisluoteesta ja Helbronnerilla −6,5 astetta, tuuli luoteesta 34 km/h. Laaksossa Les Praz'ssa +0,2 astetta ja lähes tyyntä, Dolonnessa plussaa ja lumi lähes poissa. Käytännössä: varo tuulen kasaamaa lunta useilla ilmansuunnilla ja liukuhalkeamia 1700–2400 m:ssä.",
+  "en": "The measured wind supports the bulletins, but the loading direction has changed: yesterday's south-westerly wind loaded east- and north-east-facing slopes, overnight the wind turned northerly and loading shifted to south- and south-east-facing slopes, so wind slabs can sit on several aspects. It warmed up markedly high up overnight: the Aiguille du Midi (3845 m) measured −8.6 degrees in the morning, northerly wind 26 km/h gusting 59 km/h, after a 24-hour minimum of −15.9 degrees. Aiguilles Rouges (2365 m) was 0.0 degrees, warmer than forecast. On the Italian side Botsalet measured 81 km/h from the north-north-west and Punta Helbronner −6.5 degrees with a north-westerly wind of 34 km/h. In the valley Les Praz was +0.2 degrees and almost calm; Dolonne is above freezing with the snow almost gone. In practice: watch for wind-deposited snow on several aspects and for glide cracks between 1700 and 2400 m."
  },
  "bulletiinit": [
   {
@@ -1749,7 +1749,62 @@
     "fi": "Tiistai on melko aurinkoinen. Osa tiedoista puuttuu: Mont de la Saxen mittaukset klo 5 jälkeen, Lognanin ja La Flégèren lumensyvyydet sekä Grand St-Bernardin vuorokausiarvot ja osa tuntisarjasta.",
     "en": "Tuesday is fairly sunny. Some data are missing: Mont de la Saxe measurements after 05:00, the snow depths at Lognan and La Flégère, and the 24-hour values and part of the hourly series for the Grand St-Bernard."
    }
-  ]
+  ],
+  "etusivu": [
+   {
+    "otsikko": {
+     "fi": "Riski",
+     "en": "Danger"
+    },
+    "teksti": {
+     "fi": "2/5 korkealla kaikissa kolmessa tiedotteessa: Ranskassa ja Sveitsissä yli 2000 m, Italiassa yli 2400 m, niiden alapuolella 1/5. 2/5 ei tarkoita turvallista: yksittäinen jyrkkä rinne voi silti laueta, etenkin yli 2500 m, missä haudattu heikko kerros voi kasvattaa vyöryn kokoon 3.",
+     "en": "2/5 high up in all three bulletins: above 2000 m in France and Switzerland, above 2400 m in Italy, with 1/5 below. 2/5 does not mean safe: a single steep slope can still release, especially above 2500 m, where a buried weak layer can grow the avalanche to size 3."
+    }
+   },
+   {
+    "otsikko": {
+     "fi": "Missä varoa",
+     "en": "Where to be careful"
+    },
+    "teksti": {
+     "fi": "Pääongelma on tuulen kasaama lumi. Kuormitussuunta on vaihdellut: eilen lounaistuuli kasasi lunta itä- ja koillisrinteille, yöllä tuuli kääntyi pohjoiseen ja kuormitus siirtyi etelä- ja kaakkoisrinteille. Siksi tuulilaattoja voi olla useilla ilmansuunnilla, myös kaukana harjanteista. Alempana, noin 1700–2400 m, liukuhalkeamat ja pohjalaatat voivat lähteä itsestään mihin aikaan tahansa.",
+     "en": "The main problem is wind-deposited snow. The loading direction has changed: yesterday's south-westerly wind loaded east- and north-east-facing slopes, overnight the wind turned northerly and loading shifted to south- and south-east-facing slopes. Wind slabs can therefore sit on several aspects, also far from ridges. Lower down, around 1700–2400 m, glide cracks and full-depth slabs can release on their own at any time."
+    }
+   },
+   {
+    "otsikko": {
+     "fi": "Lumi",
+     "en": "Snow"
+    },
+    "teksti": {
+     "fi": "Uutta lunta ei näkynyt asemilla aamulla, vaikka ennusteessa oli muutama sentti. Alempana lumen pinnalla on ohut, suksien alla murtuva kuori, joka pehmenee päivällä. Korkealla pinnalla on 10–20 cm kevyttä, kylmänä pysynyttä lunta, jota tuuli siirtää yhä.",
+     "en": "No new snow showed on the stations in the morning, although a few centimetres were forecast. Lower down the surface has a thin crust that breaks under skis and softens during the day. High up there is 10–20 cm of loose snow that has stayed cold and is still being moved by the wind."
+    }
+   },
+   {
+    "otsikko": {
+     "fi": "Sää ja tuuli",
+     "en": "Weather and wind"
+    },
+    "teksti": {
+     "fi": "Mitattuna yöllä lämpeni korkealla ja tuuli kääntyi pohjoiseen: Aiguille du Midillä aamulla −8,6 astetta, puuskat 59 km/h, Aiguilles Rouges'lla 2365 m:ssä 0,0 astetta eli ennustettua lämpimämpää, Italian Botsaletissa tuuli 81 km/h. Ennuste lupaa pilvilauttoja, selkenemisiä iltapäivällä ja yhä kovaa tuulta korkealla. Laaksossa on lähes tyyntä ja Dolonnessa plussaa, lumi on siellä lähes poissa.",
+     "en": "Measured: it warmed up high up overnight and the wind turned northerly: −8.6 degrees at the Aiguille du Midi in the morning with gusts of 59 km/h, 0.0 degrees at Aiguilles Rouges (2365 m), warmer than forecast, and 81 km/h at Botsalet on the Italian side. The forecast is for cloud banks, clearer spells in the afternoon and still strong wind high up. The valley is almost calm and Dolonne is above freezing with the snow almost gone."
+    }
+   },
+   {
+    "otsikko": {
+     "fi": "Käytännössä",
+     "en": "In practice"
+    },
+    "teksti": {
+     "fi": "Vältä jyrkkiä paikkoja, joihin tuuli on kasannut lunta, äläkä luota siihen, että vain yksi ilmansuunta olisi ongelma. Halkeamat suksien alla, lumen kulkeutuminen ja kertymäalueet ovat merkkejä laatoista. Pysy poissa liukuhalkeamien alta. Tämä on epävirallinen tulkinta: tarkista alkuperäinen tiedote ja olosuhteet paikan päällä.",
+     "en": "Avoid steep places where the wind has deposited snow, and do not rely on only one aspect being the problem. Cracks under your skis, blowing snow and deposition areas are signs of slabs. Stay out from below glide cracks. This is an unofficial interpretation: check the original bulletin and the conditions on site."
+    }
+   }
+  ],
+  "laadittu_osat": {
+   "etusivu": "2026-12-28T08:25"
+  }
  },
  "lumipeite": {
   "paivitetty": "2026-12-28T06:30",
