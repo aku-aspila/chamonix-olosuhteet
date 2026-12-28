@@ -1,32 +1,32 @@
 {
- "asemat_paivitetty": "2026-12-28T10:01",
+ "asemat_paivitetty": "2026-12-28T18:00",
  "paivitysajat": {
-  "lyhyesti": "2026-12-28T10:01",
-  "bulletiinit": "2026-12-28T08:00",
-  "tilannekuva": "2026-12-28T10:01",
-  "saa": "2026-12-28T08:00",
-  "lumi": "2026-12-27",
+  "lyhyesti": "2026-12-28T18:00",
+  "bulletiinit": "2026-12-28T17:00",
+  "tilannekuva": "2026-12-28T18:00",
+  "saa": "2026-12-28T17:00",
+  "lumi": "2026-12-28T16:00",
   "kentalta": "2026-12-26",
-  "asemat": "2026-12-28T10:01",
-  "historia": "2026-12-28T10:01",
-  "paivittain": "2026-12-28T10:01",
-  "lumipeite": "2026-12-28T09:30",
-  "havainnot": "2026-12-28T10:01",
+  "asemat": "2026-12-28T18:00",
+  "historia": "2026-12-28T18:00",
+  "paivittain": "2026-12-28T18:00",
+  "lumipeite": "2026-12-28T17:30",
+  "havainnot": "2026-12-28T18:00",
   "webcamit": null,
   "windy": null
  },
  "tarkeaa_tanaan": [],
  "yhteista": {
-  "fi": "Maanantaina riski on 2/5 korkealla kaikissa kolmessa bulletiinissa: Ranskassa yli 2000 m (alla 1/5), Italiassa yli 2400 m (alla 1/5) ja Sveitsissä yli 2000 m. Pääongelmat ovat tuulilaatat korkealla ja liukulumivyöryt alempana. Korkealla on kylmää ja tuulista, maanantaina enimmäkseen poutaa.",
-  "en": "On Monday the danger is 2/5 high up in all three bulletins: in France above 2000 m (1/5 below), in Italy above 2400 m (1/5 below) and in Switzerland above 2000 m. The main problems are wind slabs high up and glide avalanches lower down. It is cold and windy high up, mostly dry on Monday."
+  "fi": "Tiistaina riski on 2/5 korkealla kaikissa kolmessa bulletiinissa: Ranskassa yli 2100 m (alla 1/5), Italiassa yli 2400 m (alla 1/5) ja Sveitsissä yli 2000 m. Pääongelma on tuulilaatta korkealla, alempana pohjalaatat ja märkä lumi. Tiistai on aurinkoinen ja leuto, nollaraja noin 2700 m.",
+  "en": "On Tuesday the danger is 2/5 high up in all three bulletins: in France above 2100 m (1/5 below), in Italy above 2400 m (1/5 below) and in Switzerland above 2000 m. The main problem is wind slab high up, with glide avalanches and wet snow lower down. Tuesday is sunny and mild, with the freezing level around 2700 m."
  },
  "riskin_kehitys": {
-  "fi": "Riski on pysynyt korkealla tasolla 2/5 lauantaista lähtien kaikissa kolmessa bulletiinissa ja pysyy maanantaina 2/5:na, Ranskassa ja Italiassa alapuolella 1/5. Italian raja nousi 2300 metristä 2400 metriin. Tiistaiksi kaikki kolme bulletiinia odottavat vaaran pysyvän ennallaan.",
-  "en": "The danger high up has stayed at 2/5 since Saturday in all three bulletins and remains 2/5 on Monday, with 1/5 below in France and Italy. The Italian elevation boundary rose from 2300 m to 2400 m. For Tuesday all three bulletins expect the danger to persist unchanged."
+  "fi": "Riski on pysynyt korkealla tasolla 2/5 lauantaista lähtien kaikissa kolmessa bulletiinissa ja pysyy tiistaina 2/5:na; Ranskan raja nousi 2000 metristä 2100 metriin. Keskiviikoksi Italia ja Sveitsi odottavat vaaran pysyvän ennallaan, Ranska hienoista nousua korkealla länsituulen voimistuessa, pysyen tasolla 2/5.",
+  "en": "The danger high up has stayed at 2/5 since Saturday in all three bulletins and remains 2/5 on Tuesday; the French elevation boundary rose from 2000 m to 2100 m. For Wednesday Italy and Switzerland expect the danger to persist, while France expects a slight increase at altitude as the westerly wind strengthens, staying at 2/5."
  },
  "tulkinta": {
-  "fi": "Korkealla tuulee yhä kovaa, mutta suunta vaihtelee asemittain: Aiguille du Midillä (3845 m) oli klo 9.54 −8,5 astetta, tuuli lännestä 35 km/h ja puuskat 48 km/h, kun aamulla klo 7.54 tuuli oli pohjoisesta 18 km/h ja puuskat 78 km/h. Helbronnerilla (3460 m) oli klo 10 −7,2 astetta ja tuuli pohjoisesta 44 km/h, Botsaletissa (2500 m) pohjoisluoteesta 54 km/h (klo 8.01 vielä 97 km/h). Aiguilles Rouges'lla (2365 m) oli klo 9 +2,2 astetta ja heikko etelätuuli. Laaksossa lämpenee: Les Praz +1,4 astetta ja lähes tyyntä, Dolonne +6,0 astetta. Sveitsissä tuli yöllä muutama sentti uutta lunta, Glacier de l'Evolella lumensyvyys on 150 cm. Mont de la Saxen tuorein mittaus on klo 5 (+0,8 astetta) ja Grand St-Bernardin nykyarvo puuttuu.",
-  "en": "The wind is still strong high up, but the direction varies by station: Aiguille du Midi (3845 m) measured −8.5 degrees at 09:54 with a westerly wind of 35 km/h gusting 48 km/h, whereas at 07:54 the wind was northerly at 18 km/h gusting 78 km/h. Punta Helbronner (3460 m) was −7.2 degrees at 10:00 with a northerly wind of 44 km/h, and Botsalet (2500 m) measured 54 km/h from the north-north-west (still 97 km/h at 08:01). Aiguilles Rouges (2365 m) was +2.2 degrees at 09:00 with a light southerly wind. The valley is warming: Les Praz +1.4 degrees and almost calm, Dolonne +6.0 degrees. A few centimetres of new snow fell overnight in Switzerland, and the snow depth at Glacier de l'Evole is 150 cm. The latest Mont de la Saxe measurement is from 05:00 (+0.8 degrees) and the current Grand St-Bernard value is missing."
+  "fi": "Uudet bulletiinit tiistaille: riski 2/5 korkealla kaikissa kolmessa, Ranskassa yli 2100 m ja Italiassa yli 2400 m alapuolella 1/5, Sveitsissä ongelma yli 2000 m. Maanantai-iltana klo 17.30–18 korkealla tuuli yhä: Aiguille du Midi (3845 m) −9,8 astetta, pohjoisluoteesta 30 km/h, puuskat 63 km/h; Botsalet (2500 m) pohjoisluoteesta 57 km/h; Helbronner (3460 m) −7,3 astetta, lännestä 18 km/h; Grand St-Bernard kaakosta 33 km/h, puuskat 55 km/h. Aiguilles Rouges +1,3 astetta heikossa länsituulessa, Les Praz +1,8 ja Dolonne +5,0 astetta tyynessä, Mont de la Saxe +1,1 astetta. Tiistai on ennusteen mukaan aurinkoinen ja leuto, nollaraja noin 2700 m, uutta lunta ei tule.",
+  "en": "New bulletins for Tuesday: danger 2/5 high up in all three, with 1/5 below in France above 2100 m and in Italy above 2400 m, and the problem above 2000 m in Switzerland. On Monday evening at 17:30–18:00 it was still windy high up: Aiguille du Midi (3845 m) −9.8 degrees, 30 km/h from the north-north-west gusting 63 km/h; Botsalet (2500 m) 57 km/h from the north-north-west; Punta Helbronner (3460 m) −7.3 degrees, 18 km/h from the west; Grand St-Bernard 33 km/h from the south-east gusting 55 km/h. Aiguilles Rouges +1.3 degrees in a light westerly wind, Les Praz +1.8 and Dolonne +5.0 degrees and calm, Mont de la Saxe +1.1 degrees. Tuesday is forecast sunny and mild, with the freezing level around 2700 m and no fresh snow."
  },
  "bulletiinit": [
   {
@@ -40,22 +40,16 @@
    },
    "lahde": "Météo-France",
    "linkki": "https://skitour.fr/neige/bera_03.pdf",
-   "laadittu": "2026-12-27T16:00",
-   "koskee": "2026-12-28",
-   "julkaistu": "2026-12-27T16:00:00+01:00",
+   "laadittu": "2026-12-28T16:00",
+   "koskee": "2026-12-29",
+   "julkaistu": "2026-12-28T16:00:00+01:00",
    "voimassa": {
-    "alku": "2026-12-27T16:00:00+01:00",
-    "loppu": "2026-12-28T18:00:00+01:00"
+    "alku": "2026-12-28T16:00:00+01:00",
+    "loppu": "2026-12-29T18:00:00+01:00"
    },
    "seuraava_julkaisu": null,
    "uusi_yleensa_klo": "16:30",
    "historia": [
-    {
-     "paiva": "2026-12-25",
-     "ylla": 3,
-     "alla": 2,
-     "raja": "2000 m"
-    },
     {
      "paiva": "2026-12-26",
      "ylla": 2,
@@ -70,10 +64,16 @@
      "ylla": 2,
      "alla": 1,
      "raja": "2000 m"
+    },
+    {
+     "paiva": "2026-12-28",
+     "ylla": 2,
+     "alla": 1,
+     "raja": "2000 m"
     }
    ],
-   "raja": "2000 m",
-   "raja_m": 2000,
+   "raja": "2100 m",
+   "raja_m": 2100,
    "riski_ylla": 2,
    "riski_alla": 1,
    "ongelmat": [
@@ -93,20 +93,20 @@
       "NW"
      ],
      "missa": {
-      "fi": "Eniten yli 2000 m itä-, pohjois- ja länsirinteillä ja yli 2600 m etelärinteillä, joskus kaukana harjanteista.",
-      "en": "Mainly above 2000 m on east-, north- and west-facing slopes and above 2600 m on south-facing slopes, sometimes far from ridges."
+      "fi": "Yli 2100 m länsi-, pohjois- ja itärinteillä ja yli 2600 m etelärinteillä, joskus kaukana harjanteista.",
+      "en": "Above 2100 m on west-, north- and east-facing slopes and above 2600 m on south-facing slopes, sometimes far from ridges."
      },
      "koko": "1–2.",
      "teksti": {
-      "fi": "Länsi–pohjoistuulen laatat ovat muodostuneet kevyenä pysyneeseen lumeen ja kasvavat yhä päivän mittaan voimakkaassa tuulessa. Yli 2500 m haudattu heikko kerros voi laueta ketjussa, jolloin laatat ovat paksumpia ja leveämpiä (koko 3).",
-      "en": "Slabs formed in the westerly to northerly wind in snow that has stayed light, and they keep growing during the day in the strong wind. Above 2500 m a buried weak layer can release in a cascade, making the slabs thicker and wider (size 3)."
+      "fi": "Laatat ovat muodostuneet viime päivien länsi–pohjoistuulen suojanpuolelle. Ne ovat usein vaikeasti laukaistavissa, mutta laskija voi yhä laukaista ne. Yli 2500 m haudattu heikko kerros voi laueta ketjussa, jolloin laatat ovat paksumpia ja leveämpiä (koko 3).",
+      "en": "The slabs formed on the lee side of the westerly to northerly wind of the last few days. They are often hard to trigger, but a skier can still release them. Above 2500 m a buried weak layer can release in a cascade, making the slabs thicker and wider (size 3)."
      },
      "tyyppi": "wind_slab",
      "korkeus": {
-      "ala": 2000,
+      "ala": 2100,
       "teksti": {
-       "fi": "eniten yli 2000 m E/N/W, yli 2600 m etelässä",
-       "en": "mainly above 2000 m E/N/W, 2600 m in the south"
+       "fi": "yli 2100 m W/N/E, yli 2600 m etelässä",
+       "en": "above 2100 m W/N/E, 2600 m in the south"
       }
      }
     },
@@ -134,8 +134,8 @@
       "en": "2, rarely 3."
      },
      "teksti": {
-      "fi": "Pohjalaatta voi lähteä itsestään mihin aikaan vuorokaudesta tahansa.",
-      "en": "A full-depth glide slab can release on its own at any time of day or night."
+      "fi": "Pohjalaatta voi lähteä itsestään mihin aikaan vuorokaudesta tahansa, 1700–2400 m kaikilla ilmansuunnilla.",
+      "en": "A full-depth glide slab can release on its own at any time of day or night, between 1700 and 2400 m on all aspects."
      },
      "tyyppi": "gliding_snow",
      "korkeus": {
@@ -150,14 +150,14 @@
     "en": "Cracks under your skis, snow blown by the wind, and areas where snow has built up."
    },
    "seuraava_paiva": {
-    "paiva": "2026-12-29",
+    "paiva": "2026-12-30",
     "riski": "2/5",
     "ylla": 2,
     "alla": null,
     "raja": null,
     "teksti": {
-     "fi": "Tiistai melko aurinkoinen, pilviä takertuu keskivuoriston rinteille. Riski pysyy ennallaan: tuulilaatat ovat yhä reaktiivisia ja pohjalaatat mahdollisia.",
-     "en": "Tuesday fairly sunny, with cloud clinging to the mid-mountain slopes. The danger is unchanged: wind slabs remain reactive and glide avalanches remain possible."
+     "fi": "Keskiviikkona pilvistä ja lämmintä. Länsituuli voimistuu korkealla ja synnyttää uusia laattoja; riski nousee hieman korkealla, pysyen rajoitettuna (2/5).",
+     "en": "Wednesday overcast and mild. The westerly wind strengthens high up and forms some new slabs; the danger rises slightly at altitude, staying limited (2/5)."
     }
    },
    "tunnus": "FR",
@@ -174,25 +174,16 @@
    },
    "lahde": "Regione Autonoma Valle d'Aosta / AINEVA",
    "linkki": "https://bollettini.aineva.it/bulletin/latest?region=IT-23-AO-14&lang=it",
-   "laadittu": "2026-12-27T17:00",
-   "koskee": "2026-12-28",
-   "julkaistu": "2026-12-27T17:00:00+01:00",
+   "laadittu": "2026-12-28T17:00",
+   "koskee": "2026-12-29",
+   "julkaistu": "2026-12-28T17:00:00+01:00",
    "voimassa": {
-    "alku": "2026-12-28T00:00:00+01:00",
-    "loppu": "2026-12-29T00:00:00+01:00"
+    "alku": "2026-12-29T00:00:00+01:00",
+    "loppu": "2026-12-30T00:00:00+01:00"
    },
    "seuraava_julkaisu": null,
    "uusi_yleensa_klo": "17:30",
    "historia": [
-    {
-     "paiva": "2026-12-25",
-     "ylla": 3,
-     "alla": 1,
-     "raja": {
-      "fi": "metsänraja",
-      "en": "treeline"
-     }
-    },
     {
      "paiva": "2026-12-26",
      "ylla": 2,
@@ -207,6 +198,12 @@
      "ylla": 2,
      "alla": 1,
      "raja": "2300 m"
+    },
+    {
+     "paiva": "2026-12-28",
+     "ylla": 2,
+     "alla": 1,
+     "raja": "2400 m"
     }
    ],
    "raja": "2400 m",
@@ -230,10 +227,10 @@
       "fi": "Yli 2400 m, yleensä korkealla.",
       "en": "Above 2400 m, generally at high altitude."
      },
-     "koko": "1.",
+     "koko": "2.",
      "teksti": {
-      "fi": "Viime päivien tuulilaatat voivat vielä paikoin laueta. Kertymät ovat vakiintumassa, mutta niitä on laajalla alueella. Lunta keräävät kourut ovat houkuttelevia parhaan lumen vuoksi mutta myös potentiaalisesti epävakaimpia ja voivat toimia maastoloukkuina. Myöhään aamulla jyrkässä maastossa on kaatumisvaara kovalla kuorella.",
-      "en": "The wind slabs of the last few days can still be released in some places. The accumulations are stabilising but are widespread. Gullies where snow accumulates are attractive for the best snow but also potentially the most unstable, and can act as terrain traps. Late in the morning there is a danger of falling on the hard crust in steep terrain."
+      "fi": "Viime päivien kovat tuulilaatat voivat yhä paikoin laueta, yleensä korkealla. Ne on helppo tunnistaa. Siirtymät ohuesta syvään lumeen ovat erityisen epäsuotuisia: kouruissa ja painanteissa on syvin lumi, mutta ne ovat myös potentiaalisesti epävakaimpia. Jyrkässä maastossa on kaatumisvaara kovalla kuorella. Päivän lämmetessä vain yksittäisiä pieniä ja yksittäistapauksissa keskikokoisia kostean ja märän lumen vyöryjä, erityisesti hyvin jyrkillä aurinkoisilla rinteillä.",
+      "en": "The hard wind slabs of the last few days can still be released in some places, generally at high altitude. They are easy to recognise. Transitions from a shallow to a deep snowpack are especially unfavourable: gullies and bowls hold the deepest snow but are also potentially the most unstable. In steep terrain there is a danger of falling on the hard crust. With the warming during the day, only isolated small and, in isolated cases, medium-sized moist and wet avalanches, in particular on very steep sunny slopes."
      },
      "tyyppi": "wind_slab",
      "korkeus": {
@@ -243,41 +240,14 @@
        "en": "above 2400 m"
       }
      }
-    },
-    {
-     "nimi": {
-      "fi": "Märkä lumi",
-      "en": "Wet snow"
-     },
-     "ilmansuunnat": [
-      "S",
-      "SW"
-     ],
-     "missa": {
-      "fi": "Alle 2400 m, erityisesti hyvin jyrkillä aurinkoisilla rinteillä.",
-      "en": "Below 2400 m, in particular on very steep sunny slopes."
-     },
-     "koko": "1.",
-     "teksti": {
-      "fi": "Päivän lämpenemisen myötä vain yksittäisiä pieniä ja yksittäistapauksissa keskikokoisia kostean ja märän lumen vyöryjä. Hyvin jyrkillä ruohorinteillä ja kallioseinien juurella myös yksittäiset pienet ja keskikokoiset liukulumivyöryt ovat mahdollisia.",
-      "en": "With the warming during the day, only isolated small and, in isolated cases, medium-sized moist and wet avalanches. Isolated small to medium-sized glide avalanches are also possible on very steep grassy slopes and at the base of rock walls."
-     },
-     "tyyppi": "wet_snow",
-     "korkeus": {
-      "yla": 2400,
-      "teksti": {
-       "fi": "alle 2400 m",
-       "en": "below 2400 m"
-      }
-     }
     }
    ],
    "merkit": {
-    "fi": "Lumipeitteelle astuttaessa syntyvät halkeamat ovat hälytysmerkki.",
-    "en": "Cracks that form when you step on the snowpack are an alarm sign."
+    "fi": "Siirtymät ohuesta syvään lumeen, esimerkiksi kouruihin ja painanteisiin mentäessä, lisäävät laukeamisen todennäköisyyttä.",
+    "en": "At transitions from a shallow to a deep snowpack, for example when entering gullies and bowls, the likelihood of release is greater."
    },
    "seuraava_paiva": {
-    "paiva": "2026-12-29",
+    "paiva": "2026-12-30",
     "riski": {
      "fi": "ennallaan",
      "en": "unchanged"
@@ -304,22 +274,16 @@
    },
    "lahde": "WSL Institute for Snow and Avalanche Research SLF",
    "linkki": "https://whiterisk.ch/en/conditions",
-   "laadittu": "2026-12-28T08:00",
-   "koskee": "2026-12-28",
-   "julkaistu": "2026-12-28T08:00:00+01:00",
+   "laadittu": "2026-12-28T17:00",
+   "koskee": "2026-12-29",
+   "julkaistu": "2026-12-28T17:00:00+01:00",
    "voimassa": {
-    "alku": "2026-12-28T08:00:00+01:00",
-    "loppu": "2026-12-28T17:00:00+01:00"
+    "alku": "2026-12-28T17:00:00+01:00",
+    "loppu": "2026-12-29T17:00:00+01:00"
    },
-   "seuraava_julkaisu": "2026-12-28T17:00:00+01:00",
+   "seuraava_julkaisu": "2026-12-29T08:00:00+01:00",
    "uusi_yleensa_klo": "17:15",
    "historia": [
-    {
-     "paiva": "2026-12-25",
-     "ylla": 2,
-     "alla": null,
-     "raja": "2000 m"
-    },
     {
      "paiva": "2026-12-26",
      "ylla": 2,
@@ -328,6 +292,12 @@
     },
     {
      "paiva": "2026-12-27",
+     "ylla": 2,
+     "alla": null,
+     "raja": "2000 m"
+    },
+    {
+     "paiva": "2026-12-28",
      "ylla": 2,
      "alla": null,
      "raja": "2000 m"
@@ -358,12 +328,12 @@
       "en": "Above 2000 m, all aspects."
      },
      "koko": {
-      "fi": "Enimmäkseen keskikokoisia (2).",
-      "en": "Mostly medium-sized (2)."
+      "fi": "Kokoa ei ilmoiteta.",
+      "en": "Size not stated."
      },
      "teksti": {
-      "fi": "Pienen uuden lumen ja luoteistuulen myötä syntyi enimmäkseen pieniä tuulilaattoja erityisesti harjanteiden lähelle, ja yksittäinen laskija voi paikoin laukaista ne. Vyöryt ovat enimmäkseen keskikokoisia. Yli noin 2200 m pintakerrokset ovat paikoin yhä laukaistavissa, erityisesti varjorinteillä. Syvemmällä vanhassa lumipeitteessä murtuma on mahdollinen enää hyvin yksittäisissä paikoissa, erityisesti ohuen lumen kohdissa ja syvyysvaihtumissa. Yksittäiset liukulumivyöryt ovat yhä mahdollisia. Reitinvalinnassa tarvitaan huolellisuutta.",
-      "en": "With a small amount of new snow and north-westerly wind, mostly small wind slabs formed, especially near ridgelines, and a single skier can release them in some places. Avalanches are mostly medium-sized. Above about 2200 m the near-surface layers can still be released in places, especially on shady slopes. In deeper layers of the old snowpack, fractures can now be released only in very isolated cases, especially where the snow cover is shallow or at transitions from shallow to deep snow. Individual glide avalanches are still possible. Meticulous route selection is called for."
+      "fi": "Yli noin 2200 m pintakerrokset ovat paikoin yhä laukaistavissa. Muuten lumipeite on enimmäkseen hyvin tiivistynyt, eikä syvemmän murtuman laukeamista juuri odoteta. Yksittäiset liukulumivyöryt ovat yhä mahdollisia. Laskija voi paikoin laukaista vyöryn; huolellinen reitinvalinta on suositeltavaa.",
+      "en": "Above about 2200 m, weak layers close to the snow surface can still be triggered in some places. Otherwise the snowpack is mostly well consolidated, and triggering deeper in the snowpack is scarcely to be expected. Individual glide avalanches are still possible. Persons can release avalanches in some places; careful route selection is recommended."
      },
      "tyyppi": "wind_slab",
      "korkeus": {
@@ -377,7 +347,7 @@
    ],
    "merkit": null,
    "seuraava_paiva": {
-    "paiva": "2026-12-29",
+    "paiva": "2026-12-30",
     "riski": {
      "fi": "ennallaan (2)",
      "en": "unchanged (2)"
@@ -404,12 +374,12 @@
    "lahde": "Météo60",
    "linkki": "https://www.meteo60.fr/stations-releves/station-jour?station_id=--74056006&date=26%2F12%2F2026",
    "nyt": {
-    "klo": "9.54",
-    "lampo": -8.5,
-    "suunta": "W",
-    "asteet": 270,
-    "tuuli": 35,
-    "puuska": 48
+    "klo": "17.48",
+    "lampo": -9.8,
+    "suunta": "NNW",
+    "asteet": 330,
+    "tuuli": 30,
+    "puuska": 63
    },
    "vrk": {
     "min": -15.9,
@@ -440,16 +410,16 @@
     "en": "France"
    },
    "nyt": {
-    "klo": "9",
+    "klo": "17",
     "lampo": -2.2,
-    "suunta": "E",
-    "asteet": 90,
-    "tuuli": 7,
-    "puuska": 34
+    "suunta": "ESE",
+    "asteet": 110,
+    "tuuli": 4,
+    "puuska": 12
    },
    "vrk": {
-    "min": -8.4,
-    "max": -0.7,
+    "min": -8.2,
+    "max": 2.1,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -471,16 +441,16 @@
    "lahde": "Météo60",
    "linkki": "https://www.meteo60.fr/stations-releves/station-jour?station_id=--74056405&date=26%2F12%2F2026",
    "nyt": {
-    "klo": "9",
-    "lampo": 2.2,
-    "suunta": "S",
-    "asteet": 190,
-    "tuuli": 4,
-    "puuska": 17
+    "klo": "17",
+    "lampo": 1.3,
+    "suunta": "W",
+    "asteet": 280,
+    "tuuli": 7,
+    "puuska": 12
    },
    "vrk": {
     "min": -5.7,
-    "max": 2.6,
+    "max": 3.7,
     "suunta": null,
     "tuuli": null,
     "puuska": null,
@@ -541,16 +511,16 @@
     "en": "France"
    },
    "nyt": {
-    "klo": "9.54",
-    "lampo": 0.8,
-    "suunta": "N",
-    "asteet": 10,
-    "tuuli": 7,
-    "puuska": 11
+    "klo": "17.48",
+    "lampo": 1.0,
+    "suunta": "NW",
+    "asteet": 320,
+    "tuuli": 2,
+    "puuska": 7
    },
    "vrk": {
     "min": -3.0,
-    "max": 1.1,
+    "max": 4.4,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -574,15 +544,15 @@
     "en": "France"
    },
    "nyt": {
-    "klo": "9.54",
-    "lampo": 2.7,
+    "klo": "17.48",
+    "lampo": 2.4,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "vrk": {
     "min": -1.7,
-    "max": 2.7,
+    "max": 5.6,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -603,15 +573,16 @@
    "lahde": "Météo60",
    "linkki": "https://www.meteo60.fr/stations-releves/station-jour?station_id=-07469-74056001&date=26%2F12%2F2026",
    "nyt": {
-    "klo": "9.54",
-    "lampo": 1.4,
-    "suunta": null,
-    "tuuli": 0,
+    "klo": "17.48",
+    "lampo": 1.8,
+    "suunta": "E",
+    "asteet": 100,
+    "tuuli": 2,
     "puuska": 4
    },
    "vrk": {
     "min": -0.4,
-    "max": 3.5,
+    "max": 7.1,
     "suunta": null,
     "tuuli": null,
     "puuska": null,
@@ -636,11 +607,11 @@
    "lahde": "Skyway Monte Bianco",
    "linkki": "https://www.montebianco.com/it/webcam-e-meteo",
    "nyt": {
-    "klo": "10",
-    "lampo": -7.2,
-    "suunta": "N",
-    "asteet": 5,
-    "tuuli": 44
+    "klo": "18",
+    "lampo": -7.3,
+    "suunta": "W",
+    "asteet": 275,
+    "tuuli": 18
    },
    "vrk": null,
    "lat": 45.8457,
@@ -660,21 +631,21 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "10.01",
-    "lampo": -1.2,
+    "klo": "17.59",
+    "lampo": -1.0,
     "suunta": null,
     "tuuli": null
    },
    "vrk": {
     "min": -9.5,
-    "max": -1.2,
+    "max": 0.2,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 120,
-    "nyt": 117
+    "ennen": 123,
+    "nyt": 115
    }
   },
   {
@@ -690,15 +661,15 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "10.01",
-    "lampo": -1.2,
+    "klo": "17.59",
+    "lampo": -0.8,
     "suunta": "NNW",
-    "asteet": 338,
-    "tuuli": 54
+    "asteet": 334,
+    "tuuli": 57
    },
    "vrk": {
-    "min": -8.0,
-    "max": -0.9,
+    "min": -7.0,
+    "max": 0.4,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -717,21 +688,21 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "10.01",
+    "klo": "17.59",
     "lampo": -1.0,
     "suunta": "SW",
-    "asteet": 218,
-    "tuuli": 40
+    "asteet": 231,
+    "tuuli": 31
    },
    "vrk": {
-    "min": -7.1,
-    "max": -1.0,
+    "min": -6.4,
+    "max": 0.5,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 60,
+    "ennen": 59,
     "nyt": 58
    }
   },
@@ -748,22 +719,22 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "10.01",
-    "lampo": 0.7,
-    "suunta": "WNW",
-    "asteet": 287,
-    "tuuli": 6
+    "klo": "17.59",
+    "lampo": -1.3,
+    "suunta": "NNW",
+    "asteet": 343,
+    "tuuli": 13
    },
    "vrk": {
-    "min": -6.3,
-    "max": 0.7,
+    "min": -5.6,
+    "max": 2.2,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 103,
-    "nyt": 101
+    "ennen": 104,
+    "nyt": 102
    },
    "paa": true
   },
@@ -780,22 +751,22 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "10.01",
-    "lampo": 2.3,
-    "suunta": "ENE",
-    "asteet": 62,
-    "tuuli": 26
+    "klo": "17.59",
+    "lampo": 2.0,
+    "suunta": "E",
+    "asteet": 95,
+    "tuuli": 18
    },
    "vrk": {
     "min": -5.6,
-    "max": 3.9,
+    "max": 4.8,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 64,
-    "nyt": 64
+    "ennen": 66,
+    "nyt": 65
    }
   },
   {
@@ -811,14 +782,14 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "10.01",
-    "lampo": 4.1,
+    "klo": "17.59",
+    "lampo": 0.7,
     "suunta": null,
     "tuuli": null
    },
    "vrk": {
     "min": -4.7,
-    "max": 4.1,
+    "max": 5.1,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -835,21 +806,22 @@
    "lahde": "Centro Funzionale",
    "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1200",
    "nyt": {
-    "klo": "5",
-    "lampo": 0.8,
-    "suunta": null,
-    "tuuli": null
+    "klo": "17.59",
+    "lampo": 1.1,
+    "suunta": "SSE",
+    "asteet": 160,
+    "tuuli": 3
    },
    "vrk": {
     "min": -4.2,
-    "max": 1.4,
+    "max": 4.8,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 75,
-    "nyt": 75
+    "ennen": 76,
+    "nyt": 74
    },
    "lat": 45.817,
    "lon": 6.982,
@@ -868,14 +840,14 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "10.01",
-    "lampo": 3.1,
+    "klo": "17.59",
+    "lampo": 2.4,
     "suunta": null,
     "tuuli": null
    },
    "vrk": {
-    "min": -4.3,
-    "max": 3.1,
+    "min": -4.0,
+    "max": 4.6,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -892,15 +864,14 @@
    "lahde": "Centro Funzionale",
    "linkki": "https://presidi2.regione.vda.it/str_dataview_station/3110",
    "nyt": {
-    "klo": "10.01",
-    "lampo": 6.0,
-    "suunta": "NNW",
-    "asteet": 348,
-    "tuuli": 2
+    "klo": "17.59",
+    "lampo": 5.0,
+    "suunta": null,
+    "tuuli": 0
    },
    "vrk": {
     "min": 1.7,
-    "max": 6.3,
+    "max": 11.9,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -926,16 +897,16 @@
    "lat": 45.9915,
    "lon": 7.056,
    "nyt": {
-    "klo": "9.30",
-    "lampo": -7.2,
+    "klo": "17.30",
+    "lampo": -6.1,
     "suunta": "NW",
-    "asteet": 306,
-    "tuuli": 28,
-    "puuska": 44
+    "asteet": 320,
+    "tuuli": 27,
+    "puuska": 40
    },
    "vrk": {
     "min": -14.2,
-    "max": -5.9,
+    "max": -5.7,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -955,12 +926,12 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "9.30",
-    "lampo": -4.8,
-    "suunta": "N",
-    "asteet": 4,
-    "tuuli": 12,
-    "puuska": 41
+    "klo": "17.30",
+    "lampo": -6.2,
+    "suunta": "NE",
+    "asteet": 56,
+    "tuuli": 23,
+    "puuska": 35
    },
    "vrk": {
     "min": -12.8,
@@ -983,23 +954,23 @@
    "lat": 45.9718,
    "lon": 7.0672,
    "nyt": {
-    "klo": "9.30",
-    "lampo": -1.2,
-    "suunta": "WSW",
-    "asteet": 257,
-    "tuuli": 13,
-    "puuska": 48
+    "klo": "17.30",
+    "lampo": -0.3,
+    "suunta": "W",
+    "asteet": 275,
+    "tuuli": 9,
+    "puuska": 40
    },
    "vrk": {
     "min": -8.1,
-    "max": 0.2,
+    "max": 0.3,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 146,
-    "nyt": 150
+    "ennen": 153,
+    "nyt": 146
    },
    "paa": true
   },
@@ -1016,16 +987,16 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "9.30",
-    "lampo": -2.4,
-    "suunta": "E",
-    "asteet": 94,
-    "tuuli": 3,
-    "puuska": 18
+    "klo": "17.30",
+    "lampo": -2.8,
+    "suunta": "W",
+    "asteet": 270,
+    "tuuli": 2,
+    "puuska": 10
    },
    "vrk": {
     "min": -9.1,
-    "max": -2.0,
+    "max": 1.7,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -1044,23 +1015,23 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "9.30",
+    "klo": "17.30",
     "lampo": -1.1,
-    "suunta": "NNE",
-    "asteet": 28,
-    "tuuli": 14,
-    "puuska": 48
+    "suunta": "NE",
+    "asteet": 37,
+    "tuuli": 17,
+    "puuska": 33
    },
    "vrk": {
-    "min": -8.5,
-    "max": 0.5,
+    "min": -7.8,
+    "max": 0.6,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
     "ennen": 33,
-    "nyt": 32
+    "nyt": 31
    }
   },
   {
@@ -1075,7 +1046,14 @@
    "linkki": "https://data.geo.admin.ch/ch.meteoschweiz.messwerte-aktuell/VQHA80.csv",
    "lat": 45.869,
    "lon": 7.1707,
-   "nyt": null,
+   "nyt": {
+    "klo": "17.40",
+    "lampo": -3.2,
+    "suunta": "ESE",
+    "asteet": 115,
+    "tuuli": 33,
+    "puuska": 55
+   },
    "vrk": null,
    "paa": true
   },
@@ -1092,23 +1070,23 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "9.30",
-    "lampo": 2.5,
-    "suunta": "SE",
-    "asteet": 142,
-    "tuuli": 11,
-    "puuska": 33
+    "klo": "17.30",
+    "lampo": -0.3,
+    "suunta": "SW",
+    "asteet": 228,
+    "tuuli": 2,
+    "puuska": 6
    },
    "vrk": {
     "min": -6.0,
-    "max": 2.9,
+    "max": 3.1,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 164,
-    "nyt": 166
+    "ennen": 167,
+    "nyt": 164
    }
   },
   {
@@ -1215,63 +1193,55 @@
   }
  },
  "saa": {
-  "paiva": "2026-12-28",
+  "paiva": "2026-12-29",
   "teksti": {
-   "fi": "Useita pilviä eri korkeuksilla, kauniita selkenemisiä etenkin iltapäivällä. Voimakas pohjoistuuli korkealla: 4000 m 90 → 60 km/h. Nollaraja nousee 2000 metristä 2500 metriin. (Météo-France)",
-   "en": "Plenty of cloud at various altitudes, with fine clear spells especially in the afternoon. Strong northerly wind high up: 90 → 60 km/h at 4000 m. The freezing level rises from 2000 m to 2500 m. (Météo-France)"
+   "fi": "Aurinkoista ja leutoa. Nollaraja 2600–2700 m, 2000 metrissä −4/+3 astetta ja 4000 metrissä −9/−7 astetta. Tuulista korkealla: 4000 m 40–55 km/h. (Météo-France)",
+   "en": "Sunny and mild. Freezing level 2600–2700 m, −4/+3 degrees at 2000 m and −9/−7 degrees at 4000 m. Windy high up: 40–55 km/h at 4000 m. (Météo-France)"
   },
   "tulevat": [
    {
-    "paiva": "2026-12-29",
-    "nollaraja_m": 2700,
-    "teksti": {
-     "fi": "Kaunis päivä: aurinko runsasta sisä-Alpeilla, ohutta yläpilveä, esialpeilla pilviä keskivuoristossa. Aamulla kylmää selkeän yön jälkeen.",
-     "en": "A fine day: abundant sunshine in the inner Alps, thin high cloud, cloud on the mid-mountain slopes in the Prealps. Cold in the morning after a clear night."
-    }
-   },
-   {
     "paiva": "2026-12-30",
-    "nollaraja_m": 2000,
+    "nollaraja_m": null,
     "teksti": {
-     "fi": "Heikkenee: taivas voimakkaasti verhoiltu, seuraavana yönä kohtalaista sadetta, lumiraja 1000–1500 m.",
-     "en": "Deteriorating: the sky heavily veiled, moderate precipitation the following night, snowline 1000–1500 m."
+     "fi": "Pilvistä ja lämmintä. Länsituuli voimistuu korkealla ja synnyttää uusia laattoja; riski nousee hieman korkealla (2/5). Italiassa pilvisyys lisääntyy ja päivän lopulla heikko sade on mahdollinen luoteessa, lumena 1600–1300 m.",
+     "en": "Overcast and mild. The westerly wind strengthens high up and forms new slabs; the danger rises slightly at altitude (2/5). In Italy cloud increases and weak precipitation is possible late in the day in the north-west, as snow between 1600 and 1300 m."
     }
    },
    {
     "paiva": "2026-12-31",
-    "nollaraja_m": 1200,
+    "nollaraja_m": 1400,
     "teksti": {
-     "fi": "Epävakaista: tiheitä lumikuuroja etenkin sisä-Alpeilla, lumiraja päivällä 900–1200 m ja laskee seuraavana yönä 600–800 metriin.",
-     "en": "Unsettled: frequent snow showers especially in the inner Alps, snowline 900–1200 m during the day, falling to 600–800 m the following night."
+     "fi": "Hyvin pilvistä, heikkoja sateita etenkin luoteessa, lumena yli 1200–900 m. Nollaraja laskee 1700 metristä 1400 metriin (Valle d’Aosta).",
+     "en": "Very cloudy with weak precipitation, especially in the north-west, as snow above 1200–900 m. The freezing level falls from 1700 m to 1400 m (Aosta Valley)."
     }
    },
    {
     "paiva": "2027-01-01",
     "nollaraja_m": null,
     "teksti": {
-     "fi": "Häiriöistä ja kylmempää, lunta matalalle asti. Ennusteiden luotettavuus on heikko.",
-     "en": "Unsettled and colder, with snow down to low altitude. Forecast reliability is low."
+     "fi": "Kohtalaisia sateita luoteessa, heikompia kaakossa, lumena noin 700 metrissä (Valle d’Aosta).",
+     "en": "Moderate precipitation in the north-west, weaker towards the south-east, as snow around 700 m (Aosta Valley)."
     }
    }
   ],
   "tulevat_teksti": {
-   "fi": "Tiistai aurinkoinen ja aamulla kylmä. Keskiviikosta alkaen sää heikkenee, ja torstaista alkaen lumisateita on mahdollisesti runsaasti; ennuste on vielä epävarma.",
-   "en": "Tuesday sunny with a cold morning. From Wednesday the weather deteriorates, and from Thursday snowfall may be abundant; the forecast is still uncertain."
+   "fi": "Tiistai aurinkoinen ja leuto. Keskiviikkona pilvistyy ja länsituuli voimistuu korkealla; torstaista alkaen sateita ja lumiraja laskee.",
+   "en": "Tuesday sunny and mild. On Wednesday it clouds over and the westerly wind strengthens high up; from Thursday precipitation arrives and the snowline falls."
   },
   "tulevat_lahteet": [
    {
     "nimi": {
-     "fi": "chamonix-meteo.com (tuuli ja pilvisyys)",
-     "en": "chamonix-meteo.com (wind and cloud)"
+     "fi": "Météo-France, Mont-Blancin bulletiini (PDF)",
+     "en": "Météo-France, Mont Blanc bulletin (PDF, in French)"
     },
-    "linkki": "https://chamonix-meteo.com/"
+    "linkki": "https://skitour.fr/neige/bera_03.pdf"
    },
    {
     "nimi": {
-     "fi": "meteo-chamonix.org, Allan Crouvizier (nollaraja)",
-     "en": "meteo-chamonix.org, Allan Crouvizier (freezing level)"
+     "fi": "Centro Funzionale Valle d’Aosta, sääbulletiini",
+     "en": "Centro Funzionale Valle d’Aosta, weather bulletin"
     },
-    "linkki": "https://meteo-chamonix.org/"
+    "linkki": "https://cf.regione.vda.it/it/bollettino-meteo"
    }
   ],
   "lahteet": [
@@ -1302,22 +1272,22 @@
    }
   ],
   "nollaraja_m": [
-   2000,
-   2200,
-   2200,
-   2500
+   2600,
+   2700,
+   2700,
+   2700
   ],
   "tuuli_2000_kmh": [
-   20,
-   15,
-   15,
-   10
+   10,
+   5,
+   5,
+   15
   ],
   "tuuli_4000_kmh": [
-   90,
-   90,
-   80,
-   60
+   45,
+   40,
+   45,
+   55
   ],
   "maat": [
    {
@@ -1332,28 +1302,33 @@
     "lahde": "Météo-France",
     "linkki": "https://skitour.fr/neige/bera_03.pdf",
     "teksti": {
-     "fi": "Useita pilviä eri korkeuksilla, kauniita selkenemisiä etenkin iltapäivällä. Voimakas pohjoistuuli korkealla vuoristossa.",
-     "en": "Plenty of cloud at various altitudes, with fine clear spells especially in the afternoon. Strong northerly wind in the high mountains."
+     "fi": "Aurinkoista ja leutoa tiistaina. 2000 metrissä −4/+3 astetta, 4000 metrissä −9/−7 astetta.",
+     "en": "Sunny and mild on Tuesday. −4/+3 degrees at 2000 m, −9/−7 degrees at 4000 m."
     },
     "huomenna": {
-     "fi": "Melko aurinkoista, pilviä keskivuoriston rinteillä. Riski pysyy rajoitettuna (2/5). (Météo-France)",
-     "en": "Fairly sunny, with cloud on the mid-mountain slopes. The danger stays limited (2/5). (Météo-France)"
+     "fi": "Keskiviikkona pilvistä ja lämmintä, länsituuli voimistuu korkealla. Riski nousee hieman korkealla, pysyen rajoitettuna (2/5). (Météo-France)",
+     "en": "Wednesday overcast and mild, the westerly wind strengthening high up. The danger rises slightly at altitude, staying limited (2/5). (Météo-France)"
     },
     "arvot": [
      {
-      "arvo": "90 → 60 km/h",
+      "arvo": "40–55 km/h",
       "lisa": {
-       "fi": "4000 m, heikkenee päivän mittaan",
-       "en": "4000 m, easing during the day"
+       "fi": "4000 m",
+       "en": "4000 m"
       }
      },
      {
-      "arvo": "2000 → 2500 m"
+      "arvo": "2600 → 2700 m"
      },
-     null,
-     null
+     {
+      "arvo": "−9/−7 °C",
+      "lisa": "4000 m"
+     },
+     {
+      "arvo": "0 cm"
+     }
     ],
-    "laadittu": "2026-12-27T16:00"
+    "laadittu": "2026-12-28T16:00"
    },
    {
     "maa": {
@@ -1366,31 +1341,31 @@
     },
     "lahde": "Centro Funzionale Valle d'Aosta",
     "linkki": "https://cf.regione.vda.it/it/bollettino-meteo",
-    "laadittu": "2026-12-27T11:23",
+    "laadittu": "2026-12-28T08:58",
     "teksti": {
-     "fi": "Pilviä ulkorajoilla, muuten selkeää tai vähän ohutta yläpilveä. Lämpenee, mutta laaksojen minimilämpötilat laskevat. 3000 m voimakasta pohjois–luoteistuulta, joka heikkenee vähitellen; laaksoissa ajoittain voimakasta föhniä.",
-     "en": "Cloud on the outer ridges, otherwise clear or a little thin high cloud. Warming, although minimum temperatures in the valleys fall. Strong northerly to north-westerly wind at 3000 m, gradually easing; foehn at times strong in the valleys."
+     "fi": "Selkeää tai vähän pilvistä tiistaina. Minimilämpötilat hieman nousevat, maksimit laskevat. 3000 m heikkoa tai kohtalaista luoteistuulta, illalla kääntyy länteen; laaksoissa heikkoa föhniä.",
+     "en": "Clear or only a little cloud on Tuesday. Minimum temperatures rise slightly, maxima fall. Light to moderate north-westerly wind at 3000 m, turning westerly in the evening; weak foehn in the valleys."
     },
     "huomenna": {
-     "fi": "Selkeää tai vähän ohutta yläpilveä, yöllä alapilviä kaakosta mahdollisia. Nollaraja 2500/2900 m, 3000 m −3 → −1 °C. 3000 m heikkoa pohjois–luoteistuulta, joka kääntyy iltapäivällä länteen ja voimistuu illalla.",
-     "en": "Clear or a little thin high cloud, with low cloud from the south-east possible at night. Freezing level 2500/2900 m, −3 to −1 °C at 3000 m. Light northerly to north-westerly wind at 3000 m, turning westerly in the afternoon and strengthening in the evening."
+     "fi": "Keskiviikkona pilvistä, päivän lopulla heikko sade mahdollinen luoteessa, lumena 1600–1300 m. Nollaraja laskee 2400 metristä 1600 metriin, 3000 m −2 → −6 astetta.",
+     "en": "Wednesday cloudy, with weak precipitation possible late in the day in the north-west, as snow between 1600 and 1300 m. The freezing level falls from 2400 m to 1600 m, with −2 to −6 degrees at 3000 m."
     },
     "arvot": [
      {
       "arvo": {
-       "fi": "N/NW, voimakasta",
-       "en": "N/NW, strong"
+       "fi": "NW, heikkoa–kohtalaista",
+       "en": "NW, light to moderate"
       },
       "lisa": {
-       "fi": "3000 m, heikkenee vähitellen",
-       "en": "3000 m, gradually easing"
+       "fi": "3000 m, illalla länteen",
+       "en": "3000 m, westerly in the evening"
       }
      },
      {
-      "arvo": "2200 → 3000 m"
+      "arvo": "2800 / 2400 m"
      },
      {
-      "arvo": "−5 → −1 °C",
+      "arvo": "−1 → −2 °C",
       "lisa": "3000 m"
      },
      null
@@ -1407,25 +1382,25 @@
     },
     "lahde": "SLF",
     "linkki": "https://whiterisk.ch/en/conditions",
-    "laadittu": "2026-12-28T08:00",
+    "laadittu": "2026-12-28T17:00",
     "teksti": {
-     "fi": "Ennuste su klo 17 – ma klo 17.",
-     "en": "Forecast for Sun 17:00 – Mon 17:00."
+     "fi": "Ennuste ma klo 17 – ti klo 17.",
+     "en": "Forecast for Mon 17:00 – Tue 17:00."
     },
     "arvot": [
      {
-      "arvo": "N 51 km/h"
+      "arvo": "NW 30 km/h"
      },
      {
       "lisa": {
-       "fi": "lumisateen raja alle 960–1680 m",
-       "en": "snowfall limit below 960–1680 m"
+       "fi": "lumisateen raja 1020–1470 m",
+       "en": "snowfall limit 1020–1470 m"
       }
      },
      {
       "arvo": {
-       "fi": "enintään +0,7 °C",
-       "en": "at most +0.7 °C"
+       "fi": "enintään +1 °C",
+       "en": "at most +1 °C"
       },
       "lisa": {
        "fi": "2000 m, jakson maksimi",
@@ -1433,10 +1408,10 @@
       }
      },
      {
-      "arvo": "1 cm",
+      "arvo": "0 cm",
       "lisa": {
-       "fi": "3000 m; 2000 m 1 cm",
-       "en": "3000 m; 1 cm at 2000 m"
+       "fi": "2000 m ja 3000 m",
+       "en": "at 2000 m and 3000 m"
       }
      }
     ]
@@ -1476,30 +1451,30 @@
   ],
   "tuore": [
    {
-    "fi": "Alle 2000 m varjorinteillä ja alle 3000 m aurinkoisilla rinteillä: ohut, suksien alla murtuva jäätymiskuori aamulla, tiiviin kostuneen pohjan päällä. Kuori pehmenee päivän mittaan. Jalan uppoaminen 15–25 cm.",
-    "en": "Below 2000 m on shady slopes and below 3000 m on sunny slopes: a thin melt-freeze crust in the morning that breaks under skis, on a dense moist base. The crust softens during the day. Boot penetration 15–25 cm."
+    "fi": "Tiistaina alle 2000 m varjorinteillä ja alle 3000 m aurinkoisilla rinteillä: suksien alla murtuva jäätymiskuori aamulla, tiiviin kostuneen pohjan päällä. Kuori pehmenee päivän mittaan. Jalan uppoaminen 15–25 cm.",
+    "en": "On Tuesday, below 2000 m on shady slopes and below 3000 m on sunny slopes: a melt-freeze crust in the morning that breaks under skis, on a dense moist base. The crust softens during the day. Boot penetration 15–25 cm."
    },
    {
-    "fi": "Yli 2000/3000 m: lumi on pysynyt kylmänä ja tiivistyneenä, usein tuulen kovettamana, mutta pinnalla on 10–20 cm kevyttä lunta. Suojaisissa painanteissa lumi on yhä kevyttä pinnalla.",
-    "en": "Above 2000/3000 m: the snow has stayed cold and dense, often wind-hardened, but there is 10–20 cm of loose snow at the surface. In sheltered bowls the snow is still light at the surface."
+    "fi": "2000–3000 m varjorinteillä lumi on pysynyt kylmänä ja tiivistyneenä, usein tuulen kovettamana, mutta pinnalla on 10–20 cm mehevää lunta. Suojaisissa painanteissa pinta on yhä kevyt.",
+    "en": "Between 2000 and 3000 m on shady slopes the snow has stayed cold and dense, often wind-hardened, but there is 10–20 cm of loose snow at the surface. In sheltered bowls the surface is still light."
    },
    {
-    "fi": "Harjanteet ovat paljaita; korkealla vuoristossa harjanteilla on kovaa lunta.",
-    "en": "Ridges are bare; high in the mountains there is hard snow on the ridges."
+    "fi": "Yli 3000 m lumi on tuulen kovettamaa ja monet alueet ovat tuulen paljastamia, usein hyvin kovaa tai jäistä lunta. Kevyttä lunta on vain harvoissa suojaisissa painanteissa. Harjanteet ovat paljaita.",
+    "en": "Above 3000 m the snow is wind-packed and many areas are scoured by the wind, often very hard or icy snow. Light snow remains only in a few sheltered bowls. Ridges are bare."
    },
    {
-    "fi": "Suksia voi pitää jalassa yli 1300/1400 metrissä. Jatkuvan lumipeitteen raja on pohjoisrinteillä 1100 m ja etelärinteillä 1200 m. Lumimäärä on ajankohtaan nähden normaali kaikilla korkeuksilla.",
-    "en": "Skis can be worn above 1300/1400 m. The continuous snow cover starts at 1100 m on north-facing slopes and 1200 m on south-facing slopes. Snow amounts are normal for the season at all altitudes."
+    "fi": "Suksia voi pitää jalassa yli 1300/1400 metrissä. Jatkuvan lumipeitteen raja on pohjoisrinteillä 1100 m ja etelärinteillä 1300 m. Lumimäärä on ajankohtaan nähden normaali kaikilla korkeuksilla.",
+    "en": "Skis can be worn above 1300/1400 m. The continuous snow cover starts at 1100 m on north-facing slopes and 1300 m on south-facing slopes. Snow amounts are normal for the season at all altitudes."
    }
   ],
   "italia": [
    {
-    "fi": "Sunnuntaina satoi hieman lunta erityisesti Sveitsin ja Ranskan rajojen tuntumassa. Voimakas tuuli on kuljettanut uutta ja paikoin myös vanhaa lunta, ja metsänrajan yläpuolella lumensyvyys vaihtelee paljon. Kertymät ovat vahvistuneet vähitellen etenkin jyrkillä aurinkoisilla rinteillä; lauantaina pinnalle muodostui kuori.",
-    "en": "A little snow fell on Sunday, especially near the Swiss and French borders. The strong wind has transported the new snow and in places old snow too, and above the treeline snow depths vary greatly. The accumulations have gradually strengthened, especially on steep sunny slopes; a crust formed on the surface on Saturday."
+    "fi": "Sunnuntaina satoi hieman lunta erityisesti Sveitsin ja Ranskan rajojen tuntumassa. Voimakas tuuli on kuljettanut uutta ja paikoin myös vanhaa lunta, ja metsänrajan yläpuolella lumensyvyys vaihtelee paljon tuulen vuoksi. Kertymät ovat vahvistuneet vähitellen etenkin jyrkillä aurinkoisilla rinteillä; lauantaina pinnalle muodostui kuori korkeiden lämpötilojen ja voimakkaan tuulen vuoksi.",
+    "en": "A little snow fell on Sunday, especially near the Swiss and French borders. The strong wind has transported the new snow and in places old snow too, and above the treeline snow depths vary greatly with the wind. The accumulations have gradually strengthened, especially on steep sunny slopes; a crust formed on the surface on Saturday because of the high temperatures and strong wind."
    },
    {
-    "fi": "Korkeat lämpötilat ovat painaneet lumipeitettä alle noin 2600 metrissä. Keskikorkeuksilla ja ylhäällä on yksittäisiä heikkoja kerroksia. Alhaalla lunta on vähän, ja osittain peittyneitä kiviä on varottava.",
-    "en": "The high temperatures have caused the snowpack to settle below about 2600 m. Isolated weak layers exist at intermediate and high altitudes. At low altitude only a little snow is lying, and partly covered rocks are a hazard."
+    "fi": "Yksittäisiä heikkoja kerroksia on keskikorkeuksilla ja ylhäällä. Alhaalla lunta on vähän, ja osittain peittyneitä kiviä on varottava.",
+    "en": "Isolated weak layers exist at intermediate and high altitudes. At low altitude only a little snow is lying, and partly covered rocks are a hazard."
    }
   ],
   "syvyys_cm": [
@@ -1519,15 +1494,15 @@
     "etela": 45
    }
   ],
-  "syvyys_paiva": "2026-12-27",
+  "syvyys_paiva": "2026-12-28",
   "sveitsi": [
    {
-    "fi": "Vähäisen uuden lumen myötä syntyi pieniä tuulilaattoja erityisesti harjanteiden lähelle. Yli noin 2200 m pintakerrokset ovat paikoin yhä laukaistavissa, erityisesti varjorinteillä.",
-    "en": "With a small amount of new snow, small wind slabs formed especially near ridgelines. Above about 2200 m the near-surface layers can still be released in places, especially on shady slopes."
+    "fi": "Yli noin 2200 m pintakerrokset ovat paikoin yhä laukaistavissa. Muuten lumipeite on enimmäkseen hyvin tiivistynyt, eikä syvemmän murtuman laukeamista juuri odoteta. Yksittäiset liukulumivyöryt ovat yhä mahdollisia.",
+    "en": "Above about 2200 m, weak layers close to the snow surface can still be triggered in some places. Otherwise the snowpack is mostly well consolidated, and triggering deeper in the snowpack is scarcely to be expected. Individual glide avalanches are still possible."
    },
    {
-    "fi": "Syvemmällä vanhassa lumipeitteessä murtuma on mahdollinen enää hyvin yksittäisissä paikoissa, erityisesti ohuen lumen kohdissa ja syvyysvaihtumissa. Yksittäiset liukulumivyöryt ovat yhä mahdollisia. Ennusteessa ei uutta lunta (0 cm 2000 ja 3000 metrissä su klo 17 – ma klo 17).",
-    "en": "In deeper layers of the old snowpack, fractures can now be released only in very isolated cases, especially where the snow cover is shallow or at transitions from shallow to deep snow. Individual glide avalanches are still possible. No new snow in the forecast (0 cm at 2000 m and 3000 m, Sun 17:00 – Mon 17:00)."
+    "fi": "Sveitsin sääjaksolla ma klo 17 – ti klo 17 uutta lunta ei ennusteta (0 cm 2000 ja 3000 metrissä), tuuli luoteesta 30 km/h.",
+    "en": "In the Swiss weather period Mon 17:00 – Tue 17:00 no fresh snow is forecast (0 cm at 2000 m and 3000 m), with a north-westerly wind of 30 km/h."
    }
   ]
  },
@@ -1697,31 +1672,31 @@
  },
  "kuvat": {},
  "tulkinnat": {
-  "laadittu": "2026-12-28T10:01",
+  "laadittu": "2026-12-28T18:00",
   "laadittu_osat": {
-   "etusivu": "2026-12-28T10:01",
-   "yhteenveto": "2026-12-28T10:01",
-   "lumivyoryt": "2026-12-28T10:01",
-   "saa": "2026-12-28T10:01"
+   "etusivu": "2026-12-28T18:00",
+   "yhteenveto": "2026-12-28T18:00",
+   "lumivyoryt": "2026-12-28T18:00",
+   "saa": "2026-12-28T18:00"
   },
   "perustuu": {
-   "FR": "2026-12-27T16:00",
-   "IT": "2026-12-27T17:00",
-   "CH": "2026-12-28T08:00"
+   "FR": "2026-12-28T16:00",
+   "IT": "2026-12-28T17:00",
+   "CH": "2026-12-28T17:00"
   },
   "etusivu": [
    {
     "otsikko": {
-     "fi": "Riski: 2/5 korkealla",
-     "en": "Danger: 2/5 high up"
+     "fi": "Riski: 2/5 korkealla tiistaina",
+     "en": "Danger: 2/5 high up on Tuesday"
     },
     "lyhyt": {
-     "fi": "Kaikki kolme bulletiinia antavat korkealla vaaran 2/5, Ranskassa ja Italiassa alapuolella 1/5. Luku 2 ei tarkoita turvallista: yksittäinen laskija voi paikoin laukaista laatan.",
-     "en": "All three bulletins give danger 2/5 high up, with 1/5 below in France and Italy. Level 2 does not mean safe: a single skier can release a slab in some places."
+     "fi": "Illan bulletiinit tiistaille antavat korkealla vaaran 2/5 kaikissa kolmessa maassa, Ranskassa ja Italiassa alapuolella 1/5. Luku 2 ei tarkoita turvallista: laskija voi paikoin laukaista laatan.",
+     "en": "The evening bulletins for Tuesday give danger 2/5 high up in all three countries, with 1/5 below in France and Italy. Level 2 does not mean safe: a skier can release a slab in some places."
     },
     "teksti": {
-     "fi": "Maanantaina vaara on 2/5 korkealla kaikissa kolmessa bulletiinissa: Ranskassa ja Sveitsissä yli 2000 m, Italiassa yli 2400 m, ja Ranskassa sekä Italiassa alapuolella 1/5. Asteikolla 2/5 on kohtalainen vaara, ei pieni eikä turvallinen. Ranskassa tuulilaatat ovat enimmäkseen kokoa 1–2, mutta yli 2500 m haudattu heikko kerros voi laueta ketjussa ja kasvattaa vyöryn kokoon 3. Sveitsin aamubulletiinin mukaan vyöryt ovat enimmäkseen keskikokoisia ja yksittäinen laskija voi paikoin laukaista ne. Luku kuvaa aluetta yleisesti, ei kerro yksittäisen rinteen turvallisuutta.",
-     "en": "On Monday the danger is 2/5 high up in all three bulletins: above 2000 m in France and Switzerland, above 2400 m in Italy, and 1/5 below in France and Italy. On the scale, 2/5 is moderate danger, not low and not safe. In France the wind slabs are mostly size 1–2, but above 2500 m a buried weak layer can release in a cascade and grow the avalanche to size 3. According to the Swiss morning bulletin, avalanches are mostly medium-sized and a single skier can release them in some places. The level describes the area in general; it does not tell you whether an individual slope is safe."
+     "fi": "Tiistaina vaara on 2/5 korkealla kaikissa kolmessa bulletiinissa: Ranskassa yli 2100 m ja alla 1/5, Italiassa yli 2400 m ja alla 1/5, Sveitsissä ongelma on yli 2000 m eikä alapuolen lukua anneta. Asteikolla 2/5 on kohtalainen vaara, ei pieni eikä turvallinen. Ranskassa laatat ovat kokoa 1–2, mutta yli 2500 m haudattu heikko kerros voi laueta ketjussa ja kasvattaa vyöryn kokoon 3. Italiassa laatat ovat kokoa 2 ja Sveitsin mukaan laskija voi paikoin laukaista vyöryn. Luku kuvaa aluetta yleisesti, ei kerro yksittäisen rinteen turvallisuutta.",
+     "en": "On Tuesday the danger is 2/5 high up in all three bulletins: above 2100 m in France with 1/5 below, above 2400 m in Italy with 1/5 below, and in Switzerland the problem is above 2000 m with no level given below. On the scale, 2/5 is moderate danger, not low and not safe. In France the slabs are size 1–2, but above 2500 m a buried weak layer can release in a cascade and grow the avalanche to size 3. In Italy the slabs are size 2, and according to the Swiss bulletin a skier can release an avalanche in some places. The level describes the area in general; it does not tell you whether an individual slope is safe."
     }
    },
    {
@@ -1730,12 +1705,12 @@
      "en": "Where to be careful"
     },
     "lyhyt": {
-     "fi": "Varo tuulen kasaamaa lunta harjanteiden suojanpuolella ja kouruissa korkealla. Alempana pohjalaatta voi lähteä itsestään mihin aikaan tahansa.",
-     "en": "Watch for wind-deposited snow on lee sides of ridges and in gullies high up. Lower down, a full-depth glide slab can release on its own at any time."
+     "fi": "Varo tuulen kasaamaa lunta harjanteiden suojanpuolella ja kouruissa korkealla, myös kaukana harjanteista. Alempana pohjalaatta voi lähteä itsestään mihin aikaan tahansa.",
+     "en": "Watch for wind-deposited snow on lee sides of ridges and in gullies high up, also far from ridges. Lower down, a full-depth glide slab can release on its own at any time."
     },
     "teksti": {
-     "fi": "Pääongelma korkealla on tuulilaatta eli tuulen tiivistämä lumilaatta, joka voi murtua heikomman kerroksen päältä. Ranskassa niitä on eniten yli 2000 m itä-, pohjois- ja länsirinteillä ja yli 2600 m etelärinteillä, joskus kaukana harjanteista. Italiassa ongelma on yli 2400 m koillisesta lounaaseen kiertävillä rinteillä ja Sveitsissä erityisesti harjanteiden lähellä ja yli noin 2200 m varjorinteillä. Lunta keräävät kourut voivat näyttää parhailta laskupaikoilta, mutta Italian bulletiini varoittaa niiden olevan myös epävakaimpia ja maastoloukkuja. Alempana Ranskassa pohjalaatat voivat lähteä 1700–2400 m jyrkillä sileillä rinteillä kaikilla ilmansuunnilla, ja Italiassa märän lumen vyöryt ovat mahdollisia alle 2400 m jyrkillä etelä- ja lounaisrinteillä päivän lämmetessä.",
-     "en": "The main problem high up is wind slab: snow packed by the wind into a slab that can fracture over a weaker layer. In France they are mainly above 2000 m on east-, north- and west-facing slopes and above 2600 m on south-facing slopes, sometimes far from ridges. In Italy the problem is above 2400 m on slopes from north-east round to south-west, and in Switzerland especially near ridgelines and above about 2200 m on shady slopes. Gullies that collect snow can look like the best skiing, but the Italian bulletin warns they can also be the most unstable and act as terrain traps. Lower down in France, full-depth glide slabs can release between 1700 and 2400 m on steep smooth slopes of all aspects, and in Italy wet-snow avalanches are possible below 2400 m on steep south- and south-west-facing slopes as the day warms."
+     "fi": "Pääongelma korkealla on tuulilaatta eli tuulen tiivistämä lumilaatta, joka voi murtua heikomman kerroksen päältä. Ranskassa niitä on yli 2100 m länsi-, pohjois- ja itärinteillä ja yli 2600 m etelärinteillä, joskus kaukana harjanteista. Italiassa ongelma on yli 2400 m koillisesta lounaaseen kiertävillä rinteillä; siirtymät ohuesta syvään lumeen, esimerkiksi kouruihin mentäessä, ovat erityisen epäsuotuisia. Sveitsissä yli noin 2200 m pintakerrokset ovat paikoin yhä laukaistavissa. Alempana Ranskassa pohjalaatat voivat lähteä 1700–2400 m jyrkillä sileillä rinteillä kaikilla ilmansuunnilla, ja Italiassa päivän lämmetessä yksittäiset kostean ja märän lumen vyöryt ovat mahdollisia hyvin jyrkillä aurinkoisilla rinteillä.",
+     "en": "The main problem high up is wind slab: snow packed by the wind into a slab that can fracture over a weaker layer. In France they are above 2100 m on west-, north- and east-facing slopes and above 2600 m on south-facing slopes, sometimes far from ridges. In Italy the problem is above 2400 m on slopes from north-east round to south-west; transitions from a shallow to a deep snowpack, for example when entering gullies, are especially unfavourable. In Switzerland, above about 2200 m, weak layers near the surface can still be triggered in some places. Lower down in France, full-depth glide slabs can release between 1700 and 2400 m on steep smooth slopes of all aspects, and in Italy isolated moist and wet avalanches are possible on very steep sunny slopes as the day warms."
     }
    },
    {
@@ -1744,12 +1719,12 @@
      "en": "Snow"
     },
     "lyhyt": {
-     "fi": "Sveitsissä tuli yöllä muutama sentti kevyttä uutta lunta, jota tuuli kasaa suojanpuolelle. Laaksossa ja keskivuoristossa on jo plussaa, joten lumi kostuu alempana.",
-     "en": "A few centimetres of light new snow fell overnight in Switzerland and the wind is piling it onto lee slopes. It is already above freezing in the valley and mid-mountain, so the snow is getting moist lower down."
+     "fi": "Uutta lunta ei ole tulossa tiistaina. Korkealla lumi on tuulen kovettamaa ja harjanteet paljaita, suojaisissa painanteissa on yhä kevyttä lunta; alempana aamulla on murtuva jäätymiskuori.",
+     "en": "No fresh snow is coming on Tuesday. High up the snow is wind-packed and ridges are bare, with light snow still in sheltered bowls; lower down there is a breakable melt-freeze crust in the morning."
     },
     "teksti": {
-     "fi": "Sveitsin asemilla tuli yöllä muutama sentti uutta lunta: Glacier de l'Evolella lumensyvyys kasvoi vuorokaudessa 144 sentistä 150 senttiin, L'Ecreuleusella uusi lumi oli 4 cm ja La Creusaz'ssa 4 cm. Ranskan bulletiinin mukaan lumi on pysynyt kevyenä, joten tuuli siirtää sitä helposti ja laatat kasvavat yhä päivän mittaan. Lämpötila on noussut aamulla: Aiguilles Rouges +2,2 astetta klo 9, Les Praz +1,4 ja Dolonne +6,0 astetta klo 10, kun korkealla Midillä on yhä −8,5 astetta. L'Ecreuleusella lumen pinta oli klo 9.30 −0,3 astetta eli lähellä sulamista. Viimeisin vahvistettu kenttähavainto on 26.12. Fil infosta: liukuhalkeamia ja pohjalaattoja oli paljon laaksossa; tuoreempaa kenttätietoa ei ole vahvistettu tässä päivityksessä.",
-     "en": "A few centimetres of new snow fell overnight at the Swiss stations: at Glacier de l'Evole the snow depth grew from 144 cm to 150 cm in a day, and the new snow was 4 cm at L'Ecreuleuse and 4 cm at La Creusaz. According to the French bulletin the snow has stayed light, so the wind moves it easily and the slabs keep growing during the day. Temperatures have risen this morning: Aiguilles Rouges +2.2 degrees at 09:00, Les Praz +1.4 and Dolonne +6.0 degrees at 10:00, while the Midi is still −8.5 degrees high up. At L'Ecreuleuse the snow surface was −0.3 degrees at 09:30, close to melting. The latest confirmed field observation is from the 26 December Fil info: there were many glide cracks and full-depth glide slabs in the valley; no newer field information has been confirmed in this update."
+     "fi": "Ranskan bulletiinin mukaan yli 3000 m lumi on tuulen kovettamaa ja monet alueet tuulen paljastamia, usein hyvin kovaa tai jäistä; kevyttä lunta on vain harvoissa suojaisissa painanteissa. Varjorinteillä 2000–3000 m pinnalla on 10–20 cm mehevää lunta. Alempana tiistaiaamuna on suksien alla murtuva jäätymiskuori, joka pehmenee päivän mittaan. Mittauksissa Glacier de l’Evolella lumensyvyys oli klo 17.30 146 cm, vuorokautta aiemmin 153 cm, eli lumi on painunut; L’Ecreuleusella syvyys on 164 cm ja lumen pinta −15,0 astetta klo 17.30, kun päivällä pinta kävi −0,3 asteessa. Viimeisin vahvistettu kenttähavainto on 26.12. Fil infosta liukuhalkeamista ja pohjalaatoista; tuoreempaa kenttätietoa ei ole vahvistettu tässä päivityksessä.",
+     "en": "According to the French bulletin, above 3000 m the snow is wind-packed and many areas are scoured by the wind, often very hard or icy; light snow remains only in a few sheltered bowls. On shady slopes between 2000 and 3000 m there is 10–20 cm of loose snow at the surface. Lower down on Tuesday morning there is a melt-freeze crust that breaks under skis and softens during the day. In the measurements, the snow depth at Glacier de l’Evole was 146 cm at 17:30, compared with 153 cm a day earlier, so the snow has settled; at L’Ecreuleuse the depth is 164 cm and the snow surface was −15.0 degrees at 17:30, after reaching −0.3 degrees during the day. The latest confirmed field observation is from the 26 December Fil info about glide cracks and full-depth glide slabs; no newer field information has been confirmed in this update."
     }
    },
    {
@@ -1758,12 +1733,12 @@
      "en": "Weather and wind"
     },
     "lyhyt": {
-     "fi": "Mitattu tuuli on korkealla kovaa ja suunta vaihtelee: Midi lännestä 35 km/h, Helbronner pohjoisesta 44 km/h, Botsalet pohjoisluoteesta 54 km/h. Ennuste lupaa iltapäivällä selkenemisiä ja nollarajan nousun 2500 metriin.",
-     "en": "The measured wind is strong high up and the direction varies: 35 km/h from the west at the Midi, 44 km/h from the north at Helbronner and 54 km/h from the north-north-west at Botsalet. The forecast promises clearer spells in the afternoon and the freezing level rising to 2500 m."
+     "fi": "Mitattu tuuli oli maanantai-iltana korkealla yhä kovaa ja suunta vaihteli: Midi pohjoisluoteesta 30 km/h, Botsalet pohjoisluoteesta 57 km/h, Helbronner lännestä 18 km/h. Ennuste lupaa tiistaiksi aurinkoa, nollarajan noin 2700 metriin eikä uutta lunta.",
+     "en": "The measured wind was still strong high up on Monday evening and the direction varied: 30 km/h from the north-north-west at the Midi, 57 km/h from the north-north-west at Botsalet and 18 km/h from the west at Helbronner. The forecast promises sunshine on Tuesday, a freezing level around 2700 m and no fresh snow."
     },
     "teksti": {
-     "fi": "Mittaukset klo 9.30–10.01: Aiguille du Midi lännestä 35 km/h, puuskat 48 km/h; Helbronner pohjoisesta 44 km/h; Botsalet pohjoisluoteesta 54 km/h, vaikka klo 8.01 siellä mitattiin vielä 97 km/h; Aiguilles Rouges'lla heikko etelätuuli 4 km/h ja laaksossa lähes tyyntä. Suunnan vaihtelu asemien välillä ja aamun aikana tarkoittaa, että lunta on voinut kertyä useammalle suojanpuolelle kuin yksi tuulilukema antaa ymmärtää. Tämä on mittaus, ei ennuste. Ennusteessa Ranskan bulletiini lupaa maanantaille pilvilauttoja ja hyviä selkenemisiä etenkin iltapäivällä, nollarajan nousun 2000 metristä 2500 metriin iltaan mennessä ja 4000 metrissä aamulla 90 km/h pohjoisesta, iltapäivällä 80 km/h luoteesta ja illalla 60 km/h. Asemien lukemat eivät ole sama asia kuin harjanteen tuuli, joten ennustetta ei voi kumota yhdellä asemalla.",
-     "en": "Measurements at 09:30–10:01: Aiguille du Midi 35 km/h from the west, gusting 48 km/h; Punta Helbronner 44 km/h from the north; Botsalet 54 km/h from the north-north-west, although 97 km/h was still measured there at 08:01; a light southerly wind of 4 km/h at Aiguilles Rouges and almost calm in the valley. The direction varying between stations and during the morning means snow may have accumulated on more lee aspects than a single wind reading suggests. These are measurements, not a forecast. In the forecast, the French bulletin promises cloud banks on Monday with good clear spells especially in the afternoon, the freezing level rising from 2000 m to 2500 m by the evening, and at 4000 m 90 km/h from the north in the morning, 80 km/h from the north-west in the afternoon and 60 km/h in the evening. Station readings are not the same as the wind on a ridge, so one station does not cancel the forecast."
+     "fi": "Mittaukset klo 17.30–18: Aiguille du Midi −9,8 astetta, pohjoisluoteesta 30 km/h, puuskat 63 km/h; Botsalet pohjoisluoteesta 57 km/h; Helbronner lännestä 18 km/h; Grand St-Bernard kaakosta 33 km/h, puuskat 55 km/h; Aiguilles Rouges +1,3 astetta heikossa länsituulessa ja laaksossa Les Praz +1,8, Dolonne +5,0 astetta tyynessä. Aamulla Midillä tuuli oli pohjoisesta ja puuskat 78 km/h, aamupäivällä lännestä, joten lunta on voinut kertyä useammalle suojanpuolelle kuin yksi lukema antaa ymmärtää. Tämä on mittaus, ei ennuste. Ennusteessa tiistai on aurinkoinen ja leuto, nollaraja 2600–2700 m, 4000 metrissä tuuli 40–55 km/h ja uutta lunta 0 cm; Italiassa 3000 m heikkoa tai kohtalaista luoteistuulta, illalla länteen. Keskiviikkona pilvistyy ja länsituuli voimistuu korkealla.",
+     "en": "Measurements at 17:30–18:00: Aiguille du Midi −9.8 degrees, 30 km/h from the north-north-west gusting 63 km/h; Botsalet 57 km/h from the north-north-west; Punta Helbronner 18 km/h from the west; Grand St-Bernard 33 km/h from the south-east gusting 55 km/h; Aiguilles Rouges +1.3 degrees in a light westerly wind, and in the valley Les Praz +1.8 and Dolonne +5.0 degrees and calm. In the morning the wind at the Midi was northerly gusting 78 km/h and late in the morning westerly, so snow may have accumulated on more lee aspects than a single reading suggests. These are measurements, not a forecast. In the forecast, Tuesday is sunny and mild with the freezing level at 2600–2700 m, wind of 40–55 km/h at 4000 m and 0 cm of fresh snow; in Italy light to moderate north-westerly wind at 3000 m, turning westerly in the evening. On Wednesday it clouds over and the westerly wind strengthens high up."
     }
    },
    {
@@ -1772,19 +1747,19 @@
      "en": "What this means in practice"
     },
     "teksti": {
-     "fi": "Reitinvalinnassa tarvitaan huolellisuutta, kuten Sveitsin bulletiini sanoo. Vältä tuulen kasaamia kertymiä ja kouruja korkealla, äläkä luota siihen, että alempi 1/5 tai tyyni laakso tekisi rinteestä turvallisen: pohjalaatta voi lähteä itsestään ja märän lumen ongelma kasvaa päivän lämmetessä. Halkeamat suksien alla ja tuulen kuljettama lumi ovat hälytysmerkkejä. Osa tiedoista puuttuu: Mont de la Saxen mittaukset klo 5 jälkeen, Grand St-Bernardin nykyarvo sekä Lognanin ja La Flégèren lumensyvyydet, joten kuva ei ole täydellinen. Tarkista alkuperäiset bulletiinit ja olosuhteet paikan päällä; tämä sivu ei arvioi yksittäisen rinteen turvallisuutta. Tiistaiksi vaaran odotetaan pysyvän ennallaan.",
-     "en": "Meticulous route selection is called for, as the Swiss bulletin puts it. Avoid wind-deposited accumulations and gullies high up, and do not rely on the lower 1/5 or a calm valley making a slope safe: a glide slab can release on its own and the wet-snow problem grows as the day warms. Cracks under your skis and snow being blown by the wind are alarm signs. Some data are missing: Mont de la Saxe measurements after 05:00, the current Grand St-Bernard value, and the snow depths at Lognan and La Flégère, so the picture is not complete. Check the original bulletins and the conditions on site; this page does not assess the safety of an individual slope. For Tuesday the danger is expected to persist unchanged."
+     "fi": "Huolellinen reitinvalinta on tarpeen, kuten Sveitsin bulletiini sanoo. Vältä tuulen kasaamia kertymiä ja kouruja korkealla, äläkä luota siihen, että alempi 1/5, aurinkoinen sää tai tyyni laakso tekisi rinteestä turvallisen: pohjalaatta voi lähteä itsestään ja märän lumen ongelma kasvaa päivän lämmetessä. Halkeamat suksien alla ja tuulen kuljettama lumi ovat hälytysmerkkejä, ja jyrkässä maastossa on kaatumisvaara kovalla kuorella. Osa tiedoista puuttuu: Lognanin ja La Flégèren lumensyvyydet sekä tuore Fil info -kenttätieto, joten kuva ei ole täydellinen. Tarkista alkuperäiset bulletiinit ja olosuhteet paikan päällä; tämä sivu ei arvioi yksittäisen rinteen turvallisuutta. Keskiviikoksi vaaran odotetaan pysyvän ennallaan Italiassa ja Sveitsissä, Ranskassa nousevan hieman korkealla.",
+     "en": "Careful route selection is called for, as the Swiss bulletin puts it. Avoid wind-deposited accumulations and gullies high up, and do not rely on the lower 1/5, sunny weather or a calm valley making a slope safe: a glide slab can release on its own and the wet-snow problem grows as the day warms. Cracks under your skis and snow being blown by the wind are alarm signs, and in steep terrain there is a danger of falling on the hard crust. Some data are missing: the snow depths at Lognan and La Flégère and fresh Fil info field information, so the picture is not complete. Check the original bulletins and the conditions on site; this page does not assess the safety of an individual slope. For Wednesday the danger is expected to persist in Italy and Switzerland and to rise slightly at altitude in France."
     }
    }
   ],
   "yhteenveto": [
    {
-    "fi": "Maanantaina riski on 2/5 korkealla kaikissa kolmessa bulletiinissa: Ranskassa ja Sveitsissä yli 2000 m, Italiassa yli 2400 m, alapuolella 1/5. Bulletiinit eivät ole muuttuneet aamun jälkeen; Sveitsin klo 8 aamubulletiini on tuorein. Pääongelmat ovat tuulilaatat korkealla ja pohjalaatat alempana.",
-    "en": "On Monday the danger is 2/5 high up in all three bulletins: above 2000 m in France and Switzerland, above 2400 m in Italy, with 1/5 below. The bulletins have not changed since the morning; the Swiss 08:00 morning bulletin is the latest. The main problems are wind slabs high up and full-depth glide slabs lower down."
+    "fi": "Illan bulletiinit tiistaille: riski 2/5 korkealla kaikissa kolmessa, Ranskassa yli 2100 m (alla 1/5), Italiassa yli 2400 m (alla 1/5) ja Sveitsissä yli 2000 m. Pääongelma on tuulilaatta korkealla, alempana pohjalaatat ja märkä lumi.",
+    "en": "The evening bulletins for Tuesday: danger 2/5 high up in all three, in France above 2100 m (1/5 below), in Italy above 2400 m (1/5 below) and in Switzerland above 2000 m. The main problem is wind slab high up, with glide avalanches and wet snow lower down."
    },
    {
-    "fi": "Korkealla tuulee yhä kovaa ja suunta vaihtelee: Midillä lännestä 35 km/h, puuskat 48 km/h, Helbronnerilla pohjoisesta 44 km/h ja Botsaletissa pohjoisluoteesta 54 km/h. Laaksossa lämpenee, Dolonnessa +6,0 astetta. Sveitsissä tuli yöllä muutama sentti uutta lunta.",
-    "en": "The wind is still strong high up and the direction varies: 35 km/h from the west at the Midi gusting 48 km/h, 44 km/h from the north at Punta Helbronner and 54 km/h from the north-north-west at Botsalet. The valley is warming, with +6.0 degrees at Dolonne. A few centimetres of new snow fell overnight in Switzerland."
+    "fi": "Maanantai-iltana korkealla tuuli yhä: Midillä pohjoisluoteesta 30 km/h, puuskat 63 km/h, Botsaletissa pohjoisluoteesta 57 km/h ja Helbronnerilla lännestä 18 km/h. Laaksossa on leutoa, Dolonnessa +5,0 astetta. Tiistai on ennusteen mukaan aurinkoinen, nollaraja noin 2700 m, uutta lunta ei tule.",
+    "en": "On Monday evening it was still windy high up: 30 km/h from the north-north-west at the Midi gusting 63 km/h, 57 km/h from the north-north-west at Botsalet and 18 km/h from the west at Punta Helbronner. The valley is mild, with +5.0 degrees at Dolonne. Tuesday is forecast sunny, with the freezing level around 2700 m and no fresh snow."
    },
    {
     "fi": "Fil infon tuoreinta tilaa ei voitu vahvistaa tässä päivityksessä; sivulla näkyvä uusin vahvistettu merkintä on 26.12. liukuhalkeamista ja pohjalaatoista.",
@@ -1793,40 +1768,40 @@
   ],
   "lumivyoryt": [
    {
-    "fi": "Ranskassa riski on 2/5 yli 2000 m ja 1/5 alle. Tuulilaatat ovat pääasiassa yli 2600 m etelärinteillä ja yli 2000 m itä-, pohjois- ja länsirinteillä, koko 1–2; yli 2500 m haudattu heikko kerros voi laueta ketjussa ja kasvattaa vyöryn kokoon 3. Pohjalaatat voivat lähteä 1700–2400 metrissä kaikilla ilmansuunnilla, koko 2, harvoin 3.",
-    "en": "In France the danger is 2/5 above 2000 m and 1/5 below. Wind slabs are mainly above 2600 m on south-facing slopes and above 2000 m on east-, north- and west-facing slopes, size 1–2; above 2500 m a buried weak layer can release in a cascade and grow the avalanche to size 3. Full-depth glide slabs can release between 1700 and 2400 m on all aspects, size 2, rarely 3."
+    "fi": "Ranskassa riski on tiistaina 2/5 yli 2100 m ja 1/5 alle. Tuulilaatat ovat yli 2100 m länsi-, pohjois- ja itärinteillä ja yli 2600 m etelärinteillä, koko 1–2, joskus kaukana harjanteista; yli 2500 m haudattu heikko kerros voi laueta ketjussa ja kasvattaa vyöryn kokoon 3. Pohjalaatat voivat lähteä 1700–2400 metrissä kaikilla ilmansuunnilla, koko 2, harvoin 3.",
+    "en": "In France the danger on Tuesday is 2/5 above 2100 m and 1/5 below. Wind slabs are above 2100 m on west-, north- and east-facing slopes and above 2600 m on south-facing slopes, size 1–2, sometimes far from ridges; above 2500 m a buried weak layer can release in a cascade and grow the avalanche to size 3. Full-depth glide slabs can release between 1700 and 2400 m on all aspects, size 2, rarely 3."
    },
    {
-    "fi": "Italiassa riski on 2/5 yli 2400 m tuulilaattojen vuoksi ja 1/5 alle, missä märkä lumi on ongelmana etelä- ja lounaisrinteillä päivän lämmetessä. Sveitsissä riski on 2/5 yli 2000 m: pienen uuden lumen ja luoteistuulen tuulilaatat ovat enimmäkseen pieniä harjanteiden lähellä, vyöryt enimmäkseen keskikokoisia, ja yksittäinen laskija voi paikoin laukaista ne.",
-    "en": "In Italy the danger is 2/5 above 2400 m because of wind slabs and 1/5 below, where wet snow is the problem on south- and south-west-facing slopes as the day warms. In Switzerland the danger is 2/5 above 2000 m: the wind slabs from a small amount of new snow and north-westerly wind are mostly small near ridgelines, avalanches mostly medium-sized, and a single skier can release them in some places."
+    "fi": "Italiassa riski on 2/5 yli 2400 m kovien tuulilaattojen vuoksi (koko 2) ja 1/5 alle; päivän lämmetessä yksittäiset kostean ja märän lumen vyöryt ovat mahdollisia hyvin jyrkillä aurinkoisilla rinteillä. Sveitsissä riski on 2/5 yli 2000 m: yli noin 2200 m pintakerrokset ovat paikoin yhä laukaistavissa, muuten lumipeite on enimmäkseen hyvin tiivistynyt.",
+    "en": "In Italy the danger is 2/5 above 2400 m because of hard wind slabs (size 2) and 1/5 below; as the day warms, isolated moist and wet avalanches are possible on very steep sunny slopes. In Switzerland the danger is 2/5 above 2000 m: above about 2200 m weak layers near the surface can still be triggered in places, otherwise the snowpack is mostly well consolidated."
    },
    {
-    "fi": "Mittaukset tukevat bulletiineja: tuuli on voimakasta korkealla ja suunta on vaihdellut aamun aikana pohjoisen ja lännen välillä, joten kertymiä voi olla usealla suojanpuolella. Tiistaiksi vaaran odotetaan pysyvän ennallaan.",
-    "en": "The measurements support the bulletins: the wind is strong high up and the direction has varied between north and west during the morning, so accumulations may exist on several lee aspects. For Tuesday the danger is expected to persist unchanged."
+    "fi": "Mittaukset tukevat bulletiineja: tuuli on voimakasta korkealla ja suunta on vaihdellut päivän aikana pohjoisen, lännen ja luoteen välillä, joten kertymiä voi olla usealla suojanpuolella. Keskiviikoksi vaaran odotetaan pysyvän ennallaan Italiassa ja Sveitsissä, Ranskassa nousevan hieman korkealla.",
+    "en": "The measurements support the bulletins: the wind is strong high up and the direction has varied between north, west and north-west during the day, so accumulations may exist on several lee aspects. For Wednesday the danger is expected to persist in Italy and Switzerland and to rise slightly at altitude in France."
    }
   ],
   "saa": [
    {
-    "fi": "Maanantaina paljon pilvilauttoja eri korkeuksilla ja hyviä selkenemisiä etenkin iltapäivällä. Nollaraja nousee ennusteen mukaan 2000 metristä 2500 metriin iltaan mennessä.",
-    "en": "On Monday many cloud banks at different altitudes with good clear spells especially in the afternoon. According to the forecast, the freezing level rises from 2000 m to 2500 m by the evening."
+    "fi": "Tiistai on aurinkoinen ja leuto. Nollaraja on 2600–2700 m, 2000 metrissä −4/+3 astetta ja 4000 metrissä −9/−7 astetta. Uutta lunta ei ennusteta.",
+    "en": "Tuesday is sunny and mild. The freezing level is 2600–2700 m, with −4/+3 degrees at 2000 m and −9/−7 degrees at 4000 m. No fresh snow is forecast."
    },
    {
-    "fi": "Ennuste: 4000 metrissä 90 km/h pohjoisesta aamulla, 80 km/h luoteesta iltapäivällä ja 60 km/h illalla. Mitattu klo 9.30–10.01: Midi lännestä 35 km/h, puuskat 48 km/h, Helbronner pohjoisesta 44 km/h, Botsalet pohjoisluoteesta 54 km/h, Rouges +2,2 astetta heikossa etelätuulessa ja laaksossa lähes tyyntä, Les Praz +1,4 ja Dolonne +6,0 astetta.",
-    "en": "Forecast: 90 km/h from the north at 4000 m in the morning, 80 km/h from the north-west in the afternoon and 60 km/h in the evening. Measured at 09:30–10:01: the Midi 35 km/h from the west gusting 48 km/h, Punta Helbronner 44 km/h from the north, Botsalet 54 km/h from the north-north-west, Aiguilles Rouges +2.2 degrees in a light southerly wind, and almost calm in the valley with Les Praz +1.4 and Dolonne +6.0 degrees."
+    "fi": "Ennuste: 4000 metrissä tuuli 40–55 km/h, Italiassa 3000 m heikkoa tai kohtalaista luoteistuulta kääntyen illalla länteen, Sveitsissä luoteesta 30 km/h. Mitattu maanantai-iltana klo 17.30–18: Midi −9,8 astetta, pohjoisluoteesta 30 km/h, puuskat 63 km/h; Botsalet pohjoisluoteesta 57 km/h; Helbronner lännestä 18 km/h; Rouges +1,3 astetta, Les Praz +1,8 ja Dolonne +5,0 astetta.",
+    "en": "Forecast: wind of 40–55 km/h at 4000 m, in Italy light to moderate north-westerly wind at 3000 m turning westerly in the evening, and 30 km/h from the north-west in Switzerland. Measured on Monday evening at 17:30–18:00: the Midi −9.8 degrees, 30 km/h from the north-north-west gusting 63 km/h; Botsalet 57 km/h from the north-north-west; Punta Helbronner 18 km/h from the west; Aiguilles Rouges +1.3 degrees, Les Praz +1.8 and Dolonne +5.0 degrees."
    },
    {
-    "fi": "Tiistai on melko aurinkoinen. Osa tiedoista puuttuu: Mont de la Saxen mittaukset klo 5 jälkeen, Grand St-Bernardin nykyarvo sekä Lognanin ja La Flégèren lumensyvyydet.",
-    "en": "Tuesday is fairly sunny. Some data are missing: Mont de la Saxe measurements after 05:00, the current Grand St-Bernard value, and the snow depths at Lognan and La Flégère."
+    "fi": "Keskiviikkona pilvistyy ja länsituuli voimistuu korkealla; torstaista alkaen sateita ja lumiraja laskee. Osa tiedoista puuttuu: Lognanin ja La Flégèren lumensyvyydet.",
+    "en": "On Wednesday it clouds over and the westerly wind strengthens high up; from Thursday precipitation arrives and the snowline falls. Some data are missing: the snow depths at Lognan and La Flégère."
    }
   ]
  },
  "lumipeite": {
-  "paivitetty": "2026-12-28T09:30",
+  "paivitetty": "2026-12-28T17:30",
   "raja": 10,
   "asemat": [
    {
     "id": "fnh2",
-    "hs": 166,
+    "hs": 164,
     "hs_luotettava": true,
     "anturit": [
      {
@@ -1846,19 +1821,19 @@
      },
      {
       "cm": 100,
-      "t": -3.8,
+      "t": -3.7,
       "lumessa": true
      }
     ],
     "pinta": {
-     "t": -0.3,
+     "t": -15.0,
      "min24": -15.7,
      "max24": -0.3
     },
     "ilma": {
-     "t": 2.5,
+     "t": -0.3,
      "min24": -6.0,
-     "max24": 2.9
+     "max24": 3.1
     },
     "kerrokset": [
      {
@@ -1874,19 +1849,19 @@
      {
       "ala": 50,
       "yla": 100,
-      "g": 2.2
+      "g": 2.0
      },
      {
       "ala": 100,
       "yla": "pinta",
-      "g": -5.3,
-      "g_yo": 18.0
+      "g": 17.7,
+      "g_yo": 18.8
      }
     ]
    },
    {
     "id": "bov2",
-    "hs": 32,
+    "hs": 31,
     "hs_luotettava": false,
     "anturit": [
      {
@@ -1896,45 +1871,45 @@
      },
      {
       "cm": 25,
-      "t": -1.4,
+      "t": -1.5,
       "lumessa": true
      },
      {
       "cm": 50,
-      "t": -3.1,
+      "t": -3.0,
       "lumessa": true
      },
      {
       "cm": 100,
-      "t": -1.0,
+      "t": -3.3,
       "lumessa": false
      }
     ],
     "pinta": {
-     "t": -2.0,
+     "t": -8.8,
      "min24": -13.2,
      "max24": -1.9
     },
     "ilma": {
      "t": -1.1,
-     "min24": -8.5,
-     "max24": 0.5
+     "min24": -7.8,
+     "max24": 0.6
     },
     "kerrokset": [
      {
       "ala": 0,
       "yla": 25,
-      "g": 6.4
+      "g": 6.8
      },
      {
       "ala": 25,
       "yla": 50,
-      "g": 6.8
+      "g": 6.0
      }
     ],
     "huom": {
-     "fi": "50 cm:n anturi on lumen sisällä, vaikka syvyysmittari näyttää 32 cm. Lunta on siis anturien kohdalla enemmän kuin syvyysmittarin alla, joten pinnan korkeutta ei tiedetä eikä ylintä kerrosta voi laskea.",
-     "en": "The 50 cm sensor is inside the snow although the depth gauge reads 32 cm. So there is more snow at the sensors than under the depth gauge, the height of the surface is unknown, and the top layer cannot be calculated."
+     "fi": "50 cm:n anturi on lumen sisällä, vaikka syvyysmittari näyttää 31 cm. Lunta on siis anturien kohdalla enemmän kuin syvyysmittarin alla, joten pinnan korkeutta ei tiedetä eikä ylintä kerrosta voi laskea.",
+     "en": "The 50 cm sensor is inside the snow although the depth gauge reads 31 cm. So there is more snow at the sensors than under the depth gauge, the height of the surface is unknown, and the top layer cannot be calculated."
     }
    }
   ],
@@ -2002,7 +1977,7 @@
   ]
  },
  "havainnot": {
-  "paivitetty": "2026-12-28T10:01",
+  "paivitetty": "2026-12-28T18:00",
   "jakso": [
    "2026-12-21",
    "2026-12-28"
@@ -2048,7 +2023,7 @@
     "linkki": "http://www.data-avalanche.org/avalanche/1798116886455"
    }
   ],
-  "profiileja_sveitsissa": 26,
+  "profiileja_sveitsissa": 32,
   "ilmoituksia_syotteessa": 20,
   "syotteen_paivat": [
    "2026-12-24",
