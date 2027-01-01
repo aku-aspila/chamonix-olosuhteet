@@ -1,17 +1,17 @@
 {
- "asemat_paivitetty": "2027-01-01T18:00",
+ "asemat_paivitetty": "2027-01-01T19:00",
  "paivitysajat": {
-  "lyhyesti": "2027-01-01T18:00",
+  "lyhyesti": "2027-01-01T19:00",
   "bulletiinit": "2027-01-01T17:00",
-  "tilannekuva": "2027-01-01T18:00",
+  "tilannekuva": "2027-01-01T19:00",
   "saa": "2027-01-01T17:00",
   "lumi": "2027-01-01T16:00",
   "kentalta": "2026-12-26",
-  "asemat": "2027-01-01T18:00",
-  "historia": "2027-01-01T18:00",
-  "paivittain": "2027-01-01T18:00",
-  "lumipeite": "2027-01-01T17:30",
-  "havainnot": "2027-01-01T18:00",
+  "asemat": "2027-01-01T19:00",
+  "historia": "2027-01-01T19:00",
+  "paivittain": "2027-01-01T19:00",
+  "lumipeite": "2027-01-01T18:30",
+  "havainnot": "2027-01-01T19:00",
   "webcamit": null,
   "windy": null
  },
@@ -27,7 +27,7 @@
    },
    "alku": "2027-01-01T16:00:00+01:00",
    "loppu": null,
-   "vahvistettu": "2027-01-01T18:00:00+01:00",
+   "vahvistettu": "2027-01-01T19:00:00+01:00",
    "lahde": "Météo-France, vigilance",
    "linkki": "https://vigilance.meteofrance.fr/fr",
    "lahde_tyyppi": "viranomainen",
@@ -43,8 +43,8 @@
   "en": "On Thursday the danger was 3/5 above 1800 m in France, 2/5 above the treeline in Italy and 3/5 above 2000 m in Switzerland. On Friday it rose during the day to 4/5, and on Saturday it stays high (4/5) in all three countries as snowfall continues. On Sunday the natural-avalanche danger decreases slowly, but large human-triggered avalanches are still possible."
  },
  "tulkinta": {
-  "fi": "Lauantaina vaara on suuri (4/5) kaikissa kolmessa maassa ja Ranskassa on oranssi varoitus. Tuoreen lumen tuulilaatat ovat hyvin reaktiivisia kaikilla ilmansuunnilla, myös metsässä, ja suuria itsestään lähteviä vyöryjä odotetaan. Perjantai-iltana myrsky jatkui korkealla (Midillä puuskat 115 km/h); lauantaina lumisade jatkuu mutta tuuli heikkenee Ranskassa.",
-  "en": "On Saturday the danger is high (4/5) in all three countries and France has an orange warning. Wind slabs in fresh snow are very reactive on all aspects, also in forest, and large natural avalanches are expected. On Friday evening the storm continued high up (gusts of 115 km/h at the Midi); on Saturday snowfall continues but the wind weakens in France."
+  "fi": "Lauantaina vaara on suuri (4/5) kaikissa kolmessa maassa ja Ranskassa on oranssi varoitus. Tuoreen lumen tuulilaatat ovat hyvin reaktiivisia kaikilla ilmansuunnilla, myös metsässä, ja suuria itsestään lähteviä vyöryjä odotetaan. Perjantai-iltana myrsky jatkui korkealla (Midillä puuskat 104 km/h, Portaletilla 117 km/h); lauantaina lumisade jatkuu mutta tuuli heikkenee Ranskassa.",
+  "en": "On Saturday the danger is high (4/5) in all three countries and France has an orange warning. Wind slabs in fresh snow are very reactive on all aspects, also in forest, and large natural avalanches are expected. On Friday evening the storm continued high up (gusts of 104 km/h at the Midi, 117 km/h at Le Portalet); on Saturday snowfall continues but the wind weakens in France."
  },
  "bulletiinit": [
   {
@@ -443,12 +443,12 @@
    "lahde": "Météo60",
    "linkki": "https://www.meteo60.fr/stations-releves/station-jour?station_id=--74056006&date=26%2F12%2F2026",
    "nyt": {
-    "klo": "17.42",
-    "lampo": -12.9,
+    "klo": "18.42",
+    "lampo": -13.5,
     "suunta": "E",
     "asteet": 80,
     "tuuli": 24,
-    "puuska": 115
+    "puuska": 104
    },
    "vrk": {
     "min": -22.1,
@@ -479,12 +479,12 @@
     "en": "France"
    },
    "nyt": {
-    "klo": "17",
+    "klo": "18",
     "lampo": -6.2,
-    "suunta": "NNW",
-    "asteet": 340,
-    "tuuli": 29,
-    "puuska": 84
+    "suunta": "ESE",
+    "asteet": 120,
+    "tuuli": 36,
+    "puuska": 104
    },
    "vrk": {
     "min": -13.8,
@@ -510,12 +510,12 @@
    "lahde": "Météo60",
    "linkki": "https://www.meteo60.fr/stations-releves/station-jour?station_id=--74056405&date=26%2F12%2F2026",
    "nyt": {
-    "klo": "17",
-    "lampo": -5.5,
+    "klo": "18",
+    "lampo": -5.8,
     "suunta": "SSW",
-    "asteet": 210,
-    "tuuli": 47,
-    "puuska": 90
+    "asteet": 200,
+    "tuuli": 36,
+    "puuska": 84
    },
    "vrk": {
     "min": -11.4,
@@ -580,11 +580,11 @@
     "en": "France"
    },
    "nyt": {
-    "klo": "17.48",
-    "lampo": -2.0,
-    "suunta": "W",
-    "asteet": 260,
-    "tuuli": 6,
+    "klo": "18.48",
+    "lampo": -1.0,
+    "suunta": "WSW",
+    "asteet": 250,
+    "tuuli": 7,
     "puuska": 20
    },
    "vrk": {
@@ -613,8 +613,8 @@
     "en": "France"
    },
    "nyt": {
-    "klo": "17.48",
-    "lampo": -1.2,
+    "klo": "18.48",
+    "lampo": -0.7,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -642,12 +642,12 @@
    "lahde": "Météo60",
    "linkki": "https://www.meteo60.fr/stations-releves/station-jour?station_id=-07469-74056001&date=26%2F12%2F2026",
    "nyt": {
-    "klo": "17.48",
-    "lampo": -1.3,
+    "klo": "18.48",
+    "lampo": -1.0,
     "suunta": "W",
-    "asteet": 260,
+    "asteet": 280,
     "tuuli": 2,
-    "puuska": 4
+    "puuska": 6
    },
    "vrk": {
     "min": -4.0,
@@ -676,11 +676,11 @@
    "lahde": "Skyway Monte Bianco",
    "linkki": "https://www.montebianco.com/it/webcam-e-meteo",
    "nyt": {
-    "klo": "17.08",
-    "lampo": -12.2,
-    "suunta": "SW",
-    "asteet": 223,
-    "tuuli": 24
+    "klo": "18.18",
+    "lampo": -11.8,
+    "suunta": "ESE",
+    "asteet": 111,
+    "tuuli": 22
    },
    "vrk": null,
    "lat": 45.8457,
@@ -700,21 +700,21 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.00",
-    "lampo": -9.7,
+    "klo": "19.00",
+    "lampo": -8.6,
     "suunta": null,
     "tuuli": null
    },
    "vrk": {
     "min": -15.3,
-    "max": -9.6,
+    "max": -8.6,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 132,
-    "nyt": 153
+    "ennen": 133,
+    "nyt": 148
    }
   },
   {
@@ -730,11 +730,11 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.00",
-    "lampo": -11.2,
-    "suunta": "ESE",
-    "asteet": 104,
-    "tuuli": 14
+    "klo": "19.00",
+    "lampo": -10.8,
+    "suunta": "SE",
+    "asteet": 146,
+    "tuuli": 3
    },
    "vrk": {
     "min": -12.9,
@@ -757,21 +757,21 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.00",
-    "lampo": -5.9,
-    "suunta": "SE",
-    "asteet": 135,
+    "klo": "19.00",
+    "lampo": -5.3,
+    "suunta": "NW",
+    "asteet": 305,
     "tuuli": 10
    },
    "vrk": {
     "min": -11.4,
-    "max": -5.9,
+    "max": -5.3,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 76,
+    "ennen": 78,
     "nyt": 105
    }
   },
@@ -788,11 +788,11 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.00",
-    "lampo": -9.5,
-    "suunta": "S",
-    "asteet": 170,
-    "tuuli": 5
+    "klo": "19.00",
+    "lampo": -9.4,
+    "suunta": "NE",
+    "asteet": 51,
+    "tuuli": 0
    },
    "vrk": {
     "min": -11.4,
@@ -803,7 +803,7 @@
    },
    "lumi": {
     "ennen": 127,
-    "nyt": 176
+    "nyt": 184
    },
    "paa": true
   },
@@ -820,22 +820,22 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.00",
-    "lampo": -8.3,
-    "suunta": "W",
-    "asteet": 262,
-    "tuuli": 21
+    "klo": "19.00",
+    "lampo": -7.6,
+    "suunta": "NW",
+    "asteet": 310,
+    "tuuli": 12
    },
    "vrk": {
     "min": -10.9,
-    "max": -7.9,
+    "max": -7.6,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
-    "ennen": 82,
-    "nyt": 65
+    "ennen": 84,
+    "nyt": 70
    }
   },
   {
@@ -851,14 +851,14 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.00",
-    "lampo": -4.4,
+    "klo": "19.00",
+    "lampo": -3.5,
     "suunta": null,
     "tuuli": null
    },
    "vrk": {
     "min": -9.2,
-    "max": -4.4,
+    "max": -3.5,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -875,11 +875,11 @@
    "lahde": "Centro Funzionale",
    "linkki": "https://presidi2.regione.vda.it/str_dataview_station/1200",
    "nyt": {
-    "klo": "18.00",
-    "lampo": -8.3,
+    "klo": "19.00",
+    "lampo": -8.2,
     "suunta": "SW",
-    "asteet": 226,
-    "tuuli": 8
+    "asteet": 214,
+    "tuuli": 6
    },
    "vrk": {
     "min": -8.5,
@@ -889,8 +889,8 @@
     "puuska": null
    },
    "lumi": {
-    "ennen": 78,
-    "nyt": 121
+    "ennen": 76,
+    "nyt": 124
    },
    "lat": 45.817,
    "lon": 6.982,
@@ -909,8 +909,8 @@
     "en": "Italy"
    },
    "nyt": {
-    "klo": "18.00",
-    "lampo": -7.7,
+    "klo": "19.00",
+    "lampo": -7.8,
     "suunta": null,
     "tuuli": null
    },
@@ -933,8 +933,8 @@
    "lahde": "Centro Funzionale",
    "linkki": "https://presidi2.regione.vda.it/str_dataview_station/3110",
    "nyt": {
-    "klo": "18.00",
-    "lampo": -2.1,
+    "klo": "19.00",
+    "lampo": -2.2,
     "suunta": null,
     "tuuli": null
    },
@@ -966,12 +966,12 @@
    "lat": 45.9915,
    "lon": 7.056,
    "nyt": {
-    "klo": "17.30",
-    "lampo": -12.2,
+    "klo": "18.30",
+    "lampo": -12.3,
     "suunta": "SSW",
-    "asteet": 203,
-    "tuuli": 53,
-    "puuska": 105
+    "asteet": 204,
+    "tuuli": 40,
+    "puuska": 117
    },
    "vrk": {
     "min": -19.9,
@@ -995,16 +995,16 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "17.30",
-    "lampo": -10.9,
-    "suunta": "SSW",
-    "asteet": 205,
-    "tuuli": 45,
-    "puuska": 59
+    "klo": "18.30",
+    "lampo": -10.4,
+    "suunta": "SW",
+    "asteet": 227,
+    "tuuli": 41,
+    "puuska": 63
    },
    "vrk": {
     "min": -17.4,
-    "max": -10.9,
+    "max": -10.4,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -1023,12 +1023,12 @@
    "lat": 45.9718,
    "lon": 7.0672,
    "nyt": {
-    "klo": "17.30",
-    "lampo": -9.1,
+    "klo": "18.30",
+    "lampo": -8.3,
     "suunta": "NE",
-    "asteet": 47,
-    "tuuli": 12,
-    "puuska": 39
+    "asteet": 50,
+    "tuuli": 7,
+    "puuska": 41
    },
    "vrk": {
     "min": -13.9,
@@ -1038,8 +1038,8 @@
     "puuska": null
    },
    "lumi": {
-    "ennen": 179,
-    "nyt": 195
+    "ennen": 177,
+    "nyt": 197
    },
    "paa": true
   },
@@ -1056,16 +1056,16 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "17.30",
-    "lampo": -7.9,
+    "klo": "18.30",
+    "lampo": -7.7,
     "suunta": "SW",
-    "asteet": 229,
-    "tuuli": 34,
+    "asteet": 231,
+    "tuuli": 33,
     "puuska": 93
    },
    "vrk": {
     "min": -14.2,
-    "max": -7.9,
+    "max": -7.7,
     "suunta": null,
     "tuuli": null,
     "puuska": null
@@ -1084,23 +1084,23 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "17.30",
-    "lampo": -7.6,
-    "suunta": "SE",
-    "asteet": 144,
-    "tuuli": 7,
-    "puuska": 54
+    "klo": "18.30",
+    "lampo": -7.3,
+    "suunta": "SW",
+    "asteet": 217,
+    "tuuli": 9,
+    "puuska": 38
    },
    "vrk": {
     "min": -12.9,
-    "max": -7.6,
+    "max": -7.2,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
     "ennen": 40,
-    "nyt": 28
+    "nyt": 25
    }
   },
   {
@@ -1116,12 +1116,12 @@
    "lat": 45.869,
    "lon": 7.1707,
    "nyt": {
-    "klo": "17.40",
-    "lampo": -10.3,
+    "klo": "18.40",
+    "lampo": -9.7,
     "suunta": "W",
-    "asteet": 268,
-    "tuuli": 35,
-    "puuska": 50
+    "asteet": 262,
+    "tuuli": 19,
+    "puuska": 31
    },
    "vrk": null,
    "paa": true
@@ -1139,23 +1139,23 @@
     "en": "Switzerland"
    },
    "nyt": {
-    "klo": "17.30",
-    "lampo": -5.3,
+    "klo": "18.30",
+    "lampo": -4.9,
     "suunta": "NW",
-    "asteet": 310,
-    "tuuli": 16,
-    "puuska": 52
+    "asteet": 324,
+    "tuuli": 11,
+    "puuska": 41
    },
    "vrk": {
     "min": -10.1,
-    "max": -5.0,
+    "max": -4.9,
     "suunta": null,
     "tuuli": null,
     "puuska": null
    },
    "lumi": {
     "ennen": 191,
-    "nyt": 194
+    "nyt": 196
    }
   },
   {
@@ -1197,8 +1197,8 @@
  ],
  "historia": {
   "tuuli": {
-   "fi": "Tuuli voimistui pohjoisen puolelta joulun alla: joulupäivänä puuskat olivat Aiguille du Midillä 127 km/h. Viikonloppuna tuuli kääntyi länteen–lounaaseen, sunnuntaina puuskat olivat Midillä 102 km/h, ja sunnuntain ja maanantain välisenä yönä tuuli kääntyi pohjoiseen. Tiistaina tuuli kääntyi luoteesta lännen kautta lounaaseen ja voimistui yöllä. Keskiviikkona lounaistuuli voimistui päivän mittaan ja puuskat olivat Midillä 121 km/h. Torstaina tuuli oli korkealla yhä voimakasta ja suunta vaihteli asemittain; puuskat olivat Midillä 110 km/h. Perjantaina myrsky jatkui koko päivän suunnat vaihdellen asemittain: illalla puuskat olivat Midillä 115 km/h, Portaletilla 105 km/h ja Aiguilles Rougesilla 90 km/h.",
-   "en": "The wind strengthened from the north before Christmas: on Christmas Day gusts reached 127 km/h at Aiguille du Midi. Over the weekend the wind turned west to south-west, with gusts of 102 km/h at the Midi on Sunday, and during Sunday night it turned northerly. On Tuesday the wind veered from north-west through west to south-west and strengthened overnight. On Wednesday the south-westerly wind strengthened during the day and gusts reached 121 km/h at the Midi. On Thursday the wind stayed strong high up and direction varied between stations; gusts reached 110 km/h at the Midi. On Friday the storm continued all day with directions varying between stations: in the evening gusts reached 115 km/h at the Midi, 105 km/h at Le Portalet and 90 km/h at Aiguilles Rouges."
+   "fi": "Tuuli voimistui pohjoisen puolelta joulun alla: joulupäivänä puuskat olivat Aiguille du Midillä 127 km/h. Viikonloppuna tuuli kääntyi länteen–lounaaseen, sunnuntaina puuskat olivat Midillä 102 km/h, ja sunnuntain ja maanantain välisenä yönä tuuli kääntyi pohjoiseen. Tiistaina tuuli kääntyi luoteesta lännen kautta lounaaseen ja voimistui yöllä. Keskiviikkona lounaistuuli voimistui päivän mittaan ja puuskat olivat Midillä 121 km/h. Torstaina tuuli oli korkealla yhä voimakasta ja suunta vaihteli asemittain; puuskat olivat Midillä 110 km/h. Perjantaina myrsky jatkui koko päivän suunnat vaihdellen asemittain: klo 18.30–19 puuskat olivat Midillä 104 km/h, Portaletilla 117 km/h, Couverclella 104 km/h ja Aiguilles Rougesilla 84 km/h.",
+   "en": "The wind strengthened from the north before Christmas: on Christmas Day gusts reached 127 km/h at Aiguille du Midi. Over the weekend the wind turned west to south-west, with gusts of 102 km/h at the Midi on Sunday, and during Sunday night it turned northerly. On Tuesday the wind veered from north-west through west to south-west and strengthened overnight. On Wednesday the south-westerly wind strengthened during the day and gusts reached 121 km/h at the Midi. On Thursday the wind stayed strong high up and direction varied between stations; gusts reached 110 km/h at the Midi. On Friday the storm continued all day with directions varying between stations: at 18:30–19:00 gusts reached 104 km/h at the Midi, 117 km/h at Le Portalet, 104 km/h at Couvercle and 84 km/h at Aiguilles Rouges."
   },
   "lampo": {
    "fi": "Sää lämpeni jouluksi voimakkaasti ja lauantai oli korkealla poikkeuksellisen lämmin, mutta sunnuntaina kylmeni nopeasti: illalla Midillä oli −15,0 ja Helbronnerilla −12,7 astetta, laaksossa Les Praz'ssa +1,4 astetta. Torstaina kylmeni nopeasti: illalla Midillä oli −19,7, Portaletilla −18,1 ja Helbronnerilla −17,3 astetta, laaksossa Les Praz'ssa 0,0 astetta.",
@@ -1244,8 +1244,8 @@
   ],
   "paivat": {
    "lumi": {
-    "fi": "Lunta tuli eniten 19.–20.12. Sen jälkeen lumensyvyys painui ja suli, kunnes keskiviikon ja torstain välisenä yönä syvyys kasvoi uudelleen. Torstaina ja perjantaina syvyys kasvoi edelleen: Glacier de l'Evolella (2800 m) 153 cm:stä torstaiaamuna 195 cm:iin perjantai-iltana ja L'Ecreuleusessa (2252 m) 171 cm:stä 194 cm:iin; uutta lunta mitattiin perjantaiaamuna vuorokaudessa 35–36 cm. Italian asemilla muutos vaihteli tuulen mukaan, osalla syvyys pieneni tuulen viedessä lunta. Syvyyden muutos sisältää tuulen siirtämää lunta eikä ole suoraan uuden lumen määrä.",
-    "en": "Most snow fell on 19–20 December. After that the snow depth settled and melted, until it grew again during Wednesday night. On Thursday and Friday it grew further: at Glacier de l'Evole (2800 m) from 153 cm on Thursday morning to 195 cm on Friday evening, and at L'Ecreuleuse (2252 m) from 171 cm to 194 cm; measured new snow on Friday morning was 35–36 cm in 24 hours. At the Italian stations the change varied with the wind, and at some depth decreased as wind removed snow. The change in depth includes wind-moved snow and is not directly the amount of new snow."
+    "fi": "Lunta tuli eniten 19.–20.12. Sen jälkeen lumensyvyys painui ja suli, kunnes keskiviikon ja torstain välisenä yönä syvyys kasvoi uudelleen. Torstaina ja perjantaina syvyys kasvoi edelleen: Glacier de l'Evolella (2800 m) 153 cm:stä torstaiaamuna 197 cm:iin perjantai-iltana ja L'Ecreuleusessa (2252 m) 171 cm:stä 196 cm:iin; uutta lunta mitattiin perjantaiaamuna vuorokaudessa 35–36 cm. Italian asemilla muutos vaihteli tuulen mukaan, osalla syvyys pieneni tuulen viedessä lunta. Syvyyden muutos sisältää tuulen siirtämää lunta eikä ole suoraan uuden lumen määrä.",
+    "en": "Most snow fell on 19–20 December. After that the snow depth settled and melted, until it grew again during Wednesday night. On Thursday and Friday it grew further: at Glacier de l'Evole (2800 m) from 153 cm on Thursday morning to 197 cm on Friday evening, and at L'Ecreuleuse (2252 m) from 171 cm to 196 cm; measured new snow on Friday morning was 35–36 cm in 24 hours. At the Italian stations the change varied with the wind, and at some depth decreased as wind removed snow. The change in depth includes wind-moved snow and is not directly the amount of new snow."
    },
    "lampo": {
     "fi": "Kylmimmillään oli 21.–22.12. Sen jälkeen lämpeni nopeasti: joulupäivänä ja lauantaina 2000–2400 metrissä mitattiin +5…+11 astetta.",
@@ -1726,12 +1726,12 @@
  },
  "kuvat": {},
  "tulkinnat": {
-  "laadittu": "2027-01-01T18:00",
+  "laadittu": "2027-01-01T19:00",
   "laadittu_osat": {
-   "etusivu": "2027-01-01T18:00",
-   "yhteenveto": "2027-01-01T18:00",
-   "lumivyoryt": "2027-01-01T18:00",
-   "saa": "2027-01-01T18:00"
+   "etusivu": "2027-01-01T19:00",
+   "yhteenveto": "2027-01-01T19:00",
+   "lumivyoryt": "2027-01-01T19:00",
+   "saa": "2027-01-01T19:00"
   },
   "perustuu": {
    "FR": "2027-01-01T16:00",
@@ -1763,8 +1763,8 @@
      "en": "Friable wind slabs occur on all aspects and in France also in forest and in little-wind-affected areas, most numerously in the lee of the west/south-west wind. Large natural avalanches are also expected."
     },
     "teksti": {
-     "fi": "Pääongelma on tuoreen lumen tuulilaatta. Ranskan bulletiinin mukaan hyvin reaktiivisia hauraita laattoja on kaikilla korkeuksilla ja ilmansuunnilla, hieman kauempana harjanteista länsi–lounaistuulen suojanpuolella, ja epävakautta on myös metsässä ja vähätuulisilla alueilla, koska tuore lumi lepää tilapäisesti heikon tuoreen kerroksen päällä: murtuma voi olla 80 cm ja kertymäalueilla yli metrin, koko 2–3 eikä koko 4 ole poissuljettu. Italiassa suuret tuulilaatat muodostuvat yöllä laajalla alueella harjanteiden lähelle, kouruihin ja painanteisiin, ja Ranskan ja Sveitsin rajoilla korkealta lähtevät vyöryt voivat ulottua matalalle. Sveitsissä yli 2200 m odotetaan suuria ja yksittäistapauksissa erittäin suuria itsestään lähteviä vyöryjä. Perjantai-illan mittauksissa tuulen suunta vaihteli paljon asemittain: klo 17.30–18 Midillä idästä, Aiguilles Rougesilla ja Portaletilla etelälounaasta, Helbronnerilla ja Saxeella lounaasta, Couverclella pohjoisluoteesta ja Evolella koillisesta. Kertymiä voi siis olla usealla suunnalla, eikä suunta yksin suojaa. Itsestään lähtevät vyöryt kasvavat lumisateen myötä, joten myös rinteen alapuolella kulkeminen on osa riskiä. Halkeamat suksien alla ja tuulen kuljettama lumi ovat varoitusmerkkejä.",
-     "en": "The main problem is wind slabs in fresh snow. According to the French bulletin, very reactive friable slabs occur at all altitudes and on all aspects, a little further from the ridges in the lee of the west/south-west wind, and instabilities are present also in forest and in little-wind-affected areas because the fresh snow lies on a temporarily weak recent layer: the fracture can be 80 cm and over a metre in accumulation areas, size 2–3, and size 4 is not excluded. In Italy large wind slabs form during the night over a wide area adjacent to ridgelines and in gullies and bowls, and along the borders with France and Switzerland avalanches starting high up can reach low altitudes. In Switzerland large and, in isolated cases, very large natural avalanches are expected above 2200 m. In Friday evening's measurements wind direction varied a lot between stations: at 17:30–18:00 from the east at the Midi, the south-south-west at Aiguilles Rouges and Le Portalet, the south-west at Punta Helbronner and Mont de la Saxe, the north-north-west at Couvercle and the north-east at Glacier de l'Evole. Deposits can therefore lie on several aspects, and aspect alone does not protect you. Natural avalanches grow as snowfall continues, so travelling below a slope is part of the risk too. Cracks under your skis and snow being blown by the wind are warning signs."
+     "fi": "Pääongelma on tuoreen lumen tuulilaatta. Ranskan bulletiinin mukaan hyvin reaktiivisia hauraita laattoja on kaikilla korkeuksilla ja ilmansuunnilla, hieman kauempana harjanteista länsi–lounaistuulen suojanpuolella, ja epävakautta on myös metsässä ja vähätuulisilla alueilla, koska tuore lumi lepää tilapäisesti heikon tuoreen kerroksen päällä: murtuma voi olla 80 cm ja kertymäalueilla yli metrin, koko 2–3 eikä koko 4 ole poissuljettu. Italiassa suuret tuulilaatat muodostuvat yöllä laajalla alueella harjanteiden lähelle, kouruihin ja painanteisiin, ja Ranskan ja Sveitsin rajoilla korkealta lähtevät vyöryt voivat ulottua matalalle. Sveitsissä yli 2200 m odotetaan suuria ja yksittäistapauksissa erittäin suuria itsestään lähteviä vyöryjä. Perjantai-illan mittauksissa tuulen suunta vaihteli paljon asemittain: klo 18.30–19 Midillä ja Helbronnerilla idästä–kaakosta, Aiguilles Rougesilla ja Portaletilla etelälounaasta, Couverclella kaakosta, Saxeella lounaasta ja Evolella koillisesta. Kertymiä voi siis olla usealla suunnalla, eikä suunta yksin suojaa. Itsestään lähtevät vyöryt kasvavat lumisateen myötä, joten myös rinteen alapuolella kulkeminen on osa riskiä. Halkeamat suksien alla ja tuulen kuljettama lumi ovat varoitusmerkkejä.",
+     "en": "The main problem is wind slabs in fresh snow. According to the French bulletin, very reactive friable slabs occur at all altitudes and on all aspects, a little further from the ridges in the lee of the west/south-west wind, and instabilities are present also in forest and in little-wind-affected areas because the fresh snow lies on a temporarily weak recent layer: the fracture can be 80 cm and over a metre in accumulation areas, size 2–3, and size 4 is not excluded. In Italy large wind slabs form during the night over a wide area adjacent to ridgelines and in gullies and bowls, and along the borders with France and Switzerland avalanches starting high up can reach low altitudes. In Switzerland large and, in isolated cases, very large natural avalanches are expected above 2200 m. In Friday evening's measurements wind direction varied a lot between stations: at 18:30–19:00 from the east/south-east at the Midi and Punta Helbronner, the south-south-west at Aiguilles Rouges and Le Portalet, the south-east at Couvercle, the south-west at Mont de la Saxe and the north-east at Glacier de l'Evole. Deposits can therefore lie on several aspects, and aspect alone does not protect you. Natural avalanches grow as snowfall continues, so travelling below a slope is part of the risk too. Cracks under your skis and snow being blown by the wind are warning signs."
     }
    },
    {
@@ -1777,8 +1777,8 @@
      "en": "In France on Saturday there is already 10–15 cm of fresh snow above 1000 m and 30–40 cm above 1500 m, with another 20 cm falling during the day. In Italy 40–60 cm in total will fall by Saturday above about 1500 m."
     },
     "teksti": {
-     "fi": "Bulletiinien mukaan Ranskassa lauantaina on tuoretta lunta kaikilla korkeuksilla: 10–15 cm yli 1000 m ja 30–40 cm yli 1500 m, tuulen muokkaamana, ja yli 1400 m se lepää 30 cm kylmän kevyen lumen päällä; päivän aikana sataa vielä 20 cm, lumiraja laskee illalla 200 metriin. Italiassa lauantaihin mennessä sataa yli noin 1500 m yhteensä 40–60 cm, paikoin enemmän, ja voimakas tuuli kuljettaa sitä merkittävästi; kolmen viime päivän uusi lumi ja tuulilaatat laukeavat yhä helpommin. Sveitsin ennuste pe klo 17 – la klo 17 on 31 cm uutta lunta 2000 m ja 52 cm 3000 m. Mitattu lumensyvyys perjantai-iltana klo 17.30 oli Glacier de l'Evolella 195 cm ja L'Ecreuleusessa 194 cm; Italian asemilla syvyys vaihteli tuulen mukaan paljon, esimerkiksi Mont de la Saxella 121 cm ja Ferrachetilla 65 cm, jossa syvyys pieneni tuulen viedessä lunta. Syvyyden muutos sisältää tuulen siirtämää lunta ja painumista, joten se ei ole suoraan uuden lumen määrä. Kuorma kasvaa yöllä ja lauantaina edelleen, eikä perjantai-illan tilanne kerro lauantain tilannetta.",
-     "en": "According to the bulletins, in France on Saturday there is fresh snow at all altitudes: 10–15 cm above 1000 m and 30–40 cm above 1500 m, wind-affected, and above 1400 m it lies on 30 cm of cold light snow; another 20 cm falls during the day, with the snowline falling to 200 m in the evening. In Italy a total of 40–60 cm, more in places, will fall by Saturday above about 1500 m, and the strong wind transports it significantly; the new snow and wind slabs of the last three days become increasingly prone to triggering. The Swiss forecast for Fri 17:00 – Sat 17:00 is 31 cm of fresh snow at 2000 m and 52 cm at 3000 m. Measured snow depth on Friday evening at 17:30 was 195 cm at Glacier de l'Evole and 194 cm at L'Ecreuleuse; at the Italian stations depth varied greatly with the wind, for example 121 cm at Mont de la Saxe and 65 cm at Ferrachet, where depth decreased as wind removed snow. The change in depth includes wind-moved snow and settling, so it is not directly the amount of new snow. The load keeps growing during the night and on Saturday, and the Friday-evening situation does not describe Saturday."
+     "fi": "Bulletiinien mukaan Ranskassa lauantaina on tuoretta lunta kaikilla korkeuksilla: 10–15 cm yli 1000 m ja 30–40 cm yli 1500 m, tuulen muokkaamana, ja yli 1400 m se lepää 30 cm kylmän kevyen lumen päällä; päivän aikana sataa vielä 20 cm, lumiraja laskee illalla 200 metriin. Italiassa lauantaihin mennessä sataa yli noin 1500 m yhteensä 40–60 cm, paikoin enemmän, ja voimakas tuuli kuljettaa sitä merkittävästi; kolmen viime päivän uusi lumi ja tuulilaatat laukeavat yhä helpommin. Sveitsin ennuste pe klo 17 – la klo 17 on 31 cm uutta lunta 2000 m ja 52 cm 3000 m. Mitattu lumensyvyys perjantai-iltana klo 18.30 oli Glacier de l'Evolella 197 cm ja L'Ecreuleusessa 196 cm; Italian asemilla syvyys vaihteli tuulen mukaan paljon, esimerkiksi Mont de la Saxella 124 cm ja Ferrachetilla 70 cm, jossa syvyys on pienentynyt vuorokaudessa tuulen viedessä lunta. Syvyyden muutos sisältää tuulen siirtämää lunta ja painumista, joten se ei ole suoraan uuden lumen määrä. Kuorma kasvaa yöllä ja lauantaina edelleen, eikä perjantai-illan tilanne kerro lauantain tilannetta.",
+     "en": "According to the bulletins, in France on Saturday there is fresh snow at all altitudes: 10–15 cm above 1000 m and 30–40 cm above 1500 m, wind-affected, and above 1400 m it lies on 30 cm of cold light snow; another 20 cm falls during the day, with the snowline falling to 200 m in the evening. In Italy a total of 40–60 cm, more in places, will fall by Saturday above about 1500 m, and the strong wind transports it significantly; the new snow and wind slabs of the last three days become increasingly prone to triggering. The Swiss forecast for Fri 17:00 – Sat 17:00 is 31 cm of fresh snow at 2000 m and 52 cm at 3000 m. Measured snow depth on Friday evening at 18:30 was 197 cm at Glacier de l'Evole and 196 cm at L'Ecreuleuse; at the Italian stations depth varied greatly with the wind, for example 124 cm at Mont de la Saxe and 70 cm at Ferrachet, where depth has decreased over the past day as wind removed snow. The change in depth includes wind-moved snow and settling, so it is not directly the amount of new snow. The load keeps growing during the night and on Saturday, and the Friday-evening situation does not describe Saturday."
     }
    },
    {
@@ -1787,12 +1787,12 @@
      "en": "Weather and wind: storm continues this evening, wind weakens on Saturday"
     },
     "lyhyt": {
-     "fi": "Perjantai-iltana Midillä oli −12,9 astetta ja puuskat 115 km/h, Portaletilla puuskat 105 km/h. Lauantaina Ranskassa tuuli heikkenee päivän mittaan, mutta lumisade jatkuu.",
-     "en": "On Friday evening the Midi measured −12.9 degrees with gusts of 115 km/h, and gusts at Le Portalet reached 105 km/h. On Saturday in France the wind weakens during the day, but snowfall continues."
+     "fi": "Perjantai-iltana Midillä oli −13,5 astetta ja puuskat 104 km/h, Portaletilla puuskat 117 km/h. Lauantaina Ranskassa tuuli heikkenee päivän mittaan, mutta lumisade jatkuu.",
+     "en": "On Friday evening the Midi measured −13.5 degrees with gusts of 104 km/h, and gusts at Le Portalet reached 117 km/h. On Saturday in France the wind weakens during the day, but snowfall continues."
     },
     "teksti": {
-     "fi": "Mitattu perjantai-ilta klo 17.30–18: Aiguille du Midi −12,9 astetta klo 17.42, tuuli idästä 24 km/h, puuskat 115 km/h; Le Portalet −12,2 astetta, etelälounaasta 53/105 km/h; Aiguilles Rouges −5,5 astetta, etelälounaasta 47/90 km/h; Punta Helbronner −12,2 astetta, lounaasta 24 km/h; laaksossa Les Praz −1,3 astetta ja lähes tyyntä, Dolonne −2,1 astetta. Lämpötila nousi päivän aikana selvästi (Midi aamulla −20,4, illalla −12,9 astetta), ja tuuli on korkealla yhä myrskyisää suunnat vaihdellen asemittain. Nämä ovat mittauksia, eivät ennuste. Ennuste lauantaille: Ranskassa häiriöinen sää koko päivän, lumisadetta matalalla (yli 800 m, illalla lumiraja 200 m), nollaraja 1600 → 600 m, tuuli 2000 m 55 → 10 km/h ja 4000 m 90 → 50 km/h eli heikkenee päivän mittaan. Italiassa aamulla hyvin pilvistä ja heikkoja sateita luoteessa, voimakkaampia rajoilla, lumiraja 700 → 1000–1200 m, iltapäivästä laajoja selkenemisiä; nollaraja 1000 → 1600 m, 3000 m voimakasta länsilounaistuulta kääntyen luoteeseen. Sveitsissä tuuli lännestä 74 km/h. Tuulen heikkeneminen lauantaina ei poista jo muodostuneita laattoja.",
-     "en": "Measured on Friday evening between 17:30 and 18:00: Aiguille du Midi −12.9 degrees at 17:42, wind 24 km/h from the east gusting 115 km/h; Le Portalet −12.2 degrees, 53/105 km/h from the south-south-west; Aiguilles Rouges −5.5 degrees, 47/90 km/h from the south-south-west; Punta Helbronner −12.2 degrees, 24 km/h from the south-west; in the valley Les Praz −1.3 degrees and almost calm, Dolonne −2.1 degrees. The temperature rose clearly during the day (Midi −20.4 in the morning, −12.9 in the evening), and the wind high up is still stormy with directions varying between stations. These are measurements, not a forecast. Saturday's forecast: in France unsettled weather all day, snowfall at low altitude (above 800 m, snowline 200 m in the evening), freezing level 1600 to 600 m, wind at 2000 m 55 to 10 km/h and at 4000 m 90 to 50 km/h, weakening during the day. In Italy very cloudy in the morning with weak precipitation in the north-west, more intense on the borders, snowline 700 to 1000–1200 m, with wide clearings from the afternoon; freezing level 1000 to 1600 m and strong west-south-westerly wind at 3000 m veering north-westerly. In Switzerland wind from the west at 74 km/h. The wind weakening on Saturday does not remove the slabs that have already formed."
+     "fi": "Mitattu perjantai-ilta klo 18.30–19: Aiguille du Midi −13,5 astetta klo 18.42, tuuli idästä 24 km/h, puuskat 104 km/h; Le Portalet −12,3 astetta, etelälounaasta 40/117 km/h; Aiguilles Rouges −5,8 astetta, etelälounaasta 36/84 km/h; Couvercle −6,2 astetta, kaakosta 36/104 km/h; Punta Helbronner −11,8 astetta klo 18.18, kaakosta 22 km/h; laaksossa Les Praz −1,0 astetta ja lähes tyyntä, Dolonne −2,2 astetta. Lämpötila nousi päivän aikana selvästi (Midi aamulla −20,4, illalla −13,5 astetta), ja tuuli on korkealla yhä myrskyisää suunnat vaihdellen asemittain. Nämä ovat mittauksia, eivät ennuste. Ennuste lauantaille: Ranskassa häiriöinen sää koko päivän, lumisadetta matalalla (yli 800 m, illalla lumiraja 200 m), nollaraja 1600 → 600 m, tuuli 2000 m 55 → 10 km/h ja 4000 m 90 → 50 km/h eli heikkenee päivän mittaan. Italiassa aamulla hyvin pilvistä ja heikkoja sateita luoteessa, voimakkaampia rajoilla, lumiraja 700 → 1000–1200 m, iltapäivästä laajoja selkenemisiä; nollaraja 1000 → 1600 m, 3000 m voimakasta länsilounaistuulta kääntyen luoteeseen. Sveitsissä tuuli lännestä 74 km/h. Tuulen heikkeneminen lauantaina ei poista jo muodostuneita laattoja.",
+     "en": "Measured on Friday evening between 18:30 and 19:00: Aiguille du Midi −13.5 degrees at 18:42, wind 24 km/h from the east gusting 104 km/h; Le Portalet −12.3 degrees, 40/117 km/h from the south-south-west; Aiguilles Rouges −5.8 degrees, 36/84 km/h from the south-south-west; Couvercle −6.2 degrees, 36/104 km/h from the south-east; Punta Helbronner −11.8 degrees at 18:18, 22 km/h from the south-east; in the valley Les Praz −1.0 degrees and almost calm, Dolonne −2.2 degrees. The temperature rose clearly during the day (Midi −20.4 in the morning, −13.5 in the evening), and the wind high up is still stormy with directions varying between stations. These are measurements, not a forecast. Saturday's forecast: in France unsettled weather all day, snowfall at low altitude (above 800 m, snowline 200 m in the evening), freezing level 1600 to 600 m, wind at 2000 m 55 to 10 km/h and at 4000 m 90 to 50 km/h, weakening during the day. In Italy very cloudy in the morning with weak precipitation in the north-west, more intense on the borders, snowline 700 to 1000–1200 m, with wide clearings from the afternoon; freezing level 1000 to 1600 m and strong west-south-westerly wind at 3000 m veering north-westerly. In Switzerland wind from the west at 74 km/h. The wind weakening on Saturday does not remove the slabs that have already formed."
     }
    },
    {
@@ -1812,8 +1812,8 @@
     "en": "On Saturday the danger is high (4/5) in all three countries: in France over the whole massif at all altitudes and on all aspects, in Italy 4/5, and in Switzerland 4/5 above 2200 m. France has an orange avalanche warning. The main problem is very reactive wind slabs in fresh snow, also in forest and in little-wind-affected areas; large natural avalanches are expected."
    },
    {
-    "fi": "Perjantai-iltana myrsky jatkui korkealla: Midillä puuskat 115 km/h ja Portaletilla 105 km/h, lämpötila nousi päivän aikana selvästi. Lauantaina lumisade jatkuu Ranskassa (20 cm lisää) mutta tuuli heikkenee; Italiassa lauantaihin mennessä sataa yhteensä 40–60 cm yli noin 1500 m.",
-    "en": "On Friday evening the storm continued high up: gusts of 115 km/h at the Midi and 105 km/h at Le Portalet, with the temperature rising clearly during the day. On Saturday snowfall continues in France (another 20 cm) but the wind weakens; in Italy a total of 40–60 cm will fall by Saturday above about 1500 m."
+    "fi": "Perjantai-iltana myrsky jatkui korkealla: Midillä puuskat 104 km/h ja Portaletilla 117 km/h, lämpötila nousi päivän aikana selvästi. Lauantaina lumisade jatkuu Ranskassa (20 cm lisää) mutta tuuli heikkenee; Italiassa lauantaihin mennessä sataa yhteensä 40–60 cm yli noin 1500 m.",
+    "en": "On Friday evening the storm continued high up: gusts of 104 km/h at the Midi and 117 km/h at Le Portalet, with the temperature rising clearly during the day. On Saturday snowfall continues in France (another 20 cm) but the wind weakens; in Italy a total of 40–60 cm will fall by Saturday above about 1500 m."
    }
   ],
   "lumivyoryt": [
@@ -1828,8 +1828,8 @@
   ],
   "saa": [
    {
-    "fi": "Mitattu perjantai-ilta klo 17.30–18: Midi −12,9 astetta, puuskat 115 km/h; Portalet −12,2 astetta, etelälounaasta 53/105 km/h; Aiguilles Rouges −5,5 astetta, 47/90 km/h; Helbronner −12,2 astetta, lounaasta 24 km/h; Les Praz −1,3 astetta ja lähes tyyntä. Tuulen suunta vaihteli paljon asemittain.",
-    "en": "Measured on Friday evening at 17:30–18:00: Midi −12.9 degrees, gusts 115 km/h; Le Portalet −12.2 degrees, 53/105 km/h from the south-south-west; Aiguilles Rouges −5.5 degrees, 47/90 km/h; Punta Helbronner −12.2 degrees, 24 km/h from the south-west; Les Praz −1.3 degrees and almost calm. Wind direction varied a lot between stations."
+    "fi": "Mitattu perjantai-ilta klo 18.30–19: Midi −13,5 astetta, puuskat 104 km/h; Portalet −12,3 astetta, etelälounaasta 40/117 km/h; Aiguilles Rouges −5,8 astetta, 36/84 km/h; Couvercle −6,2 astetta, kaakosta 36/104 km/h; Helbronner −11,8 astetta, kaakosta 22 km/h; Les Praz −1,0 astetta ja lähes tyyntä. Tuulen suunta vaihteli paljon asemittain.",
+    "en": "Measured on Friday evening at 18:30–19:00: Midi −13.5 degrees, gusts 104 km/h; Le Portalet −12.3 degrees, 40/117 km/h from the south-south-west; Aiguilles Rouges −5.8 degrees, 36/84 km/h; Couvercle −6.2 degrees, 36/104 km/h from the south-east; Punta Helbronner −11.8 degrees, 22 km/h from the south-east; Les Praz −1.0 degrees and almost calm. Wind direction varied a lot between stations."
    },
    {
     "fi": "Ennuste lauantaille: Ranskassa lumisade jatkuu koko päivän matalalla, 20 cm lisää, nollaraja 1600 → 600 m, tuuli heikkenee (2000 m 55 → 10 km/h, 4000 m 90 → 50 km/h). Italiassa aamulla hyvin pilvistä, lumiraja 700 → 1000–1200 m, iltapäivästä selkenee; Sveitsissä lännestä 74 km/h, uutta lunta 31 cm 2000 m ja 52 cm 3000 m pe–la klo 17.",
@@ -1838,12 +1838,12 @@
   ]
  },
  "lumipeite": {
-  "paivitetty": "2027-01-01T17:30",
+  "paivitetty": "2027-01-01T18:30",
   "raja": 10,
   "asemat": [
    {
     "id": "fnh2",
-    "hs": 194,
+    "hs": 196,
     "hs_luotettava": true,
     "anturit": [
      {
@@ -1868,14 +1868,14 @@
      }
     ],
     "pinta": {
-     "t": -5.8,
+     "t": -5.5,
      "min24": -14.5,
-     "max24": -5.6
+     "max24": -5.5
     },
     "ilma": {
-     "t": -5.3,
+     "t": -4.9,
      "min24": -10.1,
-     "max24": -5.0
+     "max24": -4.9
     },
     "kerrokset": [
      {
@@ -1896,14 +1896,14 @@
      {
       "ala": 100,
       "yla": "pinta",
-      "g": 2.3,
-      "g_yo": 11.6
+      "g": 2.0,
+      "g_yo": 11.4
      }
     ]
    },
    {
     "id": "bov2",
-    "hs": 28,
+    "hs": 25,
     "hs_luotettava": true,
     "anturit": [
      {
@@ -1918,24 +1918,24 @@
      },
      {
       "cm": 50,
-      "t": -3.5,
+      "t": -3.6,
       "lumessa": false
      },
      {
       "cm": 100,
-      "t": -7.4,
+      "t": -7.1,
       "lumessa": false
      }
     ],
     "pinta": {
-     "t": -7.5,
+     "t": -7.1,
      "min24": -22.0,
-     "max24": -7.5
+     "max24": -7.0
     },
     "ilma": {
-     "t": -7.6,
+     "t": -7.3,
      "min24": -12.9,
-     "max24": -7.6
+     "max24": -7.2
     },
     "kerrokset": [
      {
@@ -2010,7 +2010,7 @@
   ]
  },
  "havainnot": {
-  "paivitetty": "2027-01-01T18:00",
+  "paivitetty": "2027-01-01T19:00",
   "jakso": [
    "2026-12-25",
    "2027-01-01"
