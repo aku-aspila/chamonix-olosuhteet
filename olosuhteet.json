@@ -13,9 +13,30 @@
   "lumipeite": "2027-01-02T09:30",
   "havainnot": "2027-01-02T10:00",
   "webcamit": null,
-  "windy": null
+  "windy": null,
+"hissit": "2027-01-02T12:09",
+"meteoblue": "2027-01-02T12:11"
  },
- "tarkeaa_tanaan": [
+ "hissit": {
+"vahvistettu": "2027-01-02T12:09:00+01:00",
+"alueet": [
+{"nimi": {"fi": "Chamonix", "en": "Chamonix"}, "tila": "osittain", "auki": 43, "yhteensa": 66, "lahde": "Chamonix Lumiplan", "linkki": "https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=en", "vahvistettu": "2027-01-02T12:09:00+01:00", "huomio": {"fi": "Aiguille du Midin yläosa suljettu voimakkaan tuulen vuoksi. Montenvers ja La Vormaine suljettu. Bellevue (Les Houches) tilapäisessä pysähdyksessä.", "en": "The upper Aiguille du Midi lift is closed due to strong wind. Montenvers and La Vormaine are closed. Bellevue (Les Houches) is on a temporary halt."}, "kohteet": [{"nimi": {"fi": "Aiguille du Midi", "en": "Aiguille du Midi"}, "tila": "osittain", "auki": 1, "yhteensa": 3, "huomio": {"fi": "Yläosa suljettu: voimakas tuuli", "en": "Upper section closed: strong wind"}}, {"nimi": {"fi": "Montenvers", "en": "Montenvers"}, "tila": "kiinni", "auki": 0, "yhteensa": 2}, {"nimi": {"fi": "Brévent", "en": "Brévent"}, "tila": "osittain", "auki": 7, "yhteensa": 11}, {"nimi": {"fi": "Flégère", "en": "Flégère"}, "tila": "osittain", "auki": 3, "yhteensa": 6}, {"nimi": {"fi": "Domaine de Balme", "en": "Domaine de Balme"}, "tila": "osittain", "auki": 4, "yhteensa": 9}, {"nimi": {"fi": "Les Houches", "en": "Les Houches"}, "tila": "viive", "auki": 12, "yhteensa": 14, "huomio": {"fi": "Bellevue tilapäisessä pysähdyksessä", "en": "Bellevue on a temporary halt"}}, {"nimi": {"fi": "Grands Montets", "en": "Grands Montets"}, "tila": "osittain", "auki": 7, "yhteensa": 8, "huomio": {"fi": "Bochard suljettu", "en": "Bochard closed"}}, {"nimi": {"fi": "La Vormaine", "en": "La Vormaine"}, "tila": "kiinni", "auki": 0, "yhteensa": 4, "huomio": {"fi": "Lumivyöryriski", "en": "Avalanche risk"}}, {"nimi": {"fi": "Planards", "en": "Planards"}, "tila": "auki", "auki": 3, "yhteensa": 3}, {"nimi": {"fi": "Poya", "en": "Poya"}, "tila": "auki", "auki": 4, "yhteensa": 4}, {"nimi": {"fi": "Les Chosalets", "en": "Les Chosalets"}, "tila": "auki", "auki": 2, "yhteensa": 2}]},
+{"nimi": {"fi": "Courmayeur", "en": "Courmayeur"}, "tila": "osittain", "auki": 18, "yhteensa": 22, "lahde": "Courmayeur Mont Blanc Funivie", "linkki": "https://www.courmayeur-montblanc.com/en/slopes-lifts/live-situation/", "vahvistettu": "2027-01-02T11:12:00+01:00", "huomio": {"fi": "Skyway Monte Bianco Punta Helbronnerille auki (2/2). Suljettu: Youla, Arp, Gabba ja Le Greye.", "en": "Skyway Monte Bianco to Punta Helbronner is open (2/2). Closed: Youla, Arp, Gabba and Le Greye."}, "kohteet": [{"nimi": {"fi": "Courmayeur–Chécrouit/Val Veny", "en": "Courmayeur–Chécrouit/Val Veny"}, "tila": "osittain", "auki": 16, "yhteensa": 20}, {"nimi": {"fi": "Skyway Entrèves–Pavillon", "en": "Skyway Entrèves–Pavillon"}, "tila": "auki"}, {"nimi": {"fi": "Skyway Pavillon–Punta Helbronner", "en": "Skyway Pavillon–Punta Helbronner"}, "tila": "auki"}, {"nimi": {"fi": "Youla", "en": "Youla"}, "tila": "kiinni"}, {"nimi": {"fi": "Arp", "en": "Arp"}, "tila": "kiinni"}, {"nimi": {"fi": "Gabba", "en": "Gabba"}, "tila": "kiinni"}, {"nimi": {"fi": "Le Greye", "en": "Le Greye"}, "tila": "kiinni"}]}
+]
+},
+"meteoblue": {
+"vahvistettu": "2027-01-02T12:11:00+01:00",
+"huomio": {"fi": "Linkit vievät Meteobluen piste-ennusteisiin. Kyseessä on malliennuste, ei mittaus: se ei korvaa asemien havaintoja eikä olosuhteiden tarkistusta paikan päällä.", "en": "These links open Meteoblue point forecasts. They are model forecasts, not measurements: they do not replace station observations or checking conditions on site."},
+"kohteet": [
+{"nimi": {"fi": "Chamonix", "en": "Chamonix"}, "korkeus_m": 1035, "lat": 45.917, "lon": 6.869, "linkki": "https://www.meteoblue.com/en/weather/week/45.917N6.869E"},
+{"nimi": {"fi": "Aiguilles Rouges (Flégère)", "en": "Aiguilles Rouges (Flégère)"}, "korkeus_m": 2385, "lat": 45.96, "lon": 6.888, "linkki": "https://www.meteoblue.com/en/weather/week/45.960N6.888E"},
+{"nimi": {"fi": "Aiguille du Midi", "en": "Aiguille du Midi"}, "korkeus_m": 3842, "lat": 45.879, "lon": 6.887, "linkki": "https://www.meteoblue.com/en/weather/week/45.879N6.887E"},
+{"nimi": {"fi": "Courmayeur–Dolonne", "en": "Courmayeur–Dolonne"}, "korkeus_m": 1224, "lat": 45.797, "lon": 6.97, "linkki": "https://www.meteoblue.com/en/weather/week/45.797N6.970E"},
+{"nimi": {"fi": "Mont de la Saxe", "en": "Mont de la Saxe"}, "korkeus_m": 2348, "lat": 45.822, "lon": 7.001, "linkki": "https://www.meteoblue.com/en/weather/week/45.822N7.001E"},
+{"nimi": {"fi": "Punta Helbronner", "en": "Punta Helbronner"}, "korkeus_m": 3466, "lat": 45.846, "lon": 6.927, "linkki": "https://www.meteoblue.com/en/weather/week/45.846N6.927E"}
+]
+},
+"tarkeaa_tanaan": [
   {
    "otsikko": {
     "fi": "Oranssi lumivyöryvaroitus Mont-Blancin massiivilla",
