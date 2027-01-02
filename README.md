@@ -139,6 +139,17 @@ Sivu on jaettu osiin Yhteenveto, Lumivyöryt ja Sää. Jokaisessa osassa on ensi
 
 Hae ensin uusin versio (`git pull`) ja muokkaa sitä. Vanhemman kopion päälle tallentaminen poistaa muiden tekemät muutokset. Päivittäinen päivitys muuttaa vain datatiedostoja.
 
+## Hissit ja Meteoblue
+
+Sää-osassa on hissien tila ja Meteoblue-pistelinkit. Data on tiedostossa `olosuhteet.json` kohdissa `hissit` ja `meteoblue`, ja osioiden päivitysajat kohdissa `paivitysajat.hissit` ja `paivitysajat.meteoblue`.
+
+- `hissit.alueet`: Chamonix ja Courmayeur erikseen. Jokaisella alueella on `nimi` (fi/en), `tila`, `auki`/`yhteensa`, `lahde`, `linkki`, `vahvistettu` (milloin tila tarkistettiin lähteestä) ja tarvittaessa `huomio` sekä `kohteet` (sektorit tai yksittäiset hissit samoilla kentillä).
+- `tila` on `auki`, `kiinni`, `viive` (viive tai tilapäinen pysähdys), `osittain` (osittain auki) tai `ei_vahvistettu`.
+- Lähteet: Chamonix Lumiplan (https://bulletinv3.lumiplan.pro/bulletin.php?station=chamonix&lang=en) ja Courmayeurin virallinen live-sivu (https://www.courmayeur-montblanc.com/en/slopes-lifts/live-situation/). Jos hissikohtaista tilaa ei vahvistu virallisesta lähteestä, merkitse tilaksi `ei_vahvistettu` ja `auki`/`yhteensa` arvoksi `null`. Älä käytä ristiriitaisia kolmannen osapuolen lukuja.
+- `meteoblue.kohteet`: piste-ennustelinkit kohteisiin Chamonix, Aiguilles Rouges, Aiguille du Midi, Courmayeur–Dolonne, Mont de la Saxe ja Punta Helbronner (`nimi` fi/en, `korkeus_m`, `lat`, `lon`, `linkki`). Tarkista linkkien toimivuus, kun niitä muutat.
+- Meteoblue on **malliennuste, ei mittaus**. Se ei korvaa asemien havaintoja eikä olosuhteiden tarkistusta paikan päällä; huomautus näkyy sivulla molemmilla kielillä kohdasta `meteoblue.huomio`.
+- Päivitä `paivitysajat.hissit` vain, kun hissitilat on haettu lähteistä, ja `paivitysajat.meteoblue` vain, kun linkit on tarkistettu.
+
 ## Windyn ennustekartta
 
 Sää-osassa on Windyn oma upotus (`embed.windy.com`). Se ladataan vasta, kun lukija avaa sen. Paikka, zoomaus ja tasot ovat `index.html`-tiedoston funktiossa `windy`.
