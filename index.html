@@ -1471,6 +1471,11 @@ var METEOBLUE={kohde:0};
 function mbOsoite(k){
   return "https://www.meteoblue.com/en/weather/widget/meteogram/{s}?geoloc=fixed&temperature_units=CELSIUS&windspeed_units=KILOMETER_PER_HOUR&precipitation_units=MILLIMETER&forecast_days=3&layout=dark&autowidth=auto&user_key=36aea781150560bf&embed_key={e}&sig={g}".replace("{s}",k.s).replace("{e}",k.t[0]).replace("{g}",k.t[1]);
 }
+/* Hissit (d.hissit) ja Meteoblue-pistelinkit (d.meteoblue) Sää-osaan. */
+function hissiTila(t){return {auki:K("Auki","Open"),kiinni:K("Kiinni","Closed"),viive:K("Viive / tilapäinen pysähdys","Delayed / temporary halt"),osittain:K("Osittain auki","Partly open"),ei_vahvistettu:K("Ei vahvistettu","Not confirmed")}[t]||K("Ei vahvistettu","Not confirmed");}
+function vahvistusAika(v){return v?K("Vahvistettu ","Confirmed ")+pvm(v)+" "+K("klo ","at ")+klo(v):K("Vahvistusaikaa ei tiedossa","Confirmation time not known");}
+function hissit(d){var h=d.hissit;if(!h||!h.alueet||!h.alueet.length)return null;var osat=[paivitysrivi(d,"hissit")];h.alueet.forEach(function(a){osat.push(el("h3",{},a.nimi));var r=hissiTila(a.tila);if(a.auki!=null&&a.yhteensa!=null)r+=" · "+a.auki+"/"+a.yhteensa+" "+K("hissiä auki","lifts open");osat.push(el("p",{},r));if(a.huomio)osat.push(el("p",{},a.huomio));if(a.kohteet&&a.kohteet.length){var rivit=a.kohteet.map(function(k){var s=hissiTila(k.tila);if(k.auki!=null&&k.yhteensa!=null)s+=" ("+k.auki+"/"+k.yhteensa+")";if(k.huomio)s+=" – "+k.huomio;return el("tr",{},[el("td",{},k.nimi),el("td",{},s)]);});osat.push(el("table",{},el("tbody",{},rivit)));}osat.push(el("p",{class:"lahteet"},[K("Lähde: ","Source: "),el("a",{href:a.linkki,target:"_blank",rel:"noopener"},a.lahde||a.linkki)," · "+vahvistusAika(a.vahvistettu)]));});return osio(K("Hissit","Lifts"),osat);}
+function meteoblueLinkit(d){var m=d.meteoblue;if(!m||!m.kohteet||!m.kohteet.length)return null;var linkit=m.kohteet.map(function(k){return el("li",{},el("a",{href:k.linkki,target:"_blank",rel:"noopener"},k.nimi+(k.korkeus_m?" ("+k.korkeus_m+" m)":"")));});return osio(K("Meteoblue-piste-ennusteet","Meteoblue point forecasts"),[paivitysrivi(d,"meteoblue"),el("p",{},m.huomio||K("Linkit vievät Meteobluen piste-ennusteisiin. Kyseessä on malliennuste, ei mittaus.","These links open Meteoblue point forecasts. They are model forecasts, not measurements.")),el("ul",{},linkit),el("p",{class:"lahteet"},[K("Lähde: ","Source: "),el("a",{href:"https://www.meteoblue.com/",target:"_blank",rel:"noopener"},"meteoblue.com")," · "+vahvistusAika(m.vahvistettu)])]);}
 function meteoblue(){
   var haku=el("input",{type:"search",class:"mb-haku",placeholder:K("Hae kohdetta","Search for a place"),"aria-label":K("Hae kohdetta","Search for a place"),autocomplete:"off"});
   var napit=el("div",{class:"mb-napit"}),ei=el("p",{class:"himmea",role:"status"}),kehys=el("div");
@@ -1591,7 +1596,7 @@ function piirra(){
   }
   var osat=[["nyt",K("Nyt","Now"),[etusivu],null],["lumivyoryt",K("Vyöryt","Avalanches"),[riski,kentalta],"lumivyoryt"],["kartta",K("Kartta","Map"),[tilanne],null],
     ["lumiosa",K("Lumi","Snow"),[lumi,lumipeite,havainnot],null],
-    ["saa",K("Sää","Weather"),[saakortti,saa,windy,webcamit],"saa"],["data",K("Data","Data"),[lyhyesti,historia,paivittain,asemat],null]];
+    ["saa",K("Sää","Weather"),[saakortti,saa,meteoblueLinkit,hissit,windy,webcamit],"saa"],["data",K("Data","Data"),[lyhyesti,historia,paivittain,asemat],null]];
   var KOKOON=[kentalta,lumipeite,havainnot,saa,windy,webcamit,lyhyesti,historia,paivittain,asemat];
   var navi=document.getElementById("navi"); navi.textContent=""; osat.forEach(function(x){navi.append(el("a",{href:"#"+x[0]},x[1]))});
   osat.forEach(function(x){
